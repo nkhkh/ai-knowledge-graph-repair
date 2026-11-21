@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/data/raw/
+/data/schema/
+/inc_movie_kg_datasets.tar.gz
