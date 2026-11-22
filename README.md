@@ -1,6 +1,14 @@
 # Lightweight Knowledge Graph Repair
 
-An Applied AI project comparing minimum-cost deletion repair with greedy repair on movie-domain RDF data. The initial experiments will cover incompatible entity types, wrong relationship endpoints, invalid literal datatypes, and conflicting runtime values. The source reference graphs are used as inputs for profiling and can contain violations of the project’s rules.
+An Applied AI project investigating whether joint constraint optimization restores damaged movie credits more accurately or at lower edit cost than greedy repair. Each editable triple may be kept, replaced with an evidence-supported correction, or deleted. The first experiments cover wrong credit relationships, wrong people, and conflicting entity types.
+
+## Project guide
+
+1. [Understand the movie graph](docs/dataset.md) through real triples, the ontology, and examples from the imported RDF.
+2. [Follow a conflict through the repair system](docs/design.md) from rule checking to a minimum-cost repair decision.
+3. [Read the experiment plan](docs/experiments.md) for reference preparation, error injection, baselines, and metrics.
+
+The repository currently contains the RDF inspection command and the dataset setup. The guide describes the proposed validator, solvers, and experiments.
 
 ## Run the inspection
 
