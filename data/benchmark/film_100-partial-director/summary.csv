@@ -1,0 +1,7 @@
+evidence,edits_injected,method,cases,injections,recovered,recovered_wrong_relationship,recovered_wrong_person,recovered_conflicting_type,reference_facts_lost,intact_reference_facts_lost,nonreference_facts_remaining,remaining_violations,cost,median_solver_seconds
+complete_director_lookup,1,csp,1,1,1,0,1,0,0,0,0,0,1,2.775000000010408e-05
+complete_director_lookup,1,deletion_only,1,1,0,0,0,0,1,0,1,0,4,7.500000001048335e-07
+complete_director_lookup,1,greedy,1,1,1,0,1,0,0,0,0,0,1,9.94999999999191e-05
+partial_director_lookup,1,csp,1,1,1,0,1,0,1,1,0,0,3,4.891699999998167e-05
+partial_director_lookup,1,deletion_only,1,1,0,0,0,0,1,0,1,0,8,9.999999999177334e-07
+partial_director_lookup,1,greedy,1,1,1,0,1,0,1,1,0,0,3,9.262499999995732e-05

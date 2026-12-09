@@ -1,0 +1,13 @@
+layout,median_component_count,median_largest_component,evidence,edits_injected,method,cases,injections,recovered,recovered_wrong_relationship,recovered_wrong_person,recovered_conflicting_type,reference_facts_lost,intact_reference_facts_lost,nonreference_facts_remaining,remaining_violations,cost,median_solver_seconds
+clustered,1,10,external_lookup,3,csp,1,3,2,0,1,1,1,0,0,0,5,0.00037454099999978396
+clustered,1,10,external_lookup,3,deletion_only,1,3,1,0,0,1,2,0,1,0,8,2.8583999999831633e-05
+clustered,1,10,external_lookup,3,greedy,1,3,1,0,1,0,8,7,2,0,15,0.000117874999999934
+clustered,1,12,external_plus_one_credit,3,csp,1,3,3,1,1,1,2,2,0,0,8,0.0005842920000000973
+clustered,1,12,external_plus_one_credit,3,deletion_only,1,3,1,0,0,1,2,0,1,0,16,2.9125000000185253e-05
+clustered,1,12,external_plus_one_credit,3,greedy,1,3,3,1,1,1,2,2,0,0,8,0.00011999999999989797
+dispersed,3,8,external_lookup,3,csp,1,3,2,0,1,1,1,0,0,0,5,0.00042149999999996357
+dispersed,3,8,external_lookup,3,deletion_only,1,3,1,0,0,1,2,0,1,0,8,4.741699999999405e-05
+dispersed,3,8,external_lookup,3,greedy,1,3,2,0,1,1,8,7,1,0,17,0.00010804100000005867
+dispersed,3,10,external_plus_one_credit,3,csp,1,3,3,1,1,1,2,2,0,0,8,0.0005828749999998717
+dispersed,3,10,external_plus_one_credit,3,deletion_only,1,3,1,0,0,1,2,0,1,0,16,2.84170000000028e-05
+dispersed,3,10,external_plus_one_credit,3,greedy,1,3,3,1,1,1,2,2,0,0,8,0.00013216700000007187

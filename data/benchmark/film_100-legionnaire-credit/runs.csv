@@ -1,0 +1,13 @@
+case,layout,component_count,largest_component,seed,edits_injected,evidence,method,recovered,recovered_wrong_relationship,recovered_wrong_person,recovered_conflicting_type,cost,reference_facts_lost,intact_reference_facts_lost,nonreference_facts_remaining,remaining_violations,solver_seconds
+seed-02-edits-03-dispersed,dispersed,3,8,2,3,external_lookup,deletion_only,1,0,0,1,8,2,0,1,0,4.741699999999405e-05
+seed-02-edits-03-dispersed,dispersed,3,8,2,3,external_lookup,greedy,2,0,1,1,17,8,7,1,0,0.00010804100000005867
+seed-02-edits-03-dispersed,dispersed,3,8,2,3,external_lookup,csp,2,0,1,1,5,1,0,0,0,0.00042149999999996357
+seed-02-edits-03-dispersed,dispersed,3,10,2,3,external_plus_one_credit,deletion_only,1,0,0,1,16,2,0,1,0,2.84170000000028e-05
+seed-02-edits-03-dispersed,dispersed,3,10,2,3,external_plus_one_credit,greedy,3,1,1,1,8,2,2,0,0,0.00013216700000007187
+seed-02-edits-03-dispersed,dispersed,3,10,2,3,external_plus_one_credit,csp,3,1,1,1,8,2,2,0,0,0.0005828749999998717
+seed-02-edits-03-clustered,clustered,1,10,2,3,external_lookup,deletion_only,1,0,0,1,8,2,0,1,0,2.8583999999831633e-05
+seed-02-edits-03-clustered,clustered,1,10,2,3,external_lookup,greedy,1,0,1,0,15,8,7,2,0,0.000117874999999934
+seed-02-edits-03-clustered,clustered,1,10,2,3,external_lookup,csp,2,0,1,1,5,1,0,0,0,0.00037454099999978396
+seed-02-edits-03-clustered,clustered,1,12,2,3,external_plus_one_credit,deletion_only,1,0,0,1,16,2,0,1,0,2.9125000000185253e-05
+seed-02-edits-03-clustered,clustered,1,12,2,3,external_plus_one_credit,greedy,3,1,1,1,8,2,2,0,0,0.00011999999999989797
+seed-02-edits-03-clustered,clustered,1,12,2,3,external_plus_one_credit,csp,3,1,1,1,8,2,2,0,0,0.0005842920000000973

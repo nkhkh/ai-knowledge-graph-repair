@@ -4,4 +4,11 @@ __pycache__/
 .DS_Store
 /data/raw/
 /data/schema/
+/data/pilot/
 /inc_movie_kg_datasets.tar.gz
+/data/validation/
+/data/benchmark/**
+!/data/benchmark/*/
+!/data/benchmark/*/summary.csv
+!/data/benchmark/*/runs.csv
+!/data/benchmark/*/edit_audit.csv

@@ -1,0 +1,34 @@
+# Jamaica Inn (1939) | Letterboxd crew credits
+# https://letterboxd.com/film/jamaica-inn/
+<http://kg.org/resource/8ff130afa8470887625ce6aa4c732f03> <http://kg.org/ontology/director> <http://kg.org/resource/115af1defe7ed99e6a8d22db79c87b4c> .
+<http://kg.org/resource/8ff130afa8470887625ce6aa4c732f03> <http://kg.org/ontology/producer> <http://kg.org/resource/205556d18655b2c1872735a011442b8d> .
+<http://kg.org/resource/8ff130afa8470887625ce6aa4c732f03> <http://kg.org/ontology/producer> <http://kg.org/resource/b14180ce984aad5c34bc2162f8484c05> .
+# Meine Nichte Susanne (1949/1950 theatrical film) | filmportal.de direction
+# https://www.filmportal.de/en/movie/meine-nichte-susanne_ea43d4a6c1bf5006e03053d50b37753d
+<http://kg.org/resource/1d32232cd09bf4de1caeb82116611131> <http://kg.org/ontology/director> <http://kg.org/resource/b50ae52dd80e08f18c5cbf7f8e50118b> .
+# Fred: The Movie (2010) | Rotten Tomatoes movie metadata director and producers
+# https://www.rottentomatoes.com/m/fred_the_movie
+<http://kg.org/resource/407e84f6fedb90142503f62129ce5b71> <http://kg.org/ontology/director> <http://kg.org/resource/862b6e6f784d0f2f7400b25361acf874> .
+<http://kg.org/resource/407e84f6fedb90142503f62129ce5b71> <http://kg.org/ontology/producer> <http://kg.org/resource/20c9cae609bcad46174094855accfe07> .
+<http://kg.org/resource/407e84f6fedb90142503f62129ce5b71> <http://kg.org/ontology/producer> <http://kg.org/resource/756cd48513eb2f920eaf3bf02e3c2dd9> .
+# Major Dundee (1965) | Rotten Tomatoes movie metadata director
+# https://www.rottentomatoes.com/m/major_dundee
+<http://kg.org/resource/951d149e594e2f002af26a5d9a9aa76e> <http://kg.org/ontology/director> <http://kg.org/resource/1dc2f2b7663ec48c4e36dfe034d66cf4> .
+# Legionnaire (1998) | Rotten Tomatoes movie metadata director and producers
+# https://www.rottentomatoes.com/m/legionnaire
+# The producer list names Sheldon Lettich and Christian Halsey Solomon. The latter has no graph match.
+<http://kg.org/resource/14821a5e327be0d7790931e97aea1d36> <http://kg.org/ontology/director> <http://kg.org/resource/b77f2973e9f86c8032663ac33b9c8d33> .
+<http://kg.org/resource/14821a5e327be0d7790931e97aea1d36> <http://kg.org/ontology/producer> <http://kg.org/resource/95fb723d515ea5848a76a9a1f9badb1f> .
+# Catch My Soul (1974) | Rotten Tomatoes movie metadata director
+# https://www.rottentomatoes.com/m/catch_my_soul
+<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/director> <http://kg.org/resource/d9c16032aad12d656b756fdef9062115> .
+# Black Adam (2022) | Warner Bros. film page synopsis and producer list
+# https://www.warnerbros.com/movies/black-adam
+# Hiram Garcia has no graph match.
+<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/director> <http://kg.org/resource/1a1ec405a4c0f0c42d7e0ac76b579ccc> .
+<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/producer> <http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75> .
+<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/producer> <http://kg.org/resource/e2a49c39c6e79c5affc9d2f42f7e2f77> .
+<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/producer> <http://kg.org/resource/66a5cdc2f7d86c87465700b38f9d62f1> .
+# Greetings (1968) | Plex film page director
+# https://watch.plex.tv/movie/greetings-1968
+<http://kg.org/resource/957f5f56bf84b3c783f71ea17c39aaf3> <http://kg.org/ontology/director> <http://kg.org/resource/af2bbb98a6541bd1ec77612ecd52c633> .

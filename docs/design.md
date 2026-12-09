@@ -1,6 +1,6 @@
 # How the CSP repairs a movie knowledge graph
 
-The proposed solver decides what each suspicious RDF triple should become. It can keep a triple, replace it with an evidence-supported correction, or delete it. It chooses those edits together because changing one entity’s type can affect several movie credits.
+The solver decides what each suspicious RDF triple should become. It can keep a triple, replace it with an evidence-supported correction, or delete it. It chooses those edits together because changing one entity’s type can affect several movie credits.
 
 ## Variables and domains
 
@@ -45,3 +45,15 @@ Among valid assignments, minimize $\sum_{t\in E} c_t(X_t)$. Each cost combines a
 5. Compare exact search with a greedy solver using the same candidates and costs. Include deletion-only repair as a baseline. Evaluate exact fact recovery, wrong replacements, collateral edits, unresolved cases and runtime. Report how often the correct triple appeared in the candidate domain, since search cannot choose a missing candidate.
 
 Run the structured-lookup and abstract-only evidence settings separately. The benchmark sources share provenance. Direct JSON lookup provides a useful baseline when it supplies the answer. [KGI-Bench construction](https://arxiv.org/html/2605.22304v1#S5) · [Pinned movie ontology](https://github.com/ScaDS/KGI-Bench/blob/5d094603ee18331161c5e05770ccb7047420285a/benchmarks/kgi-bench-movie/ontology/movie-ontology.ttl)
+
+## Pilot implementation
+
+`compare_repairs.py` builds editable triples from validator witnesses and disagreements with the curated credits file. It can propose a supported director for an observed director credit on the same film that is absent from the lookup. Producer candidates only apply to flagged `production` credits for the same film and person. A partial producer listing can supply a correction without casting doubt on other producer credits. A partial director listing still risks flagging legitimate co-directors.
+
+Each variable can keep its observed triple, delete it, or take a supported replacement. Keeping costs 0 for ordinary assertions and 4 for evidence-disputed credits. Replacement costs 1 and deletion costs 2. The cost settings are fixed pilot choices. The two hard rules can each be expressed as a forbidden pair of RDF assertions. The code runs the existing validator over the union of possible assertions to derive those pairs, including pairs involving replacement candidates.
+
+- `delete_only` repeatedly removes the assertion that participates in the most remaining violations. It does not use evidence to select deletions. Its final assignment is scored with the shared costs.
+- `greedy_repair` visits variables in sorted RDF triple order and chooses the cheapest value compatible with the fixed graph and values already chosen.
+- `exact_repair` chooses the variable with the smallest remaining domain, tries its values in cost order, and removes incompatible values from the remaining domains. The cheapest remaining values give a lower bound for pruning. The solver searches independent constraint components separately and multiplies their optimum counts. It returns one deterministically selected optimum.
+
+Each repaired graph is validated again. The evaluator counts an overwritten fact as recovered when its original triple is present and the injected triple is gone. An added type counts as recovered when the injected type is gone and the original type is retained. The report includes exact recovery by family, lost reference facts, remaining nonreference facts, edit costs, and solver-only runtime. Automatic evidence extraction and a search time budget remain planned for larger experiments.

@@ -1,0 +1,7 @@
+case,seed,edits_injected,evidence,method,recovered,recovered_wrong_relationship,recovered_wrong_person,recovered_conflicting_type,cost,reference_facts_lost,intact_reference_facts_lost,nonreference_facts_remaining,remaining_violations,solver_seconds
+house-party-2,,1,partial_director_lookup,deletion_only,0,0,0,0,8,1,0,1,0,9.999999999177334e-07
+house-party-2,,1,partial_director_lookup,greedy,1,0,1,0,3,1,1,0,0,9.262499999995732e-05
+house-party-2,,1,partial_director_lookup,csp,1,0,1,0,3,1,1,0,0,4.891699999998167e-05
+house-party-2,,1,complete_director_lookup,deletion_only,0,0,0,0,4,1,0,1,0,7.500000001048335e-07
+house-party-2,,1,complete_director_lookup,greedy,1,0,1,0,1,0,0,0,0,9.94999999999191e-05
+house-party-2,,1,complete_director_lookup,csp,1,0,1,0,1,0,0,0,0,2.775000000010408e-05

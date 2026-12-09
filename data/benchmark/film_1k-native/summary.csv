@@ -1,0 +1,4 @@
+method,source_triples,source_findings,editable_triples,components,largest_component,remaining_findings,asserted_triples_removed,cost,solver_seconds
+deletion_only,54427,338,306,79,13,0,106,212,0.012176832999999831
+greedy,54427,338,306,79,13,0,135,270,0.0011338749999998399
+csp,54427,338,306,79,13,0,106,212,0.009609876000001627

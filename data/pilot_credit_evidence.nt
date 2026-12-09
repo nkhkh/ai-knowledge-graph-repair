@@ -1,0 +1,4 @@
+# AFI Catalog film credits: https://catalog.afi.com/Catalog/moviedetails/60124
+# The dataset represents the produced-by credit with its producer predicate.
+<http://kg.org/resource/332df1aeac0116baadc4fc45456e05d5> <http://kg.org/ontology/producer> <http://kg.org/resource/765d53c1889c793c30cf2f88100e44bb> .
+<http://kg.org/resource/332df1aeac0116baadc4fc45456e05d5> <http://kg.org/ontology/director> <http://kg.org/resource/3155d197d0e45def85fe638c859b45ef> .

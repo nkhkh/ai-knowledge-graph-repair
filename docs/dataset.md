@@ -25,7 +25,7 @@ The following assertions appear in `film_100`. This view uses labels in place of
 | `film_100` | 6,195 | 25 | 6 | 3 |
 | `film_1k` | 54,427 | 25 | 45 | 14 |
 
-These counts come from the imported cumulative files. The split names refer to the nominal benchmark sizes. Run `.venv/bin/python inspect_graph.py film_100` or substitute `film_1k` to reproduce the triple and predicate totals. The current script reports graph and ontology sizes. The disjoint-type and runtime totals above came from a one-off inspection of those same files.
+These counts come from the imported cumulative files. The split names refer to the nominal benchmark sizes. Run `.venv/bin/python inspect_graph.py film_100 --explain --validate` or substitute `film_1k` for example assertions, counts, and validation evidence. The validator checks explicit disjoint types and explicit endpoint types on movie credits. It reports each conflicting pair of types, while the table counts affected entities. The runtime totals came from a one-off inspection.
 
 ## Cases worth opening first
 
