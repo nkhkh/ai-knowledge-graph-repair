@@ -309,6 +309,41 @@ Results were the same for both layouts.
 - **No method can protect a valid update from a stale value.** Both runtimes are well typed and either one satisfies the single-runtime rule, so they cost the same. The outcome depends on a deterministic tie-break. CSP and both greedy methods kept the smaller value. They rolled back all 50 stale updates per case and recovered all 50 shifted runtimes. Deletion-only removed the triple that sorts first, so it showed the opposite pattern. That explains why exactly half of the runtime conflicts were recovered for each method. All 100 intact facts CSP lost were rolled-back updates.
 - Fixing this requires recency or source evidence for each value, such as a timestamp or a trusted update feed. A better search algorithm cannot fix it.
 
+## Solver comparison with correct actions
+
+The comparison reuses the 500-error `film_1k` stress cases for seeds 0 and 1, in both layouts, plus the clean control. The original lookup condition supplies the same credit candidates and costs as the archived stress run. The correct-action condition offers each known replacement at cost 1 or deletion of the known bad assertion at cost 2. Keeping an injected assertion costs 4. Other observed facts keep their ordinary costs. The injection records supply the correct actions, including which runtime is stale.
+
+Conflict-aware greedy, custom CSP, and OR-Tools CP-SAT see the same choices, costs, and incompatibilities within each condition. CP-SAT uses Boolean variables for the choices, requires exactly one choice per decision, and forbids duplicate output triples and incompatible pairs. Both exact solvers seek one optimal assignment. CP-SAT uses one worker and a 30-second search budget. Model and solver time excludes graph parsing, ontology grounding, and validation of the repaired graph. [Benchmark implementation](../benchmark_solvers.py)
+
+```sh
+.venv/bin/python -m pip install -r requirements-solvers.txt
+.venv/bin/python benchmark_solvers.py --output data/benchmark/film_1k-solver-comparison-rerun
+```
+
+Recovery and cost were identical across layouts. Each row below summarizes the two seeds for the concentrated layout. The dispersed runs reached the same recovery and cost with different timings.
+
+| Method | Lookup recovery | Correct-action recovery | Median time with correct actions |
+|---|---:|---:|---:|
+| Conflict-aware greedy | 900 / 1,000 | 1,000 / 1,000 | 3.1 ms |
+| Custom CSP | 900 / 1,000 | 1,000 / 1,000 | 125.9 ms |
+| OR-Tools CP-SAT | 900 / 1,000 | 1,000 / 1,000 | 132.3 ms |
+
+CP-SAT proved optimality and matched the custom solver's cost in every case. With the original lookup, both exact solvers and greedy kept 50 stale runtimes per case. With the correct actions, every method returned the entire updated reference. All outputs passed validation, and the ten greedy and custom CSP comparisons matched the archived lookup results. [Summary](../data/benchmark/film_1k-solver-comparison/summary.csv) · [Per-case runs and bounds](../data/benchmark/film_1k-solver-comparison/runs.csv)
+
+### Connected synthetic repair groups
+
+Each synthetic instance is a single group of 100, 250, 500, or 1,000 keep-or-delete decisions. Every assertion belongs to a disjoint conflicting pair. One assertion in the pair costs 1 to delete and the other costs 2–5. Extra conflicts connect the pairs at two densities. Each pair requires at least one deletion, so the number of pairs is a lower bound on cost. Deleting every cost-1 assertion meets all constraints and attains that bound, which independently certifies the optimum.
+
+The two sides have equal conflict counts. The input order puts the cheap assertions first, so conflict-aware greedy keeps them and pays to delete the expensive side. This is a deliberately constructed test of a greedy failure. The generator works at the repair-choice level and uses synthetic incompatibilities. Both exact methods have a five-second search budget, and the recorded setup time is separate from that budget. The custom search reports a timeout without recording a partial incumbent. [Synthetic benchmark](../stress_solver_search.py)
+
+```sh
+.venv/bin/python stress_solver_search.py --output data/benchmark/synthetic-solver-search-v1-rerun
+```
+
+Across 16 instances, greedy found a feasible repair every time and never attained the certified optimum. Custom CSP proved the optimum on the two dense 100-decision cases and timed out on the other 14. CP-SAT proved the optimum on all eight dense cases and both sparse 100-decision cases. In the six larger sparse cases, CP-SAT returned a feasible assignment at the deadline. Four of those assignments matched the independent optimum despite lacking a solver proof, and the other two were above it.
+
+In the dense 1,000-decision cases, the analytical optimum was 500. Greedy returned costs of 1,722 and 1,743. CP-SAT proved both optima with a median total time of 1.73 seconds, and custom CSP reached the five-second search limit in both. In the dense 100-decision cases, custom CSP proved cost 50 where greedy returned 172 and 179. These synthetic costs measure the benefit of solving connected decisions jointly under the chosen objective. They do not measure factual recovery on a movie graph. [Synthetic runs and proof status](../data/benchmark/synthetic-solver-search-v1/runs.csv)
+
 ## Compare repairs
 
 Run two evidence settings. In the first, allow structured JSON fields and include direct lookup as a baseline. In the second, allow only the damaged graph and its film abstracts. Record which evidence supports each candidate. Missing mentions alone do not justify edits. The sources share DBpedia provenance.
