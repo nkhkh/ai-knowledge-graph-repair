@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "arms": [
+    "graph_baseline",
+    "improved_graph",
+    "improved_evidence"
+  ],
+  "solver": "csp",
+  "folds": 5,
+  "min_precision": 0.5,
+  "calibration_seeds": 4,
+  "test_seeds": 6,
+  "metric_notes": {
+    "reference_absent_additions": "added triples absent from the curated reference; not verified false in the world",
+    "detection_rate": "gold edits whose damaged slot or triple received a selected repair / all gold edits",
+    "candidate_recall": "gold originals in the arm's graph shortlist for that slot (evidence arm: plus accepted add/replace candidates from the same-slot packet query) / all gold edits",
+    "packet_candidate_recall": "gold originals listed as candidates in the same-slot packet query",
+    "verified_evidence_recall": "gold originals accepted as add/replace from the same-slot packet query",
+    "original_present_rate": "gold originals in the output, even if the injected triple was kept",
+    "investigated_*": "the same metrics restricted to gold edits on films sent for external research",
+    "clean": "case output equals its damaged input (no additions or removals)",
+    "externally_queried_fraction": "improved proposals on films sent for external research / all"
+  },
+  "packet": {
+    "sha256": "00d89ed3cb07645ac54b4805a79eeba646df698127c2e10186c482831ea6375f",
+    "investigations": 20,
+    "evidence_records": 50,
+    "unroutable": 0,
+    "evidence_sha256": "61595d29aab93e3d5e900cee7459853c8ca02441dbaaef41b7fb0f9799ebfb97",
+    "verified_passages_sha256": "98c3191ff07f1b62642c081023d12c1f6f6f6338bf9901204f7cbd2ab8ea8da9",
+    "semantic_approvals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "accepted": 25,
+    "abstained": 58,
+    "rejected": 18,
+    "passage_verification": "required",
+    "semantic_verification": "required"
+  },
+  "datasets": {
+    "film_100": {
+      "eligible_predicates": [
+        "composer",
+        "director",
+        "distribution",
+        "producer",
+        "production",
+        "starring",
+        "writer"
+      ],
+      "per_kind": 5,
+      "thresholds": {
+        "graph_baseline": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 3.0
+        },
+        "improved_graph": {
+          "flagged_wrong_object": null,
+          "flagged_wrong_predicate": 2.5988333326520503,
+          "missing": null,
+          "wrong_object": null,
+          "wrong_predicate": 3.9233867640784617
+        }
+      },
+      "comparable_to_saved": true,
+      "baseline_thresholds_match_saved": true
+    },
+    "film_1k": {
+      "eligible_predicates": [
+        "cinematographer",
+        "composer",
+        "director",
+        "distribution",
+        "producer",
+        "production",
+        "starring",
+        "writer"
+      ],
+      "per_kind": 20,
+      "thresholds": {
+        "graph_baseline": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 7.0
+        },
+        "improved_graph": {
+          "flagged_wrong_object": null,
+          "flagged_wrong_predicate": 4.671466770629506,
+          "missing": null,
+          "wrong_object": null,
+          "wrong_predicate": 6.837060831101159
+        }
+      },
+      "comparable_to_saved": true,
+      "baseline_thresholds_match_saved": true
+    }
+  },
+  "parity": {
+    "saved": "/Users/nadimkhamis/Documents/AI knowledge graph project/data/benchmark/transE-generalized-v1",
+    "compared_cases": 22,
+    "mismatched_cases": 0
+  }
+}

@@ -8,6 +8,9 @@ An Applied AI project investigating whether joint constraint optimization restor
 2. [Follow a conflict through the repair system](docs/design.md) from rule checking to a minimum-cost repair decision.
 3. [Walk through the CSP](docs/csp.md) using the seven editable triples from the pilot.
 4. [Read the experiment plan](docs/experiments.md) for reference preparation, error injection, baselines, and metrics.
+5. [Read the TransE methodology and results](docs/transe-repair.md) for embedding-based link completion, calibration, leakage rules, and the `film_100` and `film_1k` benchmark. Run it with `benchmark_transe.py` ([reproduction command](docs/transe-repair.md#9-results)).
+6. [Read the hybrid repair guide](docs/hybrid-repair.md) for graph suggestions plus externally researched evidence through one CSP, the blind packet, and the replay. Run it with `benchmark_hybrid.py` ([reproduction command](docs/hybrid-repair.md#8-reproduce), [one-command GPT run](docs/hybrid-repair.md#10-gpt-researched-variants)).
+7. [See how CSP repairs graphs when given the correct facts or actions](docs/hybrid-repair.md#12-controlled-test-with-known-corrections).
 
 The repository contains the dataset setup, an inspection command with examples and validation, and a reproducible three-edit pilot. The pilot also includes three repair methods and an evaluator.
 

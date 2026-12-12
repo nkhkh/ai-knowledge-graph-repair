@@ -1,0 +1,4 @@
+pykeen==1.11.0
+torch==2.8.0
+# PyKEEN 1.11.0 uses the one-parameter FunctionResolver API.
+class-resolver==0.5.4

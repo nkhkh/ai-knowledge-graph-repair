@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "improved_graph",
+    "graph_plus_gold_facts",
+    "gold_actions",
+    "graph_plus_gold_actions"
+  ],
+  "edit_cost": -1,
+  "keep_cost": 0,
+  "delete_cost": 2,
+  "graph_candidates_listed_first_in_shared_domains": true,
+  "datasets": [
+    "film_100",
+    "film_1k"
+  ],
+  "calibration_seeds_in_source": 4,
+  "test_seeds": 6,
+  "archived_cases_matched": 14,
+  "source_sha256": {
+    "config.json": "806abfcae228387b9c08bceddef79cb1042a39ff1054ff99f9ba47552f6d4ff3",
+    "runs.csv": "4a2a8f3aef437323bf2b0412532888c4cbb667d78ed26f3c613f883db06720c7",
+    "edit_audit.csv": "bcd7e1b682038c8cbe91c861e0d96e093509e620b96754e625fb89c3ee311fe4"
+  }
+}

@@ -1,0 +1,656 @@
+{
+ "verifier": "blind citation verifier b",
+ "inputs": [
+  "data/benchmark/hybrid-v1-packet/packet.json",
+  "/tmp/kg-hybrid-v1-raw-b.jsonl",
+  "/tmp/kg-hybrid-v1-notes-b.json",
+  "data/schema/movie-ontology.ttl",
+  "hybrid_evidence.py (page_text/tokens)",
+  "data/raw/film_1k/data_agg.nt + data/raw/film_100/data_agg.nt (rdfs:label and rdf:type rows only)"
+ ],
+ "not_used": [
+  "private manifest",
+  "benchmark gold/reference",
+  "runs",
+  "prior lookups",
+  "recovery feedback",
+  "KG link triples"
+ ],
+ "fetched": "curl https://en.wikipedia.org/wiki/<slug> on 2026-12-12; all 10 HTTP 200",
+ "match_method": "token_match = hybrid_evidence.tokens(quote) in tokens(html.unescape(page_text(html))), same as verify_passages; whitespace_normalized_verbatim additionally checks exact characters after collapsing whitespace (fails only where inline tags insert a space before punctuation)",
+ "raw_records": [
+  {
+   "query_id": "9782b6fb83df-q2",
+   "candidate": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/151e26cea26e47b662df938d5d6f273e"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "Screenplay by Fred Myton Story by Brett Halliday Produced by Sigmund Neufeld",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "3f09829659b21672b558bba34c26ac6f96c06574ef5f8a009e14d87803bf1faa",
+   "candidate_is": "listed",
+   "decision": "accepted",
+   "reason": "Infobox 'Story by Brett Halliday' (wikilink Brett_Halliday). Ontology writer altLabel includes 'story by', so story credit counts as writer."
+  },
+  {
+   "query_id": "9782b6fb83df-q3",
+   "candidate": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/94eebf0b80d2f3bfa5c8926a3456c109"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "Story by Brett Halliday Produced by Sigmund Neufeld Starring Hugh Beaumont",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "3f09829659b21672b558bba34c26ac6f96c06574ef5f8a009e14d87803bf1faa",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Produced by Sigmund Neufeld' (wikilink Sigmund_Neufeld)."
+  },
+  {
+   "query_id": "af1df1fb72d4-q2",
+   "candidate": [
+    "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "Produced by Albert Lewin Starring Lawrence Tibbett",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b40ec5f72ad155100ce7ba52934aea032d00aa6374ca3af21c9e108b2c82f502",
+   "candidate_is": "listed",
+   "decision": "accepted",
+   "reason": "Infobox 'Produced by Albert Lewin' (wikilink Albert_Lewin)."
+  },
+  {
+   "query_id": "bec57572db7c-q1",
+   "candidate": [
+    "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+   "quote": "Distributed by Warner Bros. Pictures Release dates October 3, 2022",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "e27de9020c68d1af2568f5424e19082b16ac580b15b6941bfc4060a8f32719cf",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Distributed by Warner Bros. Pictures' for Black Adam (2022 film)."
+  },
+  {
+   "query_id": "bec57572db7c-q3",
+   "candidate": [
+    "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+   "quote": "Produced by Beau Flynn Hiram Garcia Dwayne Johnson Dany Garcia Starring Dwayne Johnson",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "e27de9020c68d1af2568f5424e19082b16ac580b15b6941bfc4060a8f32719cf",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Produced by ... Dwayne Johnson ...'; Johnson also appears after 'Starring' in same quote, but producer credit is explicit."
+  },
+  {
+   "query_id": "c2a08801082a-q2",
+   "candidate": [
+    "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/085b4667b181e5748c4ff10bd160c879"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "Starring Leslie Howard Francis L. Sullivan Mary Morris Cinematography Mutz Greenbaum",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b00031d4f5aa3c1381b6f7c8f9cb9b5e52a84b8460cc8d46318fa5244142a642",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Starring ... Mary Morris' (wikilink Mary_Morris, the actress)."
+  },
+  {
+   "query_id": "c88da5dc91f6-q2",
+   "candidate": [
+    "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/80a710d714d91b4ac6097d25e8e0dc00"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+   "quote": "Music by Songs: Kali Prasad Baskota Krishna Bhardwaj Score: Rohit Shakya Shailesh Shrestha",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "05f28c5bf3a9bcdb505f7e305f24ffc501434064e517ef3ac57ef9bf7b511e1f",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Music by ... Score: Rohit Shakya Shailesh Shrestha' (wikilink Shailesh_Shrestha); score composer."
+  },
+  {
+   "query_id": "c88da5dc91f6-q3",
+   "candidate": [
+    "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/ae020405055ca0d8830c6fb4b7e9000d"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+   "quote": "Music by Songs: Kali Prasad Baskota Krishna Bhardwaj Score: Rohit Shakya Shailesh Shrestha",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "05f28c5bf3a9bcdb505f7e305f24ffc501434064e517ef3ac57ef9bf7b511e1f",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Music by Songs: Kali Prasad Baskota' (wikilink Kali_Prasad_Baskota); song credit, accepted because ontology composer altLabels include 'songwriter' and 'music by'."
+  },
+  {
+   "query_id": "cd1557b037ea-q3",
+   "candidate": [
+    "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/09b8ed5a03f160b9ff4e412f74ca73c6"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "John Rowe (CEO) Exelon – chairman and CEO, Exelon Corporation",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "91f3e55aca17ae7ad4d22c3c0579f90fcbb939cb633362bb77b534660d0889f6",
+   "candidate_is": "observed",
+   "decision": "rejected",
+   "reason": "Quote is an interviewee-list line ('chairman and CEO, Exelon Corporation'); it states no starring/cast role. Ontology starring = 'actor in the subject production' and says to use 'recorded participant' for non-fiction productions, so documentary interviewee != starring. Infobox 'Starring' list exists on page but was not the cited quote."
+  },
+  {
+   "query_id": "cd1557b037ea-q4",
+   "candidate": [
+    "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/114bb451958b45f054bac5bc6f476f31"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "Arthur H. Rosenfeld – commissioner, California Energy Commission",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "91f3e55aca17ae7ad4d22c3c0579f90fcbb939cb633362bb77b534660d0889f6",
+   "candidate_is": "observed",
+   "decision": "rejected",
+   "reason": "Same as q3: interviewee-list line, no starring role stated; ontology starring excludes non-fiction participants."
+  },
+  {
+   "query_id": "d7cffe4b82de-q2",
+   "candidate": [
+    "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+    "http://kg.org/ontology/cinematographer",
+    "http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+   "quote": "Cinematography Harold Rosson Edited by Ralph E. Winters",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "8ab7acc33a9c175625fd69b5e068569c9affbc42d01e04aec0f16f51087bc513",
+   "candidate_is": "listed",
+   "decision": "accepted",
+   "reason": "Infobox 'Cinematography Harold Rosson' (wikilink Harold_Rosson) for The Penalty (1941)."
+  },
+  {
+   "query_id": "da860cc04fc5-q1",
+   "candidate": [
+    "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "Directed by José Ramón Larraz Written by Joshua Sinclair Produced by Keith Cavele Paul Cowan Joshua Sinclair",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "364900b0545f497893e1be47c0c3df7c870036b72d7f6be18e71c990f670157e",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Written by Joshua Sinclair' (wikilink Joshua_Sinclair)."
+  },
+  {
+   "query_id": "da860cc04fc5-q2",
+   "candidate": [
+    "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "Directed by José Ramón Larraz Written by Joshua Sinclair Produced by Keith Cavele Paul Cowan Joshua Sinclair",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "364900b0545f497893e1be47c0c3df7c870036b72d7f6be18e71c990f670157e",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Produced by ... Joshua Sinclair'."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q2",
+   "candidate": [
+    "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/29ee2a31e0dc4201af3cf9a989cfa3e4"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "Written by Oliver Drake Bernard McConville John Rathmell William Colt MacDonald (novel)",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "714d4969b69524298911ae4cc4329bdc36c1a4e15d3d1f6ca4cda5085607de2e",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Written by Oliver Drake ...' (wikilink Oliver_Drake_(filmmaker), matches KG label 'Oliver Drake (filmmaker)')."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q3",
+   "candidate": [
+    "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/30b40635ea2d8858731400c5c1feec42"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "Written by Oliver Drake Bernard McConville John Rathmell William Colt MacDonald (novel)",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "714d4969b69524298911ae4cc4329bdc36c1a4e15d3d1f6ca4cda5085607de2e",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Infobox 'Written by ... Bernard McConville ...' (wikilink Bernard_McConville)."
+  },
+  {
+   "query_id": "feb3a3557e10-q2",
+   "candidate": [
+    "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/6324248aaa2484cf83de62d54adde40c"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+   "quote": "Written by Carl Harbaugh Hal Roach H. M. Walker Hal Yates",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "c879ce316268dc94a295259bd5f9ade542b1705be730dbb05c46018c9cd9349f",
+   "candidate_is": "listed",
+   "decision": "accepted",
+   "reason": "Infobox 'Written by Carl Harbaugh ...' (wikilink Carl_Harbaugh)."
+  },
+  {
+   "query_id": "feb3a3557e10-q3",
+   "candidate": [
+    "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+   "quote": "Mush and Milk is a comedy short subject; part of the Our Gang (Little Rascals) series. It was produced and directed by Robert F. McGowan for Hal Roach, and was originally released to theaters by Metro-Goldwyn-Mayer on May 27, 1933.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": false,
+   "page_sha256": "c879ce316268dc94a295259bd5f9ade542b1705be730dbb05c46018c9cd9349f",
+   "candidate_is": "observed",
+   "decision": "accepted",
+   "reason": "Lead: 'originally released to theaters by Metro-Goldwyn-Mayer' (wikilink Metro-Goldwyn-Mayer) = distribution."
+  }
+ ],
+ "note_candidates": [
+  {
+   "query_id": "9782b6fb83df-q1",
+   "note_label": "Producers Releasing Corporation",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "Distributed by Producers Releasing Corporation Release date June 10, 1946",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "3f09829659b21672b558bba34c26ac6f96c06574ef5f8a009e14d87803bf1faa",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Infobox distributor; wikilink Producers_Releasing_Corporation.",
+   "candidate": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/85e4bdd29d247092bbaed02ab7f62a79"
+   ],
+   "kg_label": "Producers Releasing Corporation",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "9782b6fb83df-q2",
+   "note_label": "Fred Myton",
+   "note_role": "writer",
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "directed by Sam Newfield and written by Fred Myton",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "3f09829659b21672b558bba34c26ac6f96c06574ef5f8a009e14d87803bf1faa",
+   "label_resolution": "exact_label (Fred Myton, Person) found but not used",
+   "decision": "rejected",
+   "reason": "Out of scope: q2 is wrong_predicate whose object must stay Brett Halliday; a Fred Myton writer triple would be candidate_outside_query."
+  },
+  {
+   "query_id": "9782b6fb83df-q4",
+   "note_label": "Producers Releasing Corporation",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "The film was released on June 10, 1946, by Producers Releasing Corporation.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": false,
+   "page_sha256": "3f09829659b21672b558bba34c26ac6f96c06574ef5f8a009e14d87803bf1faa",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Lead 'released ... by Producers Releasing Corporation' = distribution; wikilink Producers_Releasing_Corporation. Note: words between 'released' and 'by' may fail the adapter's 'released by' cue.",
+   "candidate": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/85e4bdd29d247092bbaed02ab7f62a79"
+   ],
+   "kg_label": "Producers Releasing Corporation",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "af1df1fb72d4-q1",
+   "note_label": "Loew's Inc.",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "Production company Metro-Goldwyn-Mayer Distributed by Loew's Inc.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b40ec5f72ad155100ce7ba52934aea032d00aa6374ca3af21c9e108b2c82f502",
+   "label_resolution": "exact_label found (5310f25c... 'Loew\\'s Inc.', Company) but CONFLICTS with wikilink target Loews_Cineplex_Entertainment = KG label of 936204...4c0f6718",
+   "decision": "rejected",
+   "reason": "Identity ambiguous: anchor text and link target map to two different KG companies; no fuzzy choice."
+  },
+  {
+   "query_id": "af1df1fb72d4-q3",
+   "note_label": "Loew's Inc.",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "Production company Metro-Goldwyn-Mayer Distributed by Loew's Inc.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b40ec5f72ad155100ce7ba52934aea032d00aa6374ca3af21c9e108b2c82f502",
+   "label_resolution": "same conflict as af1df1fb72d4-q1",
+   "decision": "rejected",
+   "reason": "Identity ambiguous (see q1)."
+  },
+  {
+   "query_id": "bec57572db7c-q4",
+   "note_label": "Hiram Garcia",
+   "note_role": "producer",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+   "quote": "Produced by Beau Flynn Hiram Garcia Dwayne Johnson Dany Garcia",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "e27de9020c68d1af2568f5424e19082b16ac580b15b6941bfc4060a8f32719cf",
+   "label_resolution": "no exact rdfs:label",
+   "decision": "rejected",
+   "reason": "Verified on page but unresolvable to an ID."
+  },
+  {
+   "query_id": "c2a08801082a-q1",
+   "note_label": "Anglo-American Film Corporation",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "Distributed by Anglo-American Film Corporation (UK) Release date 26 July 1941",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b00031d4f5aa3c1381b6f7c8f9cb9b5e52a84b8460cc8d46318fa5244142a642",
+   "label_resolution": "no exact rdfs:label (also none for '... (UK)'); no wikilink",
+   "decision": "rejected",
+   "reason": "Verified on page but unresolvable to an ID."
+  },
+  {
+   "query_id": "c2a08801082a-q1",
+   "note_label": "Mutz Greenbaum",
+   "note_role": "cinematographer",
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "Cinematography Mutz Greenbaum Edited by Sidney Cole",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b00031d4f5aa3c1381b6f7c8f9cb9b5e52a84b8460cc8d46318fa5244142a642",
+   "label_resolution": "exact_label exists but not used",
+   "decision": "rejected",
+   "reason": "Out of scope: q1 is wrong_object on distribution; a cinematographer triple is candidate_outside_query. Mutz Greenbaum is the observed (wrong) distribution object."
+  },
+  {
+   "query_id": "c2a08801082a-q3",
+   "note_label": "United Artists (US)",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "The film was sold to United Artists in the US in what was called \"the most satisfactory deal ever recorded in the long story of British films",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b00031d4f5aa3c1381b6f7c8f9cb9b5e52a84b8460cc8d46318fa5244142a642",
+   "label_resolution": "'United Artists (US)' not a label; 'United Artists' exact exists (4b62b1a8...0d6999d0)",
+   "decision": "rejected",
+   "reason": "Role not stated: quote says the film 'was sold to United Artists in the US', a rights sale, not an explicit distribution credit."
+  },
+  {
+   "query_id": "c2a08801082a-q4",
+   "note_label": "British National Films",
+   "note_role": "production",
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "Production company British National Films Distributed by Anglo-American Film Corporation (UK)",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "b00031d4f5aa3c1381b6f7c8f9cb9b5e52a84b8460cc8d46318fa5244142a642",
+   "label_resolution": "no exact label for 'British National Films'; wikilink target title British_National_Films_Company equals exact KG label 'British National Films Company' (unique, rdf:type Company)",
+   "decision": "resolved",
+   "reason": "Infobox 'Production company British National Films'. Caveat: quote lacks 'Company', adapter may reject as quote_lacks_entity; this resolution only confirms the packet's known co-credit.",
+   "candidate": [
+    "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/fbec1d605b0358267569cbc186737b22"
+   ],
+   "kg_label": "British National Films Company",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "c88da5dc91f6-q1",
+   "note_label": "Rhythm Paudel",
+   "note_role": "writer",
+   "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+   "quote": "Jatrai Jatra (Nepali: जात्रै जात्रा) is a 2019 Nepalese comedy thriller film, directed by Pradip Bhattarai and written by Rhythm Paudel.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": false,
+   "page_sha256": "05f28c5bf3a9bcdb505f7e305f24ffc501434064e517ef3ac57ef9bf7b511e1f",
+   "label_resolution": "no exact rdfs:label",
+   "decision": "rejected",
+   "reason": "Verified on page but unresolvable."
+  },
+  {
+   "query_id": "c88da5dc91f6-q4",
+   "note_label": "Station 5 (Kathmandu); FD (Nepal)",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+   "quote": "Distributed by Station 5 (Kathmandu) FD (Nepal) Release date",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "05f28c5bf3a9bcdb505f7e305f24ffc501434064e517ef3ac57ef9bf7b511e1f",
+   "label_resolution": "no exact label for 'Station 5' or 'FD'",
+   "decision": "rejected",
+   "reason": "Compound/unresolvable."
+  },
+  {
+   "query_id": "cd1557b037ea-q3",
+   "note_label": "Peter Byck",
+   "note_role": "director",
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "Carbon Nation is a 2010 documentary film by Peter Byck",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "91f3e55aca17ae7ad4d22c3c0579f90fcbb939cb633362bb77b534660d0889f6",
+   "label_resolution": "no exact rdfs:label",
+   "decision": "rejected",
+   "reason": "Also out of scope: wrong_predicate query object must stay John Rowe."
+  },
+  {
+   "query_id": "cd1557b037ea-q4",
+   "note_label": "Peter Byck",
+   "note_role": "director",
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "Directed by Peter Byck Produced by Peter Byck",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "91f3e55aca17ae7ad4d22c3c0579f90fcbb939cb633362bb77b534660d0889f6",
+   "label_resolution": "no exact rdfs:label",
+   "decision": "rejected",
+   "reason": "Also out of scope: object must stay Arthur H. Rosenfeld."
+  },
+  {
+   "query_id": "d7cffe4b82de-q1",
+   "note_label": "Metro-Goldwyn-Mayer",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+   "quote": "The film was released on March 14, 1941, by Metro-Goldwyn-Mayer.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": false,
+   "page_sha256": "8ab7acc33a9c175625fd69b5e068569c9affbc42d01e04aec0f16f51087bc513",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Lead 'released ... by Metro-Goldwyn-Mayer' = distribution; wikilink Metro-Goldwyn-Mayer. Same 'released by' cue caveat as 9782-q4.",
+   "candidate": [
+    "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "kg_label": "Metro-Goldwyn-Mayer",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "d7cffe4b82de-q3",
+   "note_label": "Metro-Goldwyn-Mayer",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+   "quote": "Production company Metro-Goldwyn-Mayer Distributed by Metro-Goldwyn-Mayer",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "8ab7acc33a9c175625fd69b5e068569c9affbc42d01e04aec0f16f51087bc513",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Infobox 'Distributed by Metro-Goldwyn-Mayer'.",
+   "candidate": [
+    "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "kg_label": "Metro-Goldwyn-Mayer",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "d7cffe4b82de-q4",
+   "note_label": "David Snell",
+   "note_role": "composer",
+   "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+   "quote": "Music by David Snell Production company Metro-Goldwyn-Mayer",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "8ab7acc33a9c175625fd69b5e068569c9affbc42d01e04aec0f16f51087bc513",
+   "label_resolution": "no exact label for 'David Snell'; wikilink target title David_Snell_(composer) equals exact KG label 'David Snell (composer)' (unique, rdf:type Person)",
+   "decision": "resolved",
+   "reason": "Infobox 'Music by David Snell' = composer.",
+   "candidate": [
+    "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/a9fcb48bb805c333a063683a7df40615"
+   ],
+   "kg_label": "David Snell (composer)",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "da860cc04fc5-q3",
+   "note_label": "Target",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "Distributed by Target Release date 1979",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "364900b0545f497893e1be47c0c3df7c870036b72d7f6be18e71c990f670157e",
+   "label_resolution": "no exact rdfs:label; no wikilink",
+   "decision": "rejected",
+   "reason": "Unresolvable."
+  },
+  {
+   "query_id": "da860cc04fc5-q4",
+   "note_label": "Keith Cavele; Paul Cowan",
+   "note_role": "producer",
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "Produced by Keith Cavele Paul Cowan Joshua Sinclair",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "364900b0545f497893e1be47c0c3df7c870036b72d7f6be18e71c990f670157e",
+   "label_resolution": "no exact label for 'Keith Cavele' or 'Paul Cowan'",
+   "decision": "rejected",
+   "reason": "Unresolvable."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q1",
+   "note_label": "John Rathmell",
+   "note_role": "writer",
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "Written by Oliver Drake Bernard McConville John Rathmell",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "714d4969b69524298911ae4cc4329bdc36c1a4e15d3d1f6ca4cda5085607de2e",
+   "label_resolution": "no exact rdfs:label (Wikipedia redlink)",
+   "decision": "rejected",
+   "reason": "Unresolvable."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q4",
+   "note_label": "Republic Pictures",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "It was directed by Mack V. Wright, produced by Nat Levine and released by Republic Pictures.",
+   "token_match": true,
+   "whitespace_normalized_verbatim": false,
+   "page_sha256": "714d4969b69524298911ae4cc4329bdc36c1a4e15d3d1f6ca4cda5085607de2e",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Lead 'released by Republic Pictures' = distribution; wikilink Republic_Pictures.",
+   "candidate": [
+    "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074"
+   ],
+   "kg_label": "Republic Pictures",
+   "in_shortlist": false
+  },
+  {
+   "query_id": "feb3a3557e10-q1",
+   "note_label": "Metro-Goldwyn-Mayer",
+   "note_role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+   "quote": "Distributed by Metro-Goldwyn-Mayer Release date May 27, 1933",
+   "token_match": true,
+   "whitespace_normalized_verbatim": true,
+   "page_sha256": "c879ce316268dc94a295259bd5f9ade542b1705be730dbb05c46018c9cd9349f",
+   "label_resolution": "exact_label",
+   "decision": "resolved",
+   "reason": "Infobox 'Distributed by Metro-Goldwyn-Mayer'; wikilink Metro-Goldwyn-Mayer.",
+   "candidate": [
+    "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "kg_label": "Metro-Goldwyn-Mayer",
+   "in_shortlist": false
+  }
+ ],
+ "counts": {
+  "raw_records": 17,
+  "raw_accepted": 15,
+  "raw_rejected": 2,
+  "note_candidates": 22,
+  "note_resolved": 8,
+  "note_rejected": 14,
+  "verified_passages": 20,
+  "semantic_approvals": 0,
+  "old_fact_claims_seen": 0
+ },
+ "caveats": [
+  "All sources are en.wikipedia.org (shared provenance with DBpedia-derived KG).",
+  "Passages are (url, quote) pairs and role-agnostic in the adapter; each pair here was checked for every query that cites it.",
+  "c2a08801082a-q2 and other infobox quotes may still fail the adapter's subject binding when neither quote nor URL slug names the film (e.g. %22Pimpernel%22 slug).",
+  "No old_fact / complete_listing / contradiction claims exist in the raw records; semantic_approvals left empty."
+ ]
+}

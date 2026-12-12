@@ -1,0 +1,78 @@
+{
+  "investigations": 20,
+  "queries": 80,
+  "queries_with_records": 5,
+  "records_routed": 5,
+  "records_unroutable": 0,
+  "accepted_actions": {
+    "replace": 1,
+    "confirm": 2
+  },
+  "accepted_source_hosts": {
+    "en.wikipedia.org": 3
+  },
+  "by_group": {
+    "film_100/control/control": {
+      "investigations": 1,
+      "records": 0,
+      "accepted": 0,
+      "abstained": 4,
+      "rejected": 0
+    },
+    "film_100/test/missing": {
+      "investigations": 3,
+      "records": 1,
+      "accepted": 1,
+      "abstained": 11,
+      "rejected": 0
+    },
+    "film_100/test/wrong_object": {
+      "investigations": 3,
+      "records": 0,
+      "accepted": 0,
+      "abstained": 12,
+      "rejected": 0
+    },
+    "film_100/test/wrong_predicate": {
+      "investigations": 3,
+      "records": 2,
+      "accepted": 2,
+      "abstained": 10,
+      "rejected": 0
+    },
+    "film_1k/control/control": {
+      "investigations": 1,
+      "records": 0,
+      "accepted": 0,
+      "abstained": 4,
+      "rejected": 0
+    },
+    "film_1k/test/missing": {
+      "investigations": 3,
+      "records": 0,
+      "accepted": 0,
+      "abstained": 12,
+      "rejected": 0
+    },
+    "film_1k/test/wrong_object": {
+      "investigations": 3,
+      "records": 1,
+      "accepted": 0,
+      "abstained": 12,
+      "rejected": 1
+    },
+    "film_1k/test/wrong_predicate": {
+      "investigations": 3,
+      "records": 1,
+      "accepted": 0,
+      "abstained": 12,
+      "rejected": 1
+    }
+  },
+  "passage_verification": "required",
+  "verified_passages": 5,
+  "accepted_sources_shared_with_dbpedia": 3,
+  "accepted_entries_only_wikipedia_wikidata": 3,
+  "semantic_verification": "required",
+  "semantic_approvals": 0
+}

@@ -1,0 +1,46 @@
+replay film_100 seed-00 (calibration) scored in 2.7s
+replay film_100 seed-01 (calibration) scored in 2.8s
+replay film_100 seed-02 (calibration) scored in 2.8s
+replay film_100 seed-03 (calibration) scored in 2.9s
+replay film_100 control (control) scored in 2.9s
+replay film_100 seed-04 (test) scored in 2.9s
+replay film_100 seed-05 (test) scored in 2.9s
+replay film_100 seed-06 (test) scored in 2.9s
+replay film_100 seed-07 (test) scored in 3.0s
+replay film_100 seed-08 (test) scored in 2.9s
+replay film_100 seed-09 (test) scored in 3.0s
+replay film_1k seed-00 (calibration) scored in 56.1s
+replay film_1k seed-01 (calibration) scored in 58.5s
+replay film_1k seed-02 (calibration) scored in 59.1s
+replay film_1k seed-03 (calibration) scored in 62.9s
+replay film_1k control (control) scored in 63.0s
+replay film_1k seed-04 (test) scored in 62.2s
+replay film_1k seed-05 (test) scored in 62.6s
+replay film_1k seed-06 (test) scored in 63.8s
+replay film_1k seed-07 (test) scored in 63.1s
+replay film_1k seed-08 (test) scored in 62.8s
+replay film_1k seed-09 (test) scored in 63.6s
+{
+  "parity": {
+    "saved": "/Users/nadimkhamis/Documents/AI knowledge graph project/data/benchmark/transE-generalized-v1",
+    "compared_cases": 22,
+    "mismatched_cases": 0
+  },
+  "packet": {
+    "sha256": "00d89ed3cb07645ac54b4805a79eeba646df698127c2e10186c482831ea6375f",
+    "investigations": 20,
+    "evidence_records": 44,
+    "unroutable": 0,
+    "evidence_sha256": "1d56396b5dae6de8e52dc275f9ea32033cf80eaafb989fe6992fa888e8dac99e",
+    "verified_passages_sha256": "1e76719e07096b8005469d8378b4c7aa2767a1f87b27f050b7853a7c4f962487",
+    "semantic_approvals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "accepted": 28,
+    "abstained": 52,
+    "rejected": 16,
+    "passage_verification": "required",
+    "semantic_verification": "required"
+  }
+}
+Wrote results to data/benchmark/hybrid-gpt-connected
+.venv/bin/python -u benchmark_hybrid.py replay --packet  --evidence        983.24s user 3.16s system 99% cpu 16:26.92 total
+exit=0 wall=987s

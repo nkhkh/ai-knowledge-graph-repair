@@ -1,0 +1,855 @@
+{
+  "unroutable": [],
+  "investigations": [
+    {
+      "investigation_id": "1263a2c009f4",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "1263a2c009f4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/director> <http://kg.org/resource/d9c16032aad12d656b756fdef9062115> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "1263a2c009f4-q2",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "1263a2c009f4-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "af1df1fb72d4",
+      "accepted": [
+        {
+          "query_id": "af1df1fb72d4-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb> <http://kg.org/ontology/distribution> <http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea> .",
+          "candidate": "<http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb> <http://kg.org/ontology/producer> <http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "867a4c6323fadabb17a690cbe96039ec89055f2ec69c9c3eae2de8e90ec8d54e",
+              "quote_excerpt": "Produced by Albert Lewin Starring Lawrence Tibbett",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "af1df1fb72d4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "bec57572db7c",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "bec57572db7c-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "bec57572db7c-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "bec57572db7c-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "05cc61702fde",
+      "accepted": [
+        {
+          "query_id": "05cc61702fde-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/distribution> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "candidate": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/starring> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "c8f7e5e7ec7d4b4264456a6b5d9d4fa4354286364ab3a47e1e8303589c134618",
+              "quote_excerpt": "Strange Justice is a 1932 American pre-Code drama film directed by Victor Schertzinger, written by William A. Drake, and starring Marian Marsh, Reginald Denny, ",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "05cc61702fde-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "05cc61702fde-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "ed0134c5b7ed",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "ed0134c5b7ed-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/distribution> <http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "ed0134c5b7ed-q2",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "ed0134c5b7ed-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1c75d47fac43",
+      "accepted": [
+        {
+          "query_id": "1c75d47fac43-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> .",
+          "candidate": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/production> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "d6764eb58f5fda5cc650b4343597d40854c19dc0589a100025886063843a6f69",
+              "quote_excerpt": "Maisie Was a Lady is a 1941 American comedy drama film directed by Edwin L. Marin and starring Ann Sothern, Lew Ayres and Maureen O'Sullivan. [1] Produced and d",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "1c75d47fac43-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1c75d47fac43-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1c75d47fac43-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "1c75d47fac43-q4",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6868fb9b0573",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "6868fb9b0573-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "6868fb9b0573-q2",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "6868fb9b0573-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "3784daf473bd",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "3784daf473bd-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "3784daf473bd-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "3784daf473bd-q2",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "9782b6fb83df",
+      "accepted": [
+        {
+          "query_id": "9782b6fb83df-q1",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> .",
+          "candidate": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/85e4bdd29d247092bbaed02ab7f62a79> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "655d1ba6c357df8bde757c2302bfec2fe4fd306dc5b84f02b71ddf8ad9716001",
+              "quote_excerpt": "Distributed by Producers Releasing Corporation Release date June 10, 1946",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        },
+        {
+          "query_id": "9782b6fb83df-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> .",
+          "candidate": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/writer> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "76b28f6dac5cac3c363f35911e72b6bc8edd3fd77b854740345eb1058e661bdf",
+              "quote_excerpt": "Screenplay by Fred Myton Story by Brett Halliday Produced by Sigmund Neufeld",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "9782b6fb83df-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "9782b6fb83df-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "9782b6fb83df-q3",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 3,
+          "query_id": "9782b6fb83df-q4",
+          "reason": "quote_lacks_role"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "4448b650a703",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "4448b650a703-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "4448b650a703-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "4448b650a703-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 2,
+          "query_id": "4448b650a703-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "da860cc04fc5",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "da860cc04fc5-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "da860cc04fc5-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "da860cc04fc5-q2",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6b252606fdc5",
+      "accepted": [
+        {
+          "query_id": "6b252606fdc5-q1",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/producer> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> .",
+          "candidate": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/producer> <http://kg.org/resource/1551deef6e5b3609dcac1b712cfb4c1d> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "fd1075896c9030168aea63fc02e8197f8ec1eec9afdca954d060b77f23d7cc20",
+              "quote_excerpt": "Produced by George Pal",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "6b252606fdc5-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "6b252606fdc5-q2",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 1,
+          "query_id": "6b252606fdc5-q4",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c88da5dc91f6",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "c88da5dc91f6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "c88da5dc91f6-q2",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "c88da5dc91f6-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1b755d977b71",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "1b755d977b71-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "1b755d977b71-q1",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "1b755d977b71-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "7452ce082ddb",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "7452ce082ddb-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 1,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 2,
+          "query_id": "7452ce082ddb-q4",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 3,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "48faa82f3ba6",
+      "accepted": [
+        {
+          "query_id": "48faa82f3ba6-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/composer> <http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78> .",
+          "candidate": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/composer> <http://kg.org/resource/687f5e69e93e0876e0ad43f568140f81> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Post_(film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "dfccb0fb68b43686535e96b5492f309e2c1d385c1c1607785ef55e17f76f3cbb",
+              "quote_excerpt": "The Post Theatrical release poster Directed by Steven Spielberg Written by Josh Singer Liz Hannah Produced by Steven Spielberg Kristie Macosko Krieger Amy Pasca",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/cinematographer> <http://kg.org/resource/9fd4ce93423d04e14a13d6b5b2ad1ab5> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 1,
+          "query_id": "48faa82f3ba6-q3",
+          "reason": "new_entity_without_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "cd1557b037ea",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "cd1557b037ea-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "d7cffe4b82de",
+      "accepted": [
+        {
+          "query_id": "d7cffe4b82de-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/distribution> <http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d> .",
+          "candidate": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/cinematographer> <http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "2bd8996aa4ce5ce906b2e218974757f564a2903bd68a39e6f24e722b6817361d",
+              "quote_excerpt": "Cinematography Harold Rosson Edited by Ralph E. Winters",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "d7cffe4b82de-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "d7cffe4b82de-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 2,
+          "query_id": "d7cffe4b82de-q3",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "feb3a3557e10",
+      "accepted": [
+        {
+          "query_id": "feb3a3557e10-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/419583818793bbd1444b63a675949caf> <http://kg.org/ontology/distribution> <http://kg.org/resource/6324248aaa2484cf83de62d54adde40c> .",
+          "candidate": "<http://kg.org/resource/419583818793bbd1444b63a675949caf> <http://kg.org/ontology/writer> <http://kg.org/resource/6324248aaa2484cf83de62d54adde40c> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "fa4711974b0ae2ab2730cc788717a4a45b4ae4058783b4d6392c5530766dffb1",
+              "quote_excerpt": "Written by Carl Harbaugh Hal Roach H. M. Walker Hal Yates",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "feb3a3557e10-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "feb3a3557e10-q3",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 2,
+          "query_id": "feb3a3557e10-q1",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c2a08801082a",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "c2a08801082a-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "c2a08801082a-q2",
+          "reason": "new_entity_without_label"
+        },
+        {
+          "record": 1,
+          "query_id": "c2a08801082a-q4",
+          "reason": "quote_lacks_entity"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+ "verifier": "independent research verifier, investigations 0-9",
+ "date": "2026-12-12",
+ "inputs_used": [
+  "data/benchmark/hybrid-v1-packet/packet.json (public packet only)",
+  "/tmp/kg-hybrid-v1-raw-a.jsonl",
+  "/tmp/kg-hybrid-v1-notes-a.json",
+  "hybrid_evidence.py (page_text, tokens, check_source, record schema)",
+  "data/raw/film_100/data_agg.nt and data/raw/film_1k/data_agg.nt: rdfs:label and rdf:type rows only",
+  "public web (re-fetched pages below)"
+ ],
+ "inputs_not_used": [
+  "packet private/ directory",
+  "benchmark gold / manifests",
+  "reports",
+  "previous lookups",
+  "recovery feedback",
+  "raw-b / notes-b files"
+ ],
+ "fetches": {
+  "method": "curl -L, one GET per URL, 2026-12-12, no redirects observed",
+  "urls": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Love_in_Every_Port",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Post_(film)",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+    "host": "en.wikipedia.org",
+    "http_status": 200
+   },
+   {
+    "url": "https://www.boxofficemojo.com/title/tt0101412/credits/",
+    "host": "www.boxofficemojo.com",
+    "http_status": 200
+   },
+   {
+    "url": "https://www.boxofficemojo.com/title/tt0949731/",
+    "host": "www.boxofficemojo.com",
+    "http_status": 200
+   },
+   {
+    "url": "https://www.boxofficemojo.com/title/tt6294822/",
+    "host": "www.boxofficemojo.com",
+    "http_status": 200
+   },
+   {
+    "url": "https://www.boxofficemojo.com/title/tt6294822/credits/",
+    "host": "www.boxofficemojo.com",
+    "http_status": 200
+   }
+  ],
+  "hosts": {
+   "en.wikipedia.org": 10,
+   "www.boxofficemojo.com": 4
+  },
+  "arbitrary_urls_followed": 0
+ },
+ "existence_check": "Each quote checked two ways on the fetched page: hybrid_evidence token containment over page_text(), and whitespace-normalized verbatim containment over tag-stripped text (spaces before punctuation/inside brackets removed, per researcher's method note). All 24 raw and 13 note quotes passed both.",
+ "raw_records": [
+  {
+   "raw_line": 0,
+   "query_id": "05cc61702fde-q2",
+   "candidate": [
+    "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/c78f89f06a7230857abdcd2055517696"
+   ],
+   "claimed_object_label": "Irving Pichel",
+   "source_url": "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Lead sentence: 'starring ... Irving Pichel'; wikilink /wiki/Irving_Pichel; film = Strange Justice (1932)."
+  },
+  {
+   "raw_line": 1,
+   "query_id": "05cc61702fde-q3",
+   "candidate": [
+    "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/fc2d7acca1a8dc601d84e37565dfc31a"
+   ],
+   "claimed_object_label": "RKO Pictures",
+   "source_url": "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "'It was released on October 7, 1932, by RKO Pictures' (released by = distribution); wikilink /wiki/RKO_Pictures."
+  },
+  {
+   "raw_line": 2,
+   "query_id": "1263a2c009f4-q2",
+   "candidate": [
+    "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/25ce5f52dccf92add98f995c958d0393"
+   ],
+   "claimed_object_label": "Cinerama Releasing Corporation",
+   "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Distributed by Cinerama Releasing Corporation'; wikilink matches; lead confirms 1974 film Catch My Soul."
+  },
+  {
+   "raw_line": 3,
+   "query_id": "1263a2c009f4-q3",
+   "candidate": [
+    "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/f6655658f1c39e96e0497582c4baa0ed"
+   ],
+   "claimed_object_label": "Tony Joe White",
+   "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Music by Tony Joe White' (quote ends on Music by credit; he is also listed under Starring, irrelevant to composer role); wikilink /wiki/Tony_Joe_White."
+  },
+  {
+   "raw_line": 4,
+   "query_id": "1b755d977b71-q1",
+   "candidate": [
+    "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/7affe2d9c35bd28ce256d3d509b64c55"
+   ],
+   "claimed_object_label": "Tak Sakaguchi",
+   "source_url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Screenplay by Tak Sakaguchi' (screenplay = writer credit); lead says he also wrote the film."
+  },
+  {
+   "raw_line": 5,
+   "query_id": "1b755d977b71-q3",
+   "candidate": [
+    "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/0dcc54610c67b1224fbae8db461ef0d1"
+   ],
+   "claimed_object_label": "Shōei",
+   "source_url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Starring Tak Sakaguchi Shōei'; wikilink /wiki/Shōei; KG has a single Person labelled 'Shōei'."
+  },
+  {
+   "raw_line": 6,
+   "query_id": "1c75d47fac43-q2",
+   "candidate": [
+    "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "claimed_object_label": "Metro-Goldwyn-Mayer",
+   "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Lead 'Produced and distributed by Metro-Goldwyn-Mayer' supports production role (candidate is production, not composer)."
+  },
+  {
+   "raw_line": 7,
+   "query_id": "1c75d47fac43-q4",
+   "candidate": [
+    "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/a9fcb48bb805c333a063683a7df40615"
+   ],
+   "claimed_object_label": "David Snell (composer)",
+   "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Music by David Snell'; wikilink /wiki/David_Snell_(composer) matches KG label disambiguator."
+  },
+  {
+   "raw_line": 8,
+   "query_id": "3784daf473bd-q1",
+   "candidate": [
+    "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "claimed_object_label": "Metro-Goldwyn-Mayer",
+   "source_url": "https://en.wikipedia.org/wiki/Love_in_Every_Port",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Production company Metro-Goldwyn-Mayer'; film = Love in Every Port (1931)."
+  },
+  {
+   "raw_line": 9,
+   "query_id": "3784daf473bd-q2",
+   "candidate": [
+    "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "claimed_object_label": "Metro-Goldwyn-Mayer",
+   "source_url": "https://en.wikipedia.org/wiki/Love_in_Every_Port",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Distributed by Metro-Goldwyn-Mayer'."
+  },
+  {
+   "raw_line": 10,
+   "query_id": "4448b650a703-q1",
+   "candidate": [
+    "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/8b20a7b109b96fa3b9f04c5174dc8581"
+   ],
+   "claimed_object_label": "New Line Cinema",
+   "source_url": "https://www.boxofficemojo.com/title/tt0101412/credits/",
+   "host": "www.boxofficemojo.com",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Box Office Mojo credits page for 'Beastmaster 2: Through the Portal of Time (1991)': 'Domestic Distributor: New Line Cinema'. Independent of Wikipedia."
+  },
+  {
+   "raw_line": 11,
+   "query_id": "4448b650a703-q1",
+   "candidate": [
+    "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/8b20a7b109b96fa3b9f04c5174dc8581"
+   ],
+   "claimed_object_label": "New Line Cinema",
+   "source_url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Distributed by New Line Cinema'; wikilink /wiki/New_Line_Cinema."
+  },
+  {
+   "raw_line": 12,
+   "query_id": "4448b650a703-q3",
+   "candidate": [
+    "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/686b04d093ac9cbeed5856782cd4c0f3"
+   ],
+   "claimed_object_label": "Sylvio Tabet",
+   "source_url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Quote ends 'Produced by Sylvio Tabet' (he also appears under Screenplay by; producer credit is explicit); wikilink /wiki/Sylvio_Tabet."
+  },
+  {
+   "raw_line": 13,
+   "query_id": "48faa82f3ba6-q1",
+   "candidate": [
+    "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+   ],
+   "claimed_object_label": "20th Century Fox",
+   "source_url": "https://www.boxofficemojo.com/title/tt6294822/",
+   "host": "www.boxofficemojo.com",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Box Office Mojo 'The Post (2017) ... Domestic Distributor: 20th Century Fox'."
+  },
+  {
+   "raw_line": 14,
+   "query_id": "48faa82f3ba6-q3",
+   "candidate": [
+    "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+   ],
+   "claimed_object_label": "20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/The_Post_(film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Production companies 20th Century Fox' (first listed); links to /wiki/20th_Century_Fox and /wiki/20th_Century_Studios = same company, renamed."
+  },
+  {
+   "raw_line": 15,
+   "query_id": "6868fb9b0573-q2",
+   "candidate": [
+    "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c"
+   ],
+   "claimed_object_label": "USA Films",
+   "source_url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Distributed by USA Films (United States)'; partial (territorial) distributor, still a valid distribution credit; wikilink /wiki/USA_Films."
+  },
+  {
+   "raw_line": 16,
+   "query_id": "6868fb9b0573-q3",
+   "candidate": [
+    "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+    "http://kg.org/ontology/director",
+    "http://kg.org/resource/f0de19afe91956dd05b1d1bd4a9807b0"
+   ],
+   "claimed_object_label": "Spike Jonze",
+   "source_url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Lead 'directed by Spike Jonze'."
+  },
+  {
+   "raw_line": 17,
+   "query_id": "6b252606fdc5-q2",
+   "candidate": [
+    "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "claimed_object_label": "Metro-Goldwyn-Mayer",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Production companies Metro-Goldwyn-Mayer' (labels.object given; out-of-shortlist predicate, same observed object). Does not support the shortlisted distribution->MGM candidate."
+  },
+  {
+   "raw_line": 18,
+   "query_id": "6b252606fdc5-q3",
+   "candidate": [
+    "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+   ],
+   "claimed_object_label": "Loews Cineplex Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "reject",
+   "reason": "Text says 'Distributed by Loew's, Inc.' (link /wiki/Loew's,_Inc.). Candidate label 'Loews Cineplex Entertainment' is not in the quote; Loew's, Inc. (MGM parent) vs Loews Cineplex (theatre chain) is not the same legal entity, the only equation is a Wikipedia redirect (same shared source, not independent). KG also has a separate 'Loew's Inc.' node, so identity is ambiguous."
+  },
+  {
+   "raw_line": 19,
+   "query_id": "6b252606fdc5-q4",
+   "candidate": [
+    "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/99d3e615279b79ff312d6b297192d7e8"
+   ],
+   "claimed_object_label": "Russell Garcia (composer)",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Music by Russell Garcia'; wikilink /wiki/Russell_Garcia_(composer) matches KG label."
+  },
+  {
+   "raw_line": 20,
+   "query_id": "7452ce082ddb-q1",
+   "candidate": [
+    "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+   ],
+   "claimed_object_label": "20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Body: 'theatrically released in the United States by 20th Century Fox'."
+  },
+  {
+   "raw_line": 21,
+   "query_id": "7452ce082ddb-q1",
+   "candidate": [
+    "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+   ],
+   "claimed_object_label": "20th Century Fox",
+   "source_url": "https://www.boxofficemojo.com/title/tt0949731/",
+   "host": "www.boxofficemojo.com",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Box Office Mojo 'The Happening (2008) ... Domestic Distributor: 20th Century Fox'."
+  },
+  {
+   "raw_line": 22,
+   "query_id": "7452ce082ddb-q3",
+   "candidate": [
+    "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/1a68886d25fb6cce0719f4ce0fac8056"
+   ],
+   "claimed_object_label": "Spyglass Media Group",
+   "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "reject",
+   "reason": "Text says 'Spyglass Entertainment' (link /wiki/Spyglass_Entertainment). Spyglass Media Group is a different, later company; the local dataset itself has two distinct Company nodes ('Spyglass Entertainment' 909581610ab0ec472550df06adf56be6 and 'Spyglass Media Group' 1a68886d25fb6cce0719f4ce0fac8056). Successor mapping is an assumption, not identity."
+  },
+  {
+   "raw_line": 23,
+   "query_id": "7452ce082ddb-q4",
+   "candidate": [
+    "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+    "http://kg.org/ontology/production",
+    "http://kg.org/resource/cb7ca1cf106f5f95505a5e03717b3942"
+   ],
+   "claimed_object_label": "Blinding Edge Pictures",
+   "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+   "host": "en.wikipedia.org",
+   "http_status": 200,
+   "redirected": false,
+   "passage_exists_token_match": true,
+   "passage_exists_whitespace_normalized": true,
+   "decision": "accept",
+   "reason": "Infobox 'Production companies ... Blinding Edge Pictures' (quote ends on it); wikilink matches."
+  }
+ ],
+ "note_candidates": [
+  {
+   "note": 0,
+   "label": "Patrick McGoohan",
+   "role": "director",
+   "passage_verified": true,
+   "label_match": "exact, unique",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "iri": "http://kg.org/resource/d9c16032aad12d656b756fdef9062115",
+   "rdf_type": [
+    "Person"
+   ],
+   "query_id": "1263a2c009f4-q4",
+   "decision": "resolved",
+   "why": "missing-director query for this film; role explicit ('Directed by'); lead also says directed by Patrick McGoohan."
+  },
+  {
+   "note": 1,
+   "label": "Metromedia Productions",
+   "role": "production",
+   "passage_verified": true,
+   "label_match": "none",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact label; also no production query in this investigation."
+  },
+  {
+   "note": 2,
+   "label": "There's Entertainment",
+   "role": "distribution",
+   "passage_verified": true,
+   "label_match": "none",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact label."
+  },
+  {
+   "note": 3,
+   "label": "Loew's Inc.",
+   "role": "distribution",
+   "passage_verified": true,
+   "label_match": "exact, unique (5310f25c53a29d24ea02847d6e45fd1f, Company)",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "query_id_candidate": "1c75d47fac43-q3",
+   "decision": "rejected_ambiguous",
+   "why": "Loew's/Loews ambiguity: the source's own link resolves 'Loew's Inc.' to Loews Cineplex Entertainment, which this film already has as a distinct KG node (93620404...). Two KG company nodes plausibly denote the source's company; no independent disambiguation picks one."
+  },
+  {
+   "note": 4,
+   "label": "R. J. Robertson; Ken Hauser; Doug Miles",
+   "role": "writer",
+   "passage_verified": true,
+   "label_match": "none for any of the three",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact labels."
+  },
+  {
+   "note": 5,
+   "label": "Republic Pictures; Les Films 21",
+   "role": "production",
+   "passage_verified": true,
+   "label_match": "Republic Pictures exact (5ce5bc11..., Company); Les Films 21 none",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no production query in investigation 4448b650a703 (no legal query to attach); Republic Pictures would also be ambiguous (1935-67 studio vs 1980s Republic Pictures)."
+  },
+  {
+   "note": 6,
+   "label": "John Williams",
+   "role": "composer",
+   "passage_verified": true,
+   "label_match": "exact, unique",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "iri": "http://kg.org/resource/687f5e69e93e0876e0ad43f568140f81",
+   "rdf_type": [
+    "Person"
+   ],
+   "query_id": "48faa82f3ba6-q2",
+   "decision": "resolved",
+   "why": "BOM credits quote 'Composer John Williams' verified (page header 'The Post (2017)') but does not name the film in-quote; resolved record cites the verified Wikipedia infobox passage containing 'Music by John Williams' (raw line 14) so the film is bound."
+  },
+  {
+   "note": 7,
+   "label": "Janusz Kamiński",
+   "role": "cinematographer",
+   "passage_verified": true,
+   "label_match": "exact, unique",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "iri": "http://kg.org/resource/9fd4ce93423d04e14a13d6b5b2ad1ab5",
+   "rdf_type": [
+    "Person"
+   ],
+   "query_id": "48faa82f3ba6-q4",
+   "decision": "resolved",
+   "why": "missing-cinematographer query; cinematographer is allowed in this investigation."
+  },
+  {
+   "note": 8,
+   "label": "Universal Pictures International",
+   "role": "distribution",
+   "passage_verified": true,
+   "label_match": "none (KG has 'Universal Pictures', not the same label)",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact label; no fuzzy mapping to Universal Pictures."
+  },
+  {
+   "note": 9,
+   "label": "George Pal",
+   "role": "producer",
+   "passage_verified": true,
+   "label_match": "exact, unique",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "iri": "http://kg.org/resource/1551deef6e5b3609dcac1b712cfb4c1d",
+   "rdf_type": [
+    "Person"
+   ],
+   "query_id": "6b252606fdc5-q1",
+   "decision": "resolved",
+   "why": "wrong_object producer query; 'Produced by George Pal'."
+  },
+  {
+   "note": 10,
+   "label": "Galaxy Films",
+   "role": "production",
+   "passage_verified": true,
+   "label_match": "none",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact label."
+  },
+  {
+   "note": 11,
+   "label": "Tak Fujimoto",
+   "role": "cinematographer",
+   "passage_verified": true,
+   "label_match": "none",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "no exact label."
+  },
+  {
+   "note": 12,
+   "label": "20th Century Fox",
+   "role": "production",
+   "passage_verified": true,
+   "label_match": "exact, unique",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "iri": "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78",
+   "rdf_type": [
+    "Company"
+   ],
+   "query_id": "7452ce082ddb-q1",
+   "decision": "resolved",
+   "why": "same object as the wrong_predicate query's observed object; production is allowed. Attached to q1 only (q3/q4 are about other companies; no evidence Spyglass/Blinding Edge are wrong)."
+  },
+  {
+   "note": "extra",
+   "label": "Loew's, Inc.",
+   "role": "distribution",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "label_match": "not exact (KG label is \"Loew's Inc.\", no comma)",
+   "method": "exact rdfs:label string match (also NFC-equal) in data/raw/film_100+film_1k data_agg.nt; type from explicit rdf:type rows only",
+   "decision": "unresolved",
+   "why": "exact-label rule; and same Loew's ambiguity as note 3."
+  }
+ ],
+ "old_fact": {
+  "raw_records_with_old_fact": 0,
+  "approved": 0,
+  "note": "No contradiction or complete-listing claim present or independently verified; semantic_approvals left empty."
+ },
+ "counts": {
+  "raw_records": 24,
+  "raw_accepted": 22,
+  "raw_rejected": 2,
+  "note_candidates": 13,
+  "note_resolved_records": 5,
+  "verified_passages": 26,
+  "semantic_approvals": 0
+ },
+ "limits": [
+  "Wikipedia shares provenance with DBpedia (flagged by the adapter); only BOM gives independent confirmation (3 distribution records + 1 unused composer credit).",
+  "Role/identity judged by reading quote, infobox wikilink targets and lead sentence; no AFI/TCM (researcher reported 403/home-page).",
+  "Per-case presence and role legality are left to the evidence adapter."
+ ]
+}

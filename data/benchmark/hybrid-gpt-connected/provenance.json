@@ -1,0 +1,86 @@
+{
+  "investigations": 20,
+  "queries": 80,
+  "queries_with_records": 38,
+  "records_routed": 44,
+  "records_unroutable": 0,
+  "accepted_actions": {
+    "confirm": 21,
+    "replace": 5,
+    "add": 2
+  },
+  "accepted_source_hosts": {
+    "en.wikipedia.org": 19,
+    "www.rottentomatoes.com": 2,
+    "letterboxd.com": 1,
+    "www.latimes.com": 1,
+    "theannapurnaexpress.com": 1,
+    "www.youtube.com": 2,
+    "variety.com": 1,
+    "www.bbfc.co.uk": 1
+  },
+  "by_group": {
+    "film_100/control/control": {
+      "investigations": 1,
+      "records": 2,
+      "accepted": 2,
+      "abstained": 2,
+      "rejected": 0
+    },
+    "film_100/test/missing": {
+      "investigations": 3,
+      "records": 5,
+      "accepted": 5,
+      "abstained": 7,
+      "rejected": 0
+    },
+    "film_100/test/wrong_object": {
+      "investigations": 3,
+      "records": 7,
+      "accepted": 3,
+      "abstained": 9,
+      "rejected": 4
+    },
+    "film_100/test/wrong_predicate": {
+      "investigations": 3,
+      "records": 8,
+      "accepted": 5,
+      "abstained": 7,
+      "rejected": 3
+    },
+    "film_1k/control/control": {
+      "investigations": 1,
+      "records": 2,
+      "accepted": 2,
+      "abstained": 2,
+      "rejected": 0
+    },
+    "film_1k/test/missing": {
+      "investigations": 3,
+      "records": 8,
+      "accepted": 7,
+      "abstained": 5,
+      "rejected": 1
+    },
+    "film_1k/test/wrong_object": {
+      "investigations": 3,
+      "records": 4,
+      "accepted": 2,
+      "abstained": 10,
+      "rejected": 2
+    },
+    "film_1k/test/wrong_predicate": {
+      "investigations": 3,
+      "records": 8,
+      "accepted": 2,
+      "abstained": 10,
+      "rejected": 6
+    }
+  },
+  "passage_verification": "required",
+  "verified_passages": 36,
+  "accepted_sources_shared_with_dbpedia": 19,
+  "accepted_entries_only_wikipedia_wikidata": 19,
+  "semantic_verification": "required",
+  "semantic_approvals": 0
+}

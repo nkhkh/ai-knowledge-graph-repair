@@ -1,0 +1,440 @@
+{
+ "packet": "data/benchmark/hybrid-v1-packet/packet.json",
+ "investigations": [
+  "9782b6fb83df",
+  "af1df1fb72d4",
+  "bec57572db7c",
+  "c2a08801082a",
+  "c88da5dc91f6",
+  "cd1557b037ea",
+  "d7cffe4b82de",
+  "da860cc04fc5",
+  "ed0134c5b7ed",
+  "feb3a3557e10"
+ ],
+ "generated_utc": "2026-12-12T02:19:10Z",
+ "sources_note": "All quotes from English Wikipedia (flagged: shared ancestry with DBpedia-derived KG). Infobox quotes join heading/value lines with single spaces (rendered text has line breaks); film identity from URL slug. AFI catalog returned HTTP 403; TCM redirected to homepage; BFI collections returned 502; no non-Wikipedia credited page could be fetched for verbatim quoting.",
+ "elapsed": "~25 min wall clock for the 10 investigations (not per-query timed)",
+ "queries": [
+  {
+   "query_id": "9782b6fb83df-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Cannon Film Distributors not named; page gives a different distributor, no IRI for it in packet candidates",
+   "unmatched_source_candidates": [
+    {
+     "label": "Producers Releasing Corporation",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+     "quote": "Distributed by Producers Releasing Corporation Release date June 10, 1946"
+    }
+   ]
+  },
+  {
+   "query_id": "9782b6fb83df-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "listed candidate c1 confirmed",
+   "unmatched_source_candidates": [
+    {
+     "label": "Fred Myton",
+     "role": "writer",
+     "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+     "quote": "directed by Sam Newfield and written by Fred Myton"
+    }
+   ]
+  },
+  {
+   "query_id": "9782b6fb83df-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "9782b6fb83df-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Cannon Film Distributors not named as distributor",
+   "unmatched_source_candidates": [
+    {
+     "label": "Producers Releasing Corporation",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+     "quote": "The film was released on June 10, 1946, by Producers Releasing Corporation."
+    }
+   ]
+  },
+  {
+   "query_id": "af1df1fb72d4-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "United Artists not named; infobox distributor is Loew's Inc. (wikilinked to Loews Cineplex Entertainment, a known co-credit label without candidate IRI)",
+   "unmatched_source_candidates": [
+    {
+     "label": "Loew's Inc.",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+     "quote": "Production company Metro-Goldwyn-Mayer Distributed by Loew's Inc."
+    }
+   ]
+  },
+  {
+   "query_id": "af1df1fb72d4-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "listed candidate c1 confirmed"
+  },
+  {
+   "query_id": "af1df1fb72d4-q3",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "United Artists not named as distributor",
+   "unmatched_source_candidates": [
+    {
+     "label": "Loew's Inc.",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+     "quote": "Production company Metro-Goldwyn-Mayer Distributed by Loew's Inc."
+    }
+   ]
+  },
+  {
+   "query_id": "af1df1fb72d4-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "J. Walter Ruben not named on page; only producer credited is Albert Lewin (single infobox entry is not treated as complete listing)"
+  },
+  {
+   "query_id": "bec57572db7c-q1",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "bec57572db7c-q2",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Universal Pictures not named; distributor listed is Warner Bros. Pictures (already the observed triple, q1)"
+  },
+  {
+   "query_id": "bec57572db7c-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "bec57572db7c-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Jack L. Warner (d. 1978) not named as producer of the 2022 film; producers listed are Flynn, H. Garcia, Johnson, D. Garcia",
+   "unmatched_source_candidates": [
+    {
+     "label": "Hiram Garcia",
+     "role": "producer",
+     "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+     "quote": "Produced by Beau Flynn Hiram Garcia Dwayne Johnson Dany Garcia"
+    }
+   ]
+  },
+  {
+   "query_id": "c2a08801082a-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "General Film Distributors not named; Mutz Greenbaum is credited as cinematographer, not distributor; UK distributor is Anglo-American Film Corporation, US sale to United Artists",
+   "unmatched_source_candidates": [
+    {
+     "label": "Anglo-American Film Corporation",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+     "quote": "Distributed by Anglo-American Film Corporation (UK) Release date 26 July 1941"
+    },
+    {
+     "label": "Mutz Greenbaum",
+     "role": "cinematographer",
+     "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+     "quote": "Cinematography Mutz Greenbaum Edited by Sidney Cole"
+    }
+   ]
+  },
+  {
+   "query_id": "c2a08801082a-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "c2a08801082a-q3",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "General Film Distributors not named",
+   "unmatched_source_candidates": [
+    {
+     "label": "United Artists (US)",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+     "quote": "The film was sold to United Artists in the US in what was called \"the most satisfactory deal ever recorded in the long story of British films"
+    }
+   ]
+  },
+  {
+   "query_id": "c2a08801082a-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Metro-Goldwyn-Mayer not named as production company; page credits British National Films (known co-credit label, no candidate IRI)",
+   "unmatched_source_candidates": [
+    {
+     "label": "British National Films",
+     "role": "production",
+     "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+     "quote": "Production company British National Films Distributed by Anglo-American Film Corporation (UK)"
+    }
+   ]
+  },
+  {
+   "query_id": "c88da5dc91f6-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "H. M. Walker (Hal Roach-era writer) not named; writer credited is Rhythm Paudel",
+   "unmatched_source_candidates": [
+    {
+     "label": "Rhythm Paudel",
+     "role": "writer",
+     "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+     "quote": "Jatrai Jatra (Nepali: जात्रै जात्रा) is a 2019 Nepalese comedy thriller film, directed by Pradip Bhattarai and written by Rhythm Paudel."
+    }
+   ]
+  },
+  {
+   "query_id": "c88da5dc91f6-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "c88da5dc91f6-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "c88da5dc91f6-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Warner Bros. Pictures not named; distributors listed are Station 5 (Kathmandu) and FD (Nepal)",
+   "unmatched_source_candidates": [
+    {
+     "label": "Station 5 (Kathmandu); FD (Nepal)",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+     "quote": "Distributed by Station 5 (Kathmandu) FD (Nepal) Release date"
+    }
+   ]
+  },
+  {
+   "query_id": "cd1557b037ea-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "H. M. Walker not named; no writer credit on page"
+  },
+  {
+   "query_id": "cd1557b037ea-q2",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Warner Bros. Pictures not named; no distributor in infobox"
+  },
+  {
+   "query_id": "cd1557b037ea-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed",
+   "unmatched_source_candidates": [
+    {
+     "label": "Peter Byck",
+     "role": "director",
+     "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+     "quote": "Carbon Nation is a 2010 documentary film by Peter Byck"
+    }
+   ]
+  },
+  {
+   "query_id": "cd1557b037ea-q4",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed",
+   "unmatched_source_candidates": [
+    {
+     "label": "Peter Byck",
+     "role": "director",
+     "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+     "quote": "Directed by Peter Byck Produced by Peter Byck"
+    }
+   ]
+  },
+  {
+   "query_id": "d7cffe4b82de-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Loews Cineplex Entertainment / Loew's not named on this page; distributor given is Metro-Goldwyn-Mayer (known co-credit label, no candidate IRI)",
+   "unmatched_source_candidates": [
+    {
+     "label": "Metro-Goldwyn-Mayer",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+     "quote": "The film was released on March 14, 1941, by Metro-Goldwyn-Mayer."
+    }
+   ]
+  },
+  {
+   "query_id": "d7cffe4b82de-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "listed candidate c1 confirmed"
+  },
+  {
+   "query_id": "d7cffe4b82de-q3",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Loews not named as distributor",
+   "unmatched_source_candidates": [
+    {
+     "label": "Metro-Goldwyn-Mayer",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+     "quote": "Production company Metro-Goldwyn-Mayer Distributed by Metro-Goldwyn-Mayer"
+    }
+   ]
+  },
+  {
+   "query_id": "d7cffe4b82de-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "William Axt not named; music credited to David Snell (known co-credit label, no candidate IRI)",
+   "unmatched_source_candidates": [
+    {
+     "label": "David Snell",
+     "role": "composer",
+     "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+     "quote": "Music by David Snell Production company Metro-Goldwyn-Mayer"
+    }
+   ]
+  },
+  {
+   "query_id": "da860cc04fc5-q1",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "da860cc04fc5-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "da860cc04fc5-q3",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Embassy Pictures not named; infobox distributor is \"Target\"",
+   "unmatched_source_candidates": [
+    {
+     "label": "Target",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+     "quote": "Distributed by Target Release date 1979"
+    }
+   ]
+  },
+  {
+   "query_id": "da860cc04fc5-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Hal B. Wallis not named; producers listed are Keith Cavele, Paul Cowan, Joshua Sinclair",
+   "unmatched_source_candidates": [
+    {
+     "label": "Keith Cavele; Paul Cowan",
+     "role": "producer",
+     "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+     "quote": "Produced by Keith Cavele Paul Cowan Joshua Sinclair"
+    }
+   ]
+  },
+  {
+   "query_id": "ed0134c5b7ed-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Norman S. Hall not named among writers (partial list; not used for deletion); additional unlisted writer John Rathmell",
+   "unmatched_source_candidates": [
+    {
+     "label": "John Rathmell",
+     "role": "writer",
+     "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+     "quote": "Written by Oliver Drake Bernard McConville John Rathmell"
+    }
+   ]
+  },
+  {
+   "query_id": "ed0134c5b7ed-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "ed0134c5b7ed-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "ed0134c5b7ed-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "New Line Cinema (founded 1967) not named; released by Republic Pictures (known co-credit label, no candidate IRI)",
+   "unmatched_source_candidates": [
+    {
+     "label": "Republic Pictures",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+     "quote": "It was directed by Mack V. Wright, produced by Nat Levine and released by Republic Pictures."
+    }
+   ]
+  },
+  {
+   "query_id": "feb3a3557e10-q1",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Pathé Exchange not named; distributor is Metro-Goldwyn-Mayer (supported as observed triple in q3); Carl Harbaugh credited as writer",
+   "unmatched_source_candidates": [
+    {
+     "label": "Metro-Goldwyn-Mayer",
+     "role": "distribution",
+     "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+     "quote": "Distributed by Metro-Goldwyn-Mayer Release date May 27, 1933"
+    }
+   ]
+  },
+  {
+   "query_id": "feb3a3557e10-q2",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "listed candidate c1 confirmed"
+  },
+  {
+   "query_id": "feb3a3557e10-q3",
+   "status": "supported",
+   "distinct_source_urls_checked": 1,
+   "reason": "observed triple confirmed"
+  },
+  {
+   "query_id": "feb3a3557e10-q4",
+   "status": "abstained",
+   "distinct_source_urls_checked": 1,
+   "reason": "Pathé Exchange not named as distributor"
+  }
+ ],
+ "counts": {
+  "queries": 40,
+  "supported": 17,
+  "abstained": 23,
+  "jsonl_records": 17
+ }
+}

@@ -1,0 +1,328 @@
+{
+  "salt": "f83dd2873bb5efc7cc86e02ac3b63b75",
+  "packet_sha256": "00d89ed3cb07645ac54b4805a79eeba646df698127c2e10186c482831ea6375f",
+  "settings": {
+    "datasets": [
+      "film_100",
+      "film_1k"
+    ],
+    "calibration_seeds": 4,
+    "test_seeds": 6,
+    "per_kind": {
+      "film_100": 5,
+      "film_1k": 20
+    },
+    "min_precision": 0.5,
+    "per_kind_films": 3,
+    "control_films": 1,
+    "query_limit": 4
+  },
+  "improved_thresholds": {
+    "film_100": {
+      "flagged_wrong_object": null,
+      "flagged_wrong_predicate": 2.5988333326520503,
+      "missing": null,
+      "wrong_object": null,
+      "wrong_predicate": 3.9233867640784617
+    },
+    "film_1k": {
+      "flagged_wrong_object": null,
+      "flagged_wrong_predicate": 4.671466770629506,
+      "missing": null,
+      "wrong_object": null,
+      "wrong_predicate": 6.837060831101159
+    }
+  },
+  "investigations": {
+    "1263a2c009f4": {
+      "dataset": "film_100",
+      "case": "control",
+      "split": "control",
+      "seed": 0,
+      "film": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+      "group": "control",
+      "original_query_ids": [
+        "missing-1e2c810be2135a1b5f4d",
+        "wrong_object-875572d53ea3068b77e2",
+        "wrong_object-2675cb178d097d5b894f",
+        "missing-3c929094d3f4117576b3"
+      ]
+    },
+    "bec57572db7c": {
+      "dataset": "film_100",
+      "case": "seed-04",
+      "split": "test",
+      "seed": 4,
+      "film": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+      "group": "missing",
+      "original_query_ids": [
+        "wrong_object-a3208492a8622dd9dcef",
+        "missing-0e072f31e860939e1e18",
+        "wrong_object-2859e2113b7abb19d8fc",
+        "missing-4184c9d61ac2efb1e6a1"
+      ]
+    },
+    "af1df1fb72d4": {
+      "dataset": "film_100",
+      "case": "seed-04",
+      "split": "test",
+      "seed": 4,
+      "film": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_object-bbef9a66f09321476309",
+        "wrong_predicate-1ea60f6a3d1f1f96e6f1",
+        "missing-66ea21c797600d8e13f8",
+        "missing-360956986b93c660791a"
+      ]
+    },
+    "ed0134c5b7ed": {
+      "dataset": "film_100",
+      "case": "seed-05",
+      "split": "test",
+      "seed": 5,
+      "film": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+      "group": "missing",
+      "original_query_ids": [
+        "missing-72392f8863be944cc31a",
+        "wrong_object-73eb45aaf5666d646ea4",
+        "wrong_object-c366fb1e81398b26fac6",
+        "missing-25840119c3f9537b7208"
+      ]
+    },
+    "05cc61702fde": {
+      "dataset": "film_100",
+      "case": "seed-05",
+      "split": "test",
+      "seed": 5,
+      "film": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_object-0d580e5ca0ca8be29455",
+        "wrong_predicate-740f4cddc24281ef7856",
+        "wrong_object-4059a192ad1adce1565d",
+        "missing-1ffb324e2a88dc6aaf88"
+      ]
+    },
+    "6868fb9b0573": {
+      "dataset": "film_100",
+      "case": "seed-06",
+      "split": "test",
+      "seed": 6,
+      "film": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+      "group": "missing",
+      "original_query_ids": [
+        "missing-4afbff5932347b1682f6",
+        "wrong_object-695e077d003cf9a46fed",
+        "wrong_object-1eff31b46a4b1bc5bcf0",
+        "missing-11388294ccd6ac175dd0"
+      ]
+    },
+    "1c75d47fac43": {
+      "dataset": "film_100",
+      "case": "seed-06",
+      "split": "test",
+      "seed": 6,
+      "film": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_object-b04da873b896fe3f829d",
+        "wrong_predicate-799ff5708cf36edc3919",
+        "missing-8705b5a7675f5c03f9ed",
+        "wrong_object-b728ae0436f0d66c0e8e"
+      ]
+    },
+    "3784daf473bd": {
+      "dataset": "film_100",
+      "case": "seed-07",
+      "split": "test",
+      "seed": 7,
+      "film": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-bc5306af97dddb5fe607",
+        "wrong_object-b1f99de22dd8d12a66c0",
+        "missing-8cdb1d95b4a3a188d1bf",
+        "missing-3b96584f3d2ba555e7d2"
+      ]
+    },
+    "9782b6fb83df": {
+      "dataset": "film_100",
+      "case": "seed-08",
+      "split": "test",
+      "seed": 8,
+      "film": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-026b926aaec3e1512693",
+        "wrong_predicate-2a112b96b7e091a57006",
+        "wrong_object-13b92a6096383dd67fa6",
+        "missing-03aa6bb94599c28091fe"
+      ]
+    },
+    "4448b650a703": {
+      "dataset": "film_100",
+      "case": "seed-09",
+      "split": "test",
+      "seed": 9,
+      "film": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-021f8410e608545824a2",
+        "missing-6cf79e8fe6c4889c0862",
+        "wrong_object-87fd90cb61488ccb2683",
+        "missing-e136f7b64d8eb511c4b4"
+      ]
+    },
+    "da860cc04fc5": {
+      "dataset": "film_1k",
+      "case": "control",
+      "split": "control",
+      "seed": 0,
+      "film": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+      "group": "control",
+      "original_query_ids": [
+        "wrong_object-5790d79c39a0a995ba63",
+        "wrong_object-2937b86891531bec0485",
+        "missing-8aae26f24144a84f27a6",
+        "missing-a3c71afbd707c8a082a1"
+      ]
+    },
+    "c88da5dc91f6": {
+      "dataset": "film_1k",
+      "case": "seed-04",
+      "split": "test",
+      "seed": 4,
+      "film": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+      "group": "missing",
+      "original_query_ids": [
+        "missing-34e57d3b1ef252485663",
+        "wrong_object-86d9ef1d6ef7600349af",
+        "wrong_object-14d7eeae19f0f50bf9c7",
+        "missing-8d51fcfc3cbaaa471e01"
+      ]
+    },
+    "6b252606fdc5": {
+      "dataset": "film_1k",
+      "case": "seed-04",
+      "split": "test",
+      "seed": 4,
+      "film": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_object-6daf7a93a886812d02e0",
+        "wrong_predicate-331c73462b85b402d394",
+        "missing-88b69abf73f3965362ac",
+        "wrong_object-3612c4e9c72f17431053"
+      ]
+    },
+    "1b755d977b71": {
+      "dataset": "film_1k",
+      "case": "seed-05",
+      "split": "test",
+      "seed": 5,
+      "film": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+      "group": "missing",
+      "original_query_ids": [
+        "wrong_object-e531eeaa5faf21078a93",
+        "missing-6e9887e91f6cc3b62e50",
+        "wrong_object-60af3c25bc7363ec54b0",
+        "missing-cec78f73f47346cffe57"
+      ]
+    },
+    "7452ce082ddb": {
+      "dataset": "film_1k",
+      "case": "seed-05",
+      "split": "test",
+      "seed": 5,
+      "film": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_predicate-99ad8bae952f03d6fbda",
+        "wrong_object-d282cb08b11bf05a2bbc",
+        "wrong_object-992002af0ee0e15ed8e9",
+        "wrong_object-79538df676f28834c758"
+      ]
+    },
+    "cd1557b037ea": {
+      "dataset": "film_1k",
+      "case": "seed-06",
+      "split": "test",
+      "seed": 6,
+      "film": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+      "group": "missing",
+      "original_query_ids": [
+        "missing-506a893119df69e378b4",
+        "missing-7fc836609e64ffb9ba3f",
+        "wrong_predicate-9ea8a433a2821dba783b",
+        "wrong_predicate-44c8461366566ce39f90"
+      ]
+    },
+    "48faa82f3ba6": {
+      "dataset": "film_1k",
+      "case": "seed-06",
+      "split": "test",
+      "seed": 6,
+      "film": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+      "group": "wrong_predicate",
+      "original_query_ids": [
+        "wrong_predicate-d823e3334f880f7c3888",
+        "wrong_object-a77bee77b1eb8d58ade3",
+        "wrong_object-1d9a231b27f8eacc242e",
+        "missing-889e0b927f9b0d37a5e1"
+      ]
+    },
+    "d7cffe4b82de": {
+      "dataset": "film_1k",
+      "case": "seed-07",
+      "split": "test",
+      "seed": 7,
+      "film": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-3fbb34c7f576a5d9a10a",
+        "wrong_predicate-446d0f02a92e1bc5e7ef",
+        "missing-1e33d09d5ba0ade222b2",
+        "missing-fe29e5ef4f1a111ac745"
+      ]
+    },
+    "feb3a3557e10": {
+      "dataset": "film_1k",
+      "case": "seed-08",
+      "split": "test",
+      "seed": 8,
+      "film": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-a901db2155aa772a4722",
+        "wrong_predicate-cc5a7c60a155e0febf1e",
+        "wrong_object-98119f80cac6b0c1f5c1",
+        "missing-de4c9b9f0ed50d1c7552"
+      ]
+    },
+    "c2a08801082a": {
+      "dataset": "film_1k",
+      "case": "seed-09",
+      "split": "test",
+      "seed": 9,
+      "film": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+      "group": "wrong_object",
+      "original_query_ids": [
+        "wrong_object-e33dd74c70356a796def",
+        "wrong_object-0c1e5def24174165f166",
+        "missing-745f04d34a82d12ae470",
+        "missing-09c28da95ea6fe633e9e"
+      ]
+    }
+  },
+  "allocation": {
+    "film_100/missing": 3,
+    "film_100/wrong_object": 3,
+    "film_100/wrong_predicate": 3,
+    "film_100/control": 1,
+    "film_1k/missing": 3,
+    "film_1k/wrong_object": 3,
+    "film_1k/wrong_predicate": 3,
+    "film_1k/control": 1
+  }
+}

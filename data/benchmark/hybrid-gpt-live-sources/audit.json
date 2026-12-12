@@ -1,0 +1,1124 @@
+{
+ "format": "live-hybrid/1",
+ "runtime": "CodexCLI",
+ "model": "gpt-6.2-sol",
+ "finished_at": "2026-12-12T03:13:30.422359+00:00",
+ "packet_sha256": "7bcfbaaed761cf4f0e0467d44a059359d28a7b0717efe4f9591ad69c2d77ff77",
+ "elapsed_s": 470.5,
+ "settings": {
+  "concurrency": 3,
+  "research_timeout_s": 900,
+  "verify_timeout_s": 600,
+  "allowed_hosts": [
+   "wikipedia.org",
+   "wikidata.org",
+   "boxofficemojo.com",
+   "imdb.com",
+   "afi.com",
+   "bfi.org.uk",
+   "tcm.com",
+   "allmovie.com",
+   "rottentomatoes.com",
+   "letterboxd.com",
+   "themoviedb.org",
+   "variety.com",
+   "hollywoodreporter.com",
+   "nytimes.com",
+   "theguardian.com",
+   "bbc.co.uk",
+   "filmaffinity.com",
+   "mubi.com",
+   "the-numbers.com",
+   "screenonline.org.uk"
+  ]
+ },
+ "scope": "full",
+ "complete": true,
+ "outcome": "evidence",
+ "zero_evidence": false,
+ "notes": [],
+ "observability": "not declared by the runtime adapter; a tool 'ok' may only mean the call completed",
+ "investigations_run": 20,
+ "investigations_in_packet": 20,
+ "status_counts": {
+  "complete": 20
+ },
+ "verify_status_counts": {
+  "complete": 6
+ },
+ "phases": {
+  "research": {
+   "calls": 20,
+   "cached_calls": 0,
+   "status_counts": {
+    "complete": 20
+   },
+   "tool_counts": {
+    "search": {
+     "ok": 105,
+     "error": 0,
+     "no_result": 0
+    },
+    "fetch": {
+     "ok": 48,
+     "error": 0,
+     "no_result": 0
+    },
+    "find_in_page": {
+     "ok": 9,
+     "error": 0,
+     "no_result": 0
+    }
+   },
+   "query_responses": {
+    "expected": 80,
+    "answered": 80,
+    "repeated": 0,
+    "unknown": 0
+   }
+  },
+  "precheck": {
+   "claims_in": 32,
+   "passed": 10
+  },
+  "lexical": {
+   "claims_in": 10,
+   "passed": 6,
+   "pages_fetched": 10,
+   "pages_unavailable": 1
+  },
+  "verify": {
+   "calls": 6,
+   "cached_calls": 0,
+   "status_counts": {
+    "complete": 6
+   },
+   "tool_counts": {
+    "fetch": {
+     "ok": 7,
+     "error": 0,
+     "no_result": 0
+    }
+   },
+   "claims_in": 6
+  },
+  "accepted": 5
+ },
+ "claims": {
+  "raw": 32,
+  "accepted": 5,
+  "decisions_by_reason": {
+   "accepted": 5,
+   "host_not_allowlisted": 1,
+   "lexical_check_failed": 3,
+   "lexical_page_unavailable": 1,
+   "no_research_fetch_trace": 16,
+   "quote_lacks_entity": 5,
+   "verifier_uncertain": 1
+  }
+ },
+ "investigations": {
+  "05cc61702fde": {
+   "research": {
+    "status": "complete",
+    "seconds": 24.9,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 9.3,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "1263a2c009f4": {
+   "research": {
+    "status": "complete",
+    "seconds": 55.3,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 3,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "1b755d977b71": {
+   "research": {
+    "status": "complete",
+    "seconds": 57.4,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 5,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 3,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 10.6,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "1c75d47fac43": {
+   "research": {
+    "status": "complete",
+    "seconds": 72.0,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 7,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 9.4,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "3784daf473bd": {
+   "research": {
+    "status": "complete",
+    "seconds": 26.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "4448b650a703": {
+   "research": {
+    "status": "complete",
+    "seconds": 53.8,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 3,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "48faa82f3ba6": {
+   "research": {
+    "status": "complete",
+    "seconds": 85.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 9,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 9.8,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "6868fb9b0573": {
+   "research": {
+    "status": "complete",
+    "seconds": 28.8,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 14.9,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "6b252606fdc5": {
+   "research": {
+    "status": "complete",
+    "seconds": 79.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 8,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "7452ce082ddb": {
+   "research": {
+    "status": "complete",
+    "seconds": 47.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "9782b6fb83df": {
+   "research": {
+    "status": "complete",
+    "seconds": 28.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "af1df1fb72d4": {
+   "research": {
+    "status": "complete",
+    "seconds": 60.2,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 8,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "bec57572db7c": {
+   "research": {
+    "status": "complete",
+    "seconds": 69.1,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 8,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "c2a08801082a": {
+   "research": {
+    "status": "complete",
+    "seconds": 97.3,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 10,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 7,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "c88da5dc91f6": {
+   "research": {
+    "status": "complete",
+    "seconds": 55.3,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 5,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 3,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "cd1557b037ea": {
+   "research": {
+    "status": "complete",
+    "seconds": 64.7,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 5,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 6,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "d7cffe4b82de": {
+   "research": {
+    "status": "complete",
+    "seconds": 68.0,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 8,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": {
+    "status": "complete",
+    "seconds": 33.7,
+    "cached": false,
+    "tool_counts": {
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null
+   }
+  },
+  "da860cc04fc5": {
+   "research": {
+    "status": "complete",
+    "seconds": 19.2,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 1,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "ed0134c5b7ed": {
+   "research": {
+    "status": "complete",
+    "seconds": 25.6,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 3,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  },
+  "feb3a3557e10": {
+   "research": {
+    "status": "complete",
+    "seconds": 94.2,
+    "cached": false,
+    "tool_counts": {
+     "search": {
+      "ok": 8,
+      "error": 0,
+      "no_result": 0
+     },
+     "find_in_page": {
+      "ok": 4,
+      "error": 0,
+      "no_result": 0
+     },
+     "fetch": {
+      "ok": 2,
+      "error": 0,
+      "no_result": 0
+     }
+    },
+    "permission_denials": 0,
+    "cost_usd": null,
+    "exit_code": 0,
+    "error_detail": null,
+    "query_responses": {
+     "expected": 4,
+     "answered": 4,
+     "repeated": 0,
+     "unknown": 0
+    }
+   },
+   "verify": null
+  }
+ },
+ "claim_decisions": [
+  {
+   "investigation_id": "05cc61702fde",
+   "claim_id": "05cc61702fde-q2#1",
+   "query_id": "05cc61702fde-q2",
+   "accepted": true,
+   "reasons": [],
+   "verifier_reason": "The quoted text matches the infobox for the 1932 film Strange Justice, which lists Irving Pichel under “Starring.” [Wikipedia](https://en.wikipedia.org/wiki/Strange_Justice_%281932_film%29)"
+  },
+  {
+   "investigation_id": "05cc61702fde",
+   "claim_id": "05cc61702fde-q3#1",
+   "query_id": "05cc61702fde-q3",
+   "accepted": false,
+   "reasons": [
+    "quote_lacks_entity"
+   ]
+  },
+  {
+   "investigation_id": "1263a2c009f4",
+   "claim_id": "1263a2c009f4-q2#1",
+   "query_id": "1263a2c009f4-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "1263a2c009f4",
+   "claim_id": "1263a2c009f4-q3#1",
+   "query_id": "1263a2c009f4-q3",
+   "accepted": false,
+   "reasons": [
+    "quote_lacks_entity"
+   ]
+  },
+  {
+   "investigation_id": "1b755d977b71",
+   "claim_id": "1b755d977b71-q1#1",
+   "query_id": "1b755d977b71-q1",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "1b755d977b71",
+   "claim_id": "1b755d977b71-q3#1",
+   "query_id": "1b755d977b71-q3",
+   "accepted": false,
+   "reasons": [
+    "verifier_uncertain"
+   ],
+   "verifier_reason": "The quoted row appears and lists Shōei in the cast of the 2008 live-action film Sakigake!! Otokojuku, but the page leaves the English title match and the specific starring credit unconfirmed. [Wikipedia](https://en.wikipedia.org/wiki/List_of_Japanese_films_of_2008)"
+  },
+  {
+   "investigation_id": "1c75d47fac43",
+   "claim_id": "1c75d47fac43-q2#1",
+   "query_id": "1c75d47fac43-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "1c75d47fac43",
+   "claim_id": "1c75d47fac43-q4#1",
+   "query_id": "1c75d47fac43-q4",
+   "accepted": true,
+   "reasons": [],
+   "verifier_reason": "The quoted infobox matches the 1941 film and credits David Snell with its music, and the page identifies him as the film’s scorer, David L. Snell. [Wikipedia](https://en.wikipedia.org/wiki/Maisie_Was_a_Lady)"
+  },
+  {
+   "investigation_id": "3784daf473bd",
+   "claim_id": "3784daf473bd-q1#1",
+   "query_id": "3784daf473bd-q1",
+   "accepted": false,
+   "reasons": [
+    "quote_lacks_entity"
+   ]
+  },
+  {
+   "investigation_id": "4448b650a703",
+   "claim_id": "4448b650a703-q1#1",
+   "query_id": "4448b650a703-q1",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "4448b650a703",
+   "claim_id": "4448b650a703-q3#1",
+   "query_id": "4448b650a703-q3",
+   "accepted": false,
+   "reasons": [
+    "lexical_check_failed"
+   ]
+  },
+  {
+   "investigation_id": "48faa82f3ba6",
+   "claim_id": "48faa82f3ba6-q1#1",
+   "query_id": "48faa82f3ba6-q1",
+   "accepted": true,
+   "reasons": [],
+   "verifier_reason": "The schedule contains the exact quote and identifies 20th Century Fox as the distributor for the December 22, 2017 limited release of The Post. [The Numbers](https://www.the-numbers.com/movies/release-schedule-changes/2017/08/21)"
+  },
+  {
+   "investigation_id": "48faa82f3ba6",
+   "claim_id": "48faa82f3ba6-q3#1",
+   "query_id": "48faa82f3ba6-q3",
+   "accepted": false,
+   "reasons": [
+    "quote_lacks_entity"
+   ]
+  },
+  {
+   "investigation_id": "6868fb9b0573",
+   "claim_id": "6868fb9b0573-q2#1",
+   "query_id": "6868fb9b0573-q2",
+   "accepted": true,
+   "reasons": [],
+   "verifier_reason": "The [Wikipedia list](https://en.wikipedia.org/wiki/List_of_Universal_Pictures_films_%281990%E2%80%931999%29) contains the quoted October 29, 1999 entry for Being John Malkovich and credits USA Films with U.S. distribution."
+  },
+  {
+   "investigation_id": "6868fb9b0573",
+   "claim_id": "6868fb9b0573-q3#1",
+   "query_id": "6868fb9b0573-q3",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "6b252606fdc5",
+   "claim_id": "6b252606fdc5-q4#1",
+   "query_id": "6b252606fdc5-q4",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "7452ce082ddb",
+   "claim_id": "7452ce082ddb-q1#1",
+   "query_id": "7452ce082ddb-q1",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "7452ce082ddb",
+   "claim_id": "7452ce082ddb-q4#1",
+   "query_id": "7452ce082ddb-q4",
+   "accepted": false,
+   "reasons": [
+    "lexical_check_failed"
+   ]
+  },
+  {
+   "investigation_id": "9782b6fb83df",
+   "claim_id": "9782b6fb83df-q2#1",
+   "query_id": "9782b6fb83df-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "9782b6fb83df",
+   "claim_id": "9782b6fb83df-q3#1",
+   "query_id": "9782b6fb83df-q3",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "af1df1fb72d4",
+   "claim_id": "af1df1fb72d4-q2#1",
+   "query_id": "af1df1fb72d4-q2",
+   "accepted": false,
+   "reasons": [
+    "lexical_check_failed"
+   ]
+  },
+  {
+   "investigation_id": "bec57572db7c",
+   "claim_id": "bec57572db7c-q1#1",
+   "query_id": "bec57572db7c-q1",
+   "accepted": false,
+   "reasons": [
+    "quote_lacks_entity"
+   ]
+  },
+  {
+   "investigation_id": "bec57572db7c",
+   "claim_id": "bec57572db7c-q2#1",
+   "query_id": "bec57572db7c-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "bec57572db7c",
+   "claim_id": "bec57572db7c-q3#1",
+   "query_id": "bec57572db7c-q3",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "c2a08801082a",
+   "claim_id": "c2a08801082a-q2#1",
+   "query_id": "c2a08801082a-q2",
+   "accepted": false,
+   "reasons": [
+    "lexical_page_unavailable"
+   ]
+  },
+  {
+   "investigation_id": "d7cffe4b82de",
+   "claim_id": "d7cffe4b82de-q2#1",
+   "query_id": "d7cffe4b82de-q2",
+   "accepted": true,
+   "reasons": [],
+   "verifier_reason": "The quoted passage appears on the page for the 1941 film The Penalty and credits Harold Rosson as cinematographer. [Welsh Wikipedia](https://cy.wikipedia.org/wiki/The_Penalty)"
+  },
+  {
+   "investigation_id": "da860cc04fc5",
+   "claim_id": "da860cc04fc5-q1#1",
+   "query_id": "da860cc04fc5-q1",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "da860cc04fc5",
+   "claim_id": "da860cc04fc5-q2#1",
+   "query_id": "da860cc04fc5-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "ed0134c5b7ed",
+   "claim_id": "ed0134c5b7ed-q2#1",
+   "query_id": "ed0134c5b7ed-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "ed0134c5b7ed",
+   "claim_id": "ed0134c5b7ed-q3#1",
+   "query_id": "ed0134c5b7ed-q3",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "feb3a3557e10",
+   "claim_id": "feb3a3557e10-q2#1",
+   "query_id": "feb3a3557e10-q2",
+   "accepted": false,
+   "reasons": [
+    "no_research_fetch_trace"
+   ]
+  },
+  {
+   "investigation_id": "feb3a3557e10",
+   "claim_id": "feb3a3557e10-q3#1",
+   "query_id": "feb3a3557e10-q3",
+   "accepted": false,
+   "reasons": [
+    "host_not_allowlisted"
+   ]
+  }
+ ],
+ "semantic_approvals": 0
+}

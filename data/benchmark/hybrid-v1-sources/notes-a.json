@@ -1,0 +1,643 @@
+{
+ "agent": "research-subagent-a",
+ "scope": "investigations 0-9 of data/benchmark/hybrid-v1-packet/packet.json",
+ "elapsed": "~25 min wall-clock total; individual page fetches 0.5-2.3 s (per-query timings not tracked)",
+ "counts": {
+  "queries": 40,
+  "supported": 22,
+  "abstained": 18,
+  "jsonl_records": 24,
+  "old_fact_records": 0
+ },
+ "method_notes": [
+  "Quotes are copied from fetched HTML with tags stripped; whitespace collapsed, spaces before punctuation and inside citation brackets removed to match rendered text. Infobox quotes span label/value cells read in rendered order.",
+  "Wikipedia (shared-ancestry source) is primary for all 10 films; Box Office Mojo used as independent confirmation for Beastmaster 2, The Post, Being John Malkovich, The Happening.",
+  "AFI Catalog returned HTTP 403; TCM title URLs served the TCM home page. No studio pages used.",
+  "No old_fact records: no checked source gave an explicit contradiction or a complete authoritative listing."
+ ],
+ "queries": [
+  {
+   "query_id": "05cc61702fde-q1",
+   "status": "abstained",
+   "reason": "Candidate Republic Pictures distribution not found; Wikipedia lists only RKO Pictures as distributor. Irving Pichel is a cast member (see q2), not a distributor.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+    "https://tcm.com/tcmdb/title/91602/strange-justice (served TCM home page; unusable)"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "05cc61702fde-q2",
+   "status": "supported",
+   "reason": "Wikipedia lead lists Irving Pichel among stars.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+    "https://tcm.com/tcmdb/title/91602/strange-justice (served TCM home page; unusable)"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "05cc61702fde-q3",
+   "status": "supported",
+   "reason": "Observed RKO Pictures distribution confirmed (\"released ... by RKO Pictures\"). Republic Pictures candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+    "https://tcm.com/tcmdb/title/91602/strange-justice (served TCM home page; unusable)"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "05cc61702fde-q4",
+   "status": "abstained",
+   "reason": "Republic Pictures not found in any checked source; RKO Pictures (already present) is the stated distributor.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+    "https://tcm.com/tcmdb/title/91602/strange-justice (served TCM home page; unusable)"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "1263a2c009f4-q1",
+   "status": "abstained",
+   "reason": "Paramount Pictures not found; Wikipedia says released by Cinerama Releasing Corporation (already present).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1263a2c009f4-q2",
+   "status": "supported",
+   "reason": "Observed Cinerama Releasing Corporation distribution confirmed; Paramount candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1263a2c009f4-q3",
+   "status": "supported",
+   "reason": "Observed Tony Joe White composer confirmed (first of four credited under Music by); David Newman candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1263a2c009f4-q4",
+   "status": "abstained",
+   "reason": "Simon Wincer not found; director is Patrick McGoohan (already a known co-credit, IRI not in packet).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Catch_My_Soul"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1b755d977b71-q1",
+   "status": "supported",
+   "reason": "Observed Tak Sakaguchi writer confirmed (Screenplay by); H. M. Walker candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1b755d977b71-q2",
+   "status": "abstained",
+   "reason": "H. M. Walker not found; Tak Sakaguchi is sole credited screenwriter.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1b755d977b71-q3",
+   "status": "supported",
+   "reason": "Observed Shōei starring confirmed (also cast list \"Shōei as Genji Togashi\"); Moe Howard candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1b755d977b71-q4",
+   "status": "abstained",
+   "reason": "Warner Bros. Pictures not found; Wikipedia gives distributor There's Entertainment (no IRI in packet, see unmatched).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1c75d47fac43-q1",
+   "status": "abstained",
+   "reason": "Herbert Stothart not found; Wikipedia credits music to David Snell (q4). MGM is the production company (q2).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1c75d47fac43-q2",
+   "status": "supported",
+   "reason": "Wikipedia: \"Produced and distributed by Metro-Goldwyn-Mayer\"; infobox Production company Metro-Goldwyn-Mayer.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1c75d47fac43-q3",
+   "status": "abstained",
+   "reason": "Cannon Film Distributors not found; Wikipedia infobox distributor is Loew's Inc. (linked to Loews Cineplex Entertainment, already a known co-credit).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "1c75d47fac43-q4",
+   "status": "supported",
+   "reason": "Observed David Snell composer confirmed; Herbert Stothart candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "3784daf473bd-q1",
+   "status": "supported",
+   "reason": "Observed MGM production confirmed by Wikipedia infobox; The Curiosity Company candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "3784daf473bd-q2",
+   "status": "supported",
+   "reason": "Observed MGM distribution confirmed by Wikipedia infobox; Loews candidate not stated on page.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "3784daf473bd-q3",
+   "status": "abstained",
+   "reason": "Loews Cineplex / Loew's not stated in any checked source for this film; Wikipedia gives MGM as distributor.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "3784daf473bd-q4",
+   "status": "abstained",
+   "reason": "Raymond Burr not found; stars are José Crespo, Conchita Montenegro, Juan de Landa (known co-credits).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Love_in_Every_Port"
+   ],
+   "distinct_urls_checked": 1
+  },
+  {
+   "query_id": "4448b650a703-q1",
+   "status": "supported",
+   "reason": "Observed New Line Cinema distribution confirmed by Wikipedia and Box Office Mojo; Warner Bros. candidate unsupported.",
+   "records": 2,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "https://www.boxofficemojo.com/title/tt0101412/credits/"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "https://www.boxofficemojo.com/title/tt0101412/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "4448b650a703-q2",
+   "status": "abstained",
+   "reason": "Warner Bros. Pictures not found; New Line Cinema (already present) is stated distributor.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "https://www.boxofficemojo.com/title/tt0101412/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "4448b650a703-q3",
+   "status": "supported",
+   "reason": "Observed Sylvio Tabet producer confirmed (Wikipedia; Box Office Mojo credits also list \"Producer Sylvio Tabet\"); Nat Levine candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "https://www.boxofficemojo.com/title/tt0101412/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "4448b650a703-q4",
+   "status": "abstained",
+   "reason": "Norman S. Hall not found. Additional screenwriters exist (see unmatched), no IRIs in packet.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+    "https://www.boxofficemojo.com/title/tt0101412/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "48faa82f3ba6-q1",
+   "status": "supported",
+   "reason": "Box Office Mojo: Domestic Distributor 20th Century Fox (Wikipedia infobox also \"Distributed by 20th Century Fox\").",
+   "records": 1,
+   "evidence_urls": [
+    "https://www.boxofficemojo.com/title/tt6294822/"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Post_(film)",
+    "https://www.boxofficemojo.com/title/tt6294822/",
+    "https://www.boxofficemojo.com/title/tt6294822/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "48faa82f3ba6-q2",
+   "status": "abstained",
+   "reason": "No candidates. Composer is John Williams (known co-credit, IRI not in packet). 20th Century Fox role is distribution (q1) and production (q3); not resubmitted here to avoid duplication.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Post_(film)",
+    "https://www.boxofficemojo.com/title/tt6294822/",
+    "https://www.boxofficemojo.com/title/tt6294822/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "48faa82f3ba6-q3",
+   "status": "supported",
+   "reason": "Observed 20th Century Fox production confirmed (Wikipedia infobox first production company; Variety cite in refs: \"A 20th Century Studios release of a DreamWorks Pictures, Amblin Entertainment, 20th Century Studios, ... production\").",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Post_(film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Post_(film)",
+    "https://www.boxofficemojo.com/title/tt6294822/",
+    "https://www.boxofficemojo.com/title/tt6294822/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "48faa82f3ba6-q4",
+   "status": "abstained",
+   "reason": "Dean Cundey not found; cinematographer is Janusz Kamiński (known co-credit; also Box Office Mojo).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Post_(film)",
+    "https://www.boxofficemojo.com/title/tt6294822/",
+    "https://www.boxofficemojo.com/title/tt6294822/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "6868fb9b0573-q1",
+   "status": "abstained",
+   "reason": "Samuel Goldwyn Films not found; USA Films (US) and Universal Pictures International are stated.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+    "https://www.boxofficemojo.com/title/tt0120601/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "6868fb9b0573-q2",
+   "status": "supported",
+   "reason": "Observed USA Films distribution confirmed (Wikipedia; Box Office Mojo \"Domestic Distributor USA Films\"). Partial-list caveat: Universal Pictures International also distributes internationally.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+    "https://www.boxofficemojo.com/title/tt0120601/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "6868fb9b0573-q3",
+   "status": "supported",
+   "reason": "Observed Spike Jonze director confirmed (also Box Office Mojo \"Director Spike Jonze\"); Ken Kwapis unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+    "https://www.boxofficemojo.com/title/tt0120601/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "6868fb9b0573-q4",
+   "status": "abstained",
+   "reason": "Ken Kwapis not found; Spike Jonze is director.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+    "https://www.boxofficemojo.com/title/tt0120601/credits/"
+   ],
+   "distinct_urls_checked": 2
+  },
+  {
+   "query_id": "6b252606fdc5-q1",
+   "status": "abstained",
+   "reason": "Hal Roach not found; producer is George Pal (known co-credit, IRI not in packet). MGM is a production company (see q2).",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+    "https://filmsite.org/timemachine.html",
+    "https://www.gradesaver.com/the-time-machine-1960-film/wikipedia/introduction (Wikipedia mirror)",
+    "https://tcm.com/tcmdb/title/93370/wd (served TCM home page; unusable)",
+    "https://en.wikipedia.org/w/api.php redirect check: \"Loew's, Inc.\" -> \"Loews Cineplex Entertainment\""
+   ],
+   "distinct_urls_checked": 5
+  },
+  {
+   "query_id": "6b252606fdc5-q2",
+   "status": "supported",
+   "reason": "Listed candidate (distribution MGM) NOT supported: Wikipedia names Loew's, Inc. as distributor and MGM as production company; no checked page explicitly says MGM distributed. Submitted alternative triple production->MGM (same MGM IRI as observed object) with label.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+    "https://filmsite.org/timemachine.html",
+    "https://www.gradesaver.com/the-time-machine-1960-film/wikipedia/introduction (Wikipedia mirror)",
+    "https://tcm.com/tcmdb/title/93370/wd (served TCM home page; unusable)",
+    "https://en.wikipedia.org/w/api.php redirect check: \"Loew's, Inc.\" -> \"Loews Cineplex Entertainment\""
+   ],
+   "distinct_urls_checked": 5
+  },
+  {
+   "query_id": "6b252606fdc5-q3",
+   "status": "supported",
+   "reason": "Wikipedia: Distributed by Loew's, Inc.; MediaWiki API confirms that link redirects to Loews Cineplex Entertainment (candidate label). Name-mapping assumption flagged.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+    "https://filmsite.org/timemachine.html",
+    "https://www.gradesaver.com/the-time-machine-1960-film/wikipedia/introduction (Wikipedia mirror)",
+    "https://tcm.com/tcmdb/title/93370/wd (served TCM home page; unusable)",
+    "https://en.wikipedia.org/w/api.php redirect check: \"Loew's, Inc.\" -> \"Loews Cineplex Entertainment\""
+   ],
+   "distinct_urls_checked": 5
+  },
+  {
+   "query_id": "6b252606fdc5-q4",
+   "status": "supported",
+   "reason": "Observed Russell Garcia composer confirmed; William Axt candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+    "https://filmsite.org/timemachine.html",
+    "https://www.gradesaver.com/the-time-machine-1960-film/wikipedia/introduction (Wikipedia mirror)",
+    "https://tcm.com/tcmdb/title/93370/wd (served TCM home page; unusable)",
+    "https://en.wikipedia.org/w/api.php redirect check: \"Loew's, Inc.\" -> \"Loews Cineplex Entertainment\""
+   ],
+   "distinct_urls_checked": 5
+  },
+  {
+   "query_id": "7452ce082ddb-q1",
+   "status": "supported",
+   "reason": "Wikipedia lead + Box Office Mojo: 20th Century Fox released/distributed.",
+   "records": 2,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "https://www.boxofficemojo.com/title/tt0949731/"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "https://www.boxofficemojo.com/title/tt0949731/",
+    "https://www.boxofficemojo.com/title/tt0949731/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "7452ce082ddb-q2",
+   "status": "abstained",
+   "reason": "No candidates. Cinematographer is Tak Fujimoto (no IRI in packet). Fox role covered by q1.",
+   "records": 0,
+   "evidence_urls": [],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "https://www.boxofficemojo.com/title/tt0949731/",
+    "https://www.boxofficemojo.com/title/tt0949731/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "7452ce082ddb-q3",
+   "status": "supported",
+   "reason": "Observed Spyglass production: Wikipedia lists \"Spyglass Entertainment\"; mapping to label \"Spyglass Media Group\" (successor company) is an assumption for the verifier. Fox 2000 Pictures not found in any checked source (web search also found none).",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "https://www.boxofficemojo.com/title/tt0949731/",
+    "https://www.boxofficemojo.com/title/tt0949731/credits/"
+   ],
+   "distinct_urls_checked": 3
+  },
+  {
+   "query_id": "7452ce082ddb-q4",
+   "status": "supported",
+   "reason": "Observed Blinding Edge Pictures production confirmed; Fox 2000 Pictures candidate unsupported.",
+   "records": 1,
+   "evidence_urls": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)"
+   ],
+   "investigation_urls_checked": [
+    "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+    "https://www.boxofficemojo.com/title/tt0949731/",
+    "https://www.boxofficemojo.com/title/tt0949731/credits/"
+   ],
+   "distinct_urls_checked": 3
+  }
+ ],
+ "unmatched_source_candidates": [
+  {
+   "investigation": "1263a2c009f4",
+   "role": "director",
+   "label": "Patrick McGoohan",
+   "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+   "quote": "Catch My Soul Film poster Directed by Patrick McGoohan"
+  },
+  {
+   "investigation": "1263a2c009f4",
+   "role": "production",
+   "label": "Metromedia Productions",
+   "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+   "quote": "Production company Metromedia Productions"
+  },
+  {
+   "investigation": "1b755d977b71",
+   "role": "distribution",
+   "label": "There's Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+   "quote": "Music by Junichi Soga Distributed by There's Entertainment"
+  },
+  {
+   "investigation": "1c75d47fac43",
+   "role": "distribution",
+   "label": "Loew's Inc. (wikilink target Loews Cineplex Entertainment)",
+   "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+   "quote": "Production company Metro-Goldwyn-Mayer Distributed by Loew's Inc."
+  },
+  {
+   "investigation": "4448b650a703",
+   "role": "writer",
+   "label": "R. J. Robertson; Ken Hauser; Doug Miles",
+   "source_url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+   "quote": "Screenplay by Jim Wynorski R. J. Robertson Sylvio Tabet Ken Hauser Doug Miles"
+  },
+  {
+   "investigation": "4448b650a703",
+   "role": "production",
+   "label": "Republic Pictures; Les Films 21",
+   "source_url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+   "quote": "Production companies Republic Pictures Les Films 21 Distributed by New Line Cinema"
+  },
+  {
+   "investigation": "48faa82f3ba6",
+   "role": "composer",
+   "label": "John Williams",
+   "source_url": "https://www.boxofficemojo.com/title/tt6294822/credits/",
+   "quote": "Composer John Williams"
+  },
+  {
+   "investigation": "48faa82f3ba6",
+   "role": "cinematographer",
+   "label": "Janusz Kamiński",
+   "source_url": "https://en.wikipedia.org/wiki/The_Post_(film)",
+   "quote": "Cinematography Janusz Kamiński"
+  },
+  {
+   "investigation": "6868fb9b0573",
+   "role": "distribution",
+   "label": "Universal Pictures International (International)",
+   "source_url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+   "quote": "Distributed by USA Films (United States) Universal Pictures International (International)"
+  },
+  {
+   "investigation": "6b252606fdc5",
+   "role": "producer",
+   "label": "George Pal",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "quote": "Produced by George Pal"
+  },
+  {
+   "investigation": "6b252606fdc5",
+   "role": "production",
+   "label": "Galaxy Films",
+   "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+   "quote": "Production companies Metro-Goldwyn-Mayer [1] Galaxy Films [1]"
+  },
+  {
+   "investigation": "7452ce082ddb",
+   "role": "cinematographer",
+   "label": "Tak Fujimoto",
+   "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+   "quote": "Cinematography Tak Fujimoto"
+  },
+  {
+   "investigation": "7452ce082ddb",
+   "role": "production",
+   "label": "20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+   "quote": "Production companies 20th Century Fox [1] [2] UTV Motion Pictures [2]"
+  }
+ ]
+}

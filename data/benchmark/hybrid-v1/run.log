@@ -1,0 +1,45 @@
+replay film_100 seed-00 (calibration) scored in 2.9s
+replay film_100 seed-01 (calibration) scored in 3.0s
+replay film_100 seed-02 (calibration) scored in 3.0s
+replay film_100 seed-03 (calibration) scored in 3.1s
+replay film_100 control (control) scored in 3.1s
+replay film_100 seed-04 (test) scored in 3.2s
+replay film_100 seed-05 (test) scored in 3.1s
+replay film_100 seed-06 (test) scored in 3.1s
+replay film_100 seed-07 (test) scored in 3.1s
+replay film_100 seed-08 (test) scored in 3.1s
+replay film_100 seed-09 (test) scored in 3.1s
+replay film_1k seed-00 (calibration) scored in 60.1s
+replay film_1k seed-01 (calibration) scored in 60.6s
+replay film_1k seed-02 (calibration) scored in 60.3s
+replay film_1k seed-03 (calibration) scored in 62.2s
+replay film_1k control (control) scored in 61.8s
+replay film_1k seed-04 (test) scored in 60.5s
+replay film_1k seed-05 (test) scored in 60.0s
+replay film_1k seed-06 (test) scored in 59.7s
+replay film_1k seed-07 (test) scored in 60.6s
+replay film_1k seed-08 (test) scored in 60.7s
+replay film_1k seed-09 (test) scored in 59.5s
+{
+  "parity": {
+    "saved": "/Users/nadimkhamis/Documents/AI knowledge graph project/data/benchmark/transE-generalized-v1",
+    "compared_cases": 22,
+    "mismatched_cases": 0
+  },
+  "packet": {
+    "sha256": "00d89ed3cb07645ac54b4805a79eeba646df698127c2e10186c482831ea6375f",
+    "investigations": 20,
+    "evidence_records": 50,
+    "unroutable": 0,
+    "evidence_sha256": "61595d29aab93e3d5e900cee7459853c8ca02441dbaaef41b7fb0f9799ebfb97",
+    "verified_passages_sha256": "98c3191ff07f1b62642c081023d12c1f6f6f6338bf9901204f7cbd2ab8ea8da9",
+    "semantic_approvals_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "accepted": 9,
+    "abstained": 71,
+    "rejected": 37,
+    "passage_verification": "required",
+    "semantic_verification": "required"
+  }
+}
+Wrote results to data/benchmark/hybrid-v1
+.venv/bin/python -u benchmark_hybrid.py replay --packet  --evidence        950.11s user 4.56s system 99% cpu 15:55.64 total

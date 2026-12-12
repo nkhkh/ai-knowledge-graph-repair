@@ -12,3 +12,24 @@ __pycache__/
 !/data/benchmark/*/summary.csv
 !/data/benchmark/*/runs.csv
 !/data/benchmark/*/edit_audit.csv
+!/data/benchmark/transE-generalized-*/config.json
+!/data/benchmark/transE-generalized-*/predicate.csv
+# Hybrid v1: blinded research concluded, so the packet, its evaluator manifest, archived evidence and replay outputs are kept for replay.
+!/data/benchmark/hybrid-v1-packet/packet.json
+!/data/benchmark/hybrid-v1-packet/private/
+!/data/benchmark/hybrid-v1-packet/private/manifest.json
+!/data/benchmark/hybrid-v1-sources/*
+!/data/benchmark/hybrid-v1/*
+!/data/benchmark/hybrid-v1-corrected/*
+# Hybrid GPT connected: T3 GPT-6.2 Sol research reviewed by Claude agents; archived sources and replay outputs.
+!/data/benchmark/hybrid-gpt-connected-sources/*
+!/data/benchmark/hybrid-gpt-connected/*
+# Hybrid GPT live: automated codex CLI (ChatGPT sign-in, gpt-6.2-sol) research + verification; cache/ and run.log stay local.
+!/data/benchmark/hybrid-gpt-live-sources/raw.jsonl
+!/data/benchmark/hybrid-gpt-live-sources/evidence.jsonl
+!/data/benchmark/hybrid-gpt-live-sources/verified.json
+!/data/benchmark/hybrid-gpt-live-sources/audit.json
+!/data/benchmark/hybrid-gpt-live/*
+!/data/benchmark/hybrid-oracle-v1/config.json
+!/data/benchmark/hybrid-oracle-v1/parity.csv
+!/data/benchmark/hybrid-oracle-v1/tie_audit.csv

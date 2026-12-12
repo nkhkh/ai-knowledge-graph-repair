@@ -158,24 +158,26 @@ def repair_components(domains, fixed, incompatible):
     return components
 
 
-def solve_components(components, incompatible):
+def solve_components(components, incompatible, *, count_optima=True):
     assignment = {}
     counts = []
     for component in components:
-        selected, count = search_component(component, incompatible)
+        selected, count = search_component(component, incompatible, count_optima=count_optima)
         assignment.update(selected)
         counts.append(count)
-    return assignment, prod(counts)
+    return assignment, prod(counts) if count_optima else None
 
 
-def search_component(available, incompatible):
+def search_component(available, incompatible, *, count_optima=True):
     best = None
     best_cost = float("inf")
     optimum_count = 0
 
     def search(remaining, assignment, cost):
         nonlocal best, best_cost, optimum_count
-        if cost + sum(min(choices.values()) for choices in remaining.values()) > best_cost:
+        bound = cost + sum(min(choices.values()) for choices in remaining.values())
+        # Counting ties must explore equal-cost branches; otherwise prune them too.
+        if bound > best_cost or (not count_optima and bound >= best_cost):
             return
         if not remaining:
             if cost < best_cost:
@@ -201,7 +203,7 @@ def search_component(available, incompatible):
     search(available, {}, 0)
     if best is None:
         raise ValueError("The repair CSP has no feasible assignment.")
-    return best, optimum_count
+    return best, optimum_count if count_optima else None
 
 
 def run_repairs(graph, ontology, evidence, *, expanded=False, conflict_aware_baseline=False):

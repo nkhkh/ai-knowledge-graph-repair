@@ -1,0 +1,2092 @@
+{
+  "format": "investigation audit",
+  "packet": "data/benchmark/hybrid-v1-packet/packet.json",
+  "packet_indices": [
+    10,
+    19
+  ],
+  "summary": {
+    "abstained": 23,
+    "supported": 17,
+    "linker_leads": 21,
+    "retrieval_attempts": 146
+  },
+  "tool_limits": [
+    "No dedicated public web search tool was available. Public HTTPS retrieval used urllib and an HTML text parser. Google mostly returned interstitials, DuckDuckGo returned challenges, and Bing returned empty or off-topic results.",
+    "AFI Catalog and Library of Congress requests returned HTTP 403. IMDb full-credit pages returned HTTP 202 challenges. TCM title URLs redirected to its home page. BFI Screenonline redirected to a notice that the site was archived.",
+    "Quotes use decoded visible text, with HTML layout whitespace normalized to lines. Official OSR Digital quotes use the video descriptions from the YouTube page metadata.",
+    "Citations to Wikipedia are identifiable by domain and marked in the retrieval audit. Contemporary UK release records were scoped to the BBFC release or version listed.",
+    "No old_fact entries were emitted. Additional roles or entities with confirmed credits but no supplied object IRI are recorded as linker leads. A known co-credit alone was not treated as a missing fact."
+  ],
+  "investigations": [
+    {
+      "packet_index": 10,
+      "investigation_id": "9782b6fb83df",
+      "film": "Blonde for a Day",
+      "film_year": 1946,
+      "retrievals": [
+        {
+          "key": "10wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+          "url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "10google",
+          "request_url": "https://www.google.com/search?q=%22Blonde+for+a+Day%22+credits+Brett+Halliday+Sigmund+Neufeld+Sol+Wurtzel+distributor+AFI",
+          "url": "https://www.google.com/search?q=%22Blonde+for+a+Day%22+credits+Brett+Halliday+Sigmund+Neufeld+Sol+Wurtzel+distributor+AFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Blonde for a Day\" credits Brett Halliday Sigmund Neufeld Sol Wurtzel distributor AFI"
+        },
+        {
+          "key": "10afi",
+          "request_url": "https://catalog.afi.com/Catalog/moviedetails/24701",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "10tcm",
+          "request_url": "https://www.tcm.com/tcmdb/title/69061/blonde-for-a-day",
+          "url": "https://www.tcm.com/",
+          "status": 200,
+          "result": "redirect to general page"
+        },
+        {
+          "key": "10imdb",
+          "request_url": "https://www.imdb.com/title/tt0038366/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0038366/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "10bing",
+          "request_url": "https://www.bing.com/search?q=%22Blonde+for+a+Day%22+%22Brett+Halliday%22+%22Sigmund+Neufeld%22+Cannon+Film+Distributors",
+          "url": "https://www.bing.com/search?q=%22Blonde+for+a+Day%22+%22Brett+Halliday%22+%22Sigmund+Neufeld%22+Cannon+Film+Distributors",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Blonde for a Day\" \"Brett Halliday\" \"Sigmund Neufeld\" Cannon Film Distributors"
+        },
+        {
+          "key": "10all",
+          "request_url": "https://www.allmovie.com/movie/blonde-for-a-day-v85394",
+          "url": "https://www.allmovie.com/movie/blonde-for-a-day-am108827",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "10broad",
+          "request_url": "https://www.bing.com/search?q=Blonde+for+a+Day+1946+credits+Halliday+PRC&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Blonde+for+a+Day+1946+credits+Halliday+PRC&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Blonde for a Day 1946 credits Halliday PRC"
+        },
+        {
+          "key": "10afialt",
+          "request_url": "https://catalog.afi.com/Film/24701",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "10allcredits",
+          "request_url": "https://www.allmovie.com/movie/blonde-for-a-day-am108827/cast-crew",
+          "url": "https://www.allmovie.com/movie/blonde-for-a-day-am108827/cast-crew",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "10duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22Blonde+for+a+Day%22+1946+Halliday+Neufeld",
+          "url": "https://html.duckduckgo.com/html/?q=%22Blonde+for+a+Day%22+1946+Halliday+Neufeld",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"Blonde for a Day\" 1946 Halliday Neufeld"
+        },
+        {
+          "key": "10archive",
+          "request_url": "https://archive.org/advancedsearch.php?q=title%3A%22Blonde+for+a+Day%22+AND+mediatype%3Amovies&output=json",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%22Blonde+for+a+Day%22+AND+mediatype%3Amovies&output=json",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "title:\"Blonde for a Day\" AND mediatype:movies"
+        },
+        {
+          "key": "10bbfcq",
+          "request_url": "https://www.bbfc.co.uk/search?q=Blonde%20for%20a%20Day",
+          "error": "IncompleteRead(56317 bytes read)",
+          "result": "retrieval failed",
+          "search_query": "Blonde for a Day"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "9782b6fb83df-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Brett Halliday"
+          ],
+          "candidate_labels": [
+            [
+              "Cannon Film Distributors"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The original release is attributed to Producers Releasing Corporation, already a known co-credit. Cannon Film Distributors was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.allmovie.com/movie/blonde-for-a-day-am108827"
+          ]
+        },
+        {
+          "query_id": "9782b6fb83df-q2",
+          "kind": "wrong_predicate",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Brett Halliday"
+          ],
+          "candidate_labels": [
+            [
+              "Brett Halliday"
+            ]
+          ],
+          "status": "supported",
+          "selection": "candidate",
+          "reason": "Halliday is credited for the story. Fred Myton is credited for the screenplay.",
+          "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+          "quote": "Blonde for a Day\nTheatrical release poster\nDirected by Sam Newfield\nScreenplay by Fred Myton\nStory by Brett Halliday",
+          "additional_reviewed_sources": [
+            "https://www.allmovie.com/movie/blonde-for-a-day-am108827/cast-crew"
+          ]
+        },
+        {
+          "query_id": "9782b6fb83df-q3",
+          "kind": "wrong_object",
+          "predicate": "producer",
+          "observed_labels": [
+            "Sigmund Neufeld"
+          ],
+          "candidate_labels": [
+            [
+              "Sol M. Wurtzel"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 1946 film lists Neufeld as producer.",
+          "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+          "quote": "Blonde for a Day\nTheatrical release poster\nDirected by Sam Newfield\nScreenplay by Fred Myton\nStory by Brett Halliday\nProduced by Sigmund Neufeld",
+          "additional_reviewed_sources": [
+            "https://www.allmovie.com/movie/blonde-for-a-day-am108827/cast-crew"
+          ]
+        },
+        {
+          "query_id": "9782b6fb83df-q4",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Cannon Film Distributors"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The reviewed 1946 release credit names the known co-credit Producers Releasing Corporation. No separate Cannon Film Distributors release was verified.",
+          "additional_reviewed_sources": [
+            "https://www.allmovie.com/movie/blonde-for-a-day-am108827"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 11,
+      "investigation_id": "af1df1fb72d4",
+      "film": "The Cuban Love Song",
+      "film_year": 1931,
+      "retrievals": [
+        {
+          "key": "11wiki",
+          "request_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+          "url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "11google",
+          "request_url": "https://www.google.com/search?q=%22The+Cuban+Love+Song%22+1931+Albert+Lewin+J+Walter+Ruben+distributor+AFI",
+          "url": "https://www.google.com/search?q=%22The+Cuban+Love+Song%22+1931+Albert+Lewin+J+Walter+Ruben+distributor+AFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"The Cuban Love Song\" 1931 Albert Lewin J Walter Ruben distributor AFI"
+        },
+        {
+          "key": "11afi",
+          "request_url": "https://catalog.afi.com/Catalog/moviedetails/4867",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "11tcm",
+          "request_url": "https://www.tcm.com/tcmdb/title/71986/the-cuban-love-song",
+          "url": "https://www.tcm.com/",
+          "status": 200,
+          "result": "redirect to general page"
+        },
+        {
+          "key": "11imdb",
+          "request_url": "https://www.imdb.com/title/tt0021772/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0021772/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "11bing",
+          "request_url": "https://www.bing.com/search?q=%22The+Cuban+Love+Song%22+%22Albert+Lewin%22+Loew+distributor+%22J.+Walter+Ruben%22",
+          "url": "https://www.bing.com/search?q=%22The+Cuban+Love+Song%22+%22Albert+Lewin%22+Loew+distributor+%22J.+Walter+Ruben%22",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"The Cuban Love Song\" \"Albert Lewin\" Loew distributor \"J. Walter Ruben\""
+        },
+        {
+          "key": "11mgm",
+          "request_url": "https://mgm-musicals.com/films/the-cuban-love-song/the-cuban-love-song-2/",
+          "error": "HTTP Error 406: Not Acceptable",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "11broad",
+          "request_url": "https://www.bing.com/search?q=The+Cuban+Love+Song+1931+credits+MGM+distribution&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=The+Cuban+Love+Song+1931+credits+MGM+distribution&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "The Cuban Love Song 1931 credits MGM distribution"
+        },
+        {
+          "key": "11afialt",
+          "request_url": "https://catalog.afi.com/Film/4867",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "11rt",
+          "request_url": "https://www.rottentomatoes.com/m/the_cuban_love_song",
+          "url": "https://www.rottentomatoes.com/m/the-cuban-love-song",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "11duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22The+Cuban+Love+Song%22+1931+Lewin+Loew",
+          "url": "https://html.duckduckgo.com/html/?q=%22The+Cuban+Love+Song%22+1931+Lewin+Loew",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"The Cuban Love Song\" 1931 Lewin Loew"
+        },
+        {
+          "key": "11bbfcq",
+          "request_url": "https://www.bbfc.co.uk/search?q=The%20Cuban%20Love%20Song",
+          "url": "https://www.bbfc.co.uk/search?q=The%20Cuban%20Love%20Song",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "The Cuban Love Song"
+        },
+        {
+          "key": "11bbfcrelease0",
+          "request_url": "https://www.bbfc.co.uk/release/the-cuban-love-song-synchronised-q29sbgvjdglvbjpwwc0yntq4njm",
+          "url": "https://www.bbfc.co.uk/release/the-cuban-love-song-synchronised-q29sbgvjdglvbjpwwc0yntq4njm",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "af1df1fb72d4-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Albert Lewin"
+          ],
+          "candidate_labels": [
+            [
+              "United Artists"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "United Artists was unverified. BBFC identifies MGM for the 1931 synchronized UK cinema version. Wikipedia identifies the historical Loew’s Inc. in its distributor field.",
+          "linker_leads": [
+            {
+              "query_id": "af1df1fb72d4-q1",
+              "object_label": "Metro-Goldwyn-Mayer",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/the-cuban-love-song-synchronised-q29sbgvjdglvbjpwwc0yntq4njm",
+              "quote": "The Cuban Love Song (synchronised)2D86m 6s | 1931\nClassified Date:\n17/11/1931\nVersion:\n2D\nUse:\nCinema\nDistributor:\nMetro-Goldwyn-Mayer",
+              "detail": "UK cinema distribution of the synchronized version."
+            },
+            {
+              "query_id": "af1df1fb72d4-q1",
+              "object_label": "Loew's Inc.",
+              "role": "distribution",
+              "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+              "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin\nStarring Lawrence Tibbett\nLupe Vélez\nErnest Torrence\nKaren Morley\nJimmy Durante\nCinematography Harold Rosson\nEdited by Margaret Booth\nMusic by Herbert Stothart\nProduction\ncompany\nMetro-Goldwyn-Mayer\nDistributed by Loew's Inc.",
+              "detail": "Use the historical entity as credited. Equivalence to the packet label Loews Cineplex Entertainment was unverified."
+            }
+          ]
+        },
+        {
+          "query_id": "af1df1fb72d4-q2",
+          "kind": "wrong_predicate",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Albert Lewin"
+          ],
+          "candidate_labels": [
+            [
+              "Albert Lewin"
+            ]
+          ],
+          "status": "supported",
+          "selection": "candidate",
+          "reason": "The 1931 film lists Lewin as producer.",
+          "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+          "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin"
+        },
+        {
+          "query_id": "af1df1fb72d4-q3",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "United Artists"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "United Artists was unverified. BBFC identifies MGM for the 1931 synchronized UK cinema version. Wikipedia identifies the historical Loew’s Inc. in its distributor field.",
+          "linker_leads": [
+            {
+              "query_id": "af1df1fb72d4-q3",
+              "object_label": "Metro-Goldwyn-Mayer",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/the-cuban-love-song-synchronised-q29sbgvjdglvbjpwwc0yntq4njm",
+              "quote": "The Cuban Love Song (synchronised)2D86m 6s | 1931\nClassified Date:\n17/11/1931\nVersion:\n2D\nUse:\nCinema\nDistributor:\nMetro-Goldwyn-Mayer",
+              "detail": "UK cinema distribution of the synchronized version."
+            },
+            {
+              "query_id": "af1df1fb72d4-q3",
+              "object_label": "Loew's Inc.",
+              "role": "distribution",
+              "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+              "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin\nStarring Lawrence Tibbett\nLupe Vélez\nErnest Torrence\nKaren Morley\nJimmy Durante\nCinematography Harold Rosson\nEdited by Margaret Booth\nMusic by Herbert Stothart\nProduction\ncompany\nMetro-Goldwyn-Mayer\nDistributed by Loew's Inc.",
+              "detail": "Use the historical entity as credited. Equivalence to the packet label Loews Cineplex Entertainment was unverified."
+            }
+          ]
+        },
+        {
+          "query_id": "af1df1fb72d4-q4",
+          "kind": "missing",
+          "predicate": "producer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "J. Walter Ruben"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The reviewed producer credit names Albert Lewin. A producer credit for J. Walter Ruben was unverified."
+        }
+      ]
+    },
+    {
+      "packet_index": 12,
+      "investigation_id": "bec57572db7c",
+      "film": "Black Adam (film)",
+      "film_year": 2022,
+      "retrievals": [
+        {
+          "key": "12wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+          "url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "12google",
+          "request_url": "https://www.google.com/search?q=%22Black+Adam%22+2022+Warner+Bros+Pictures+distributed+worldwide+produced+Dwayne+Johnson+Hiram+Garcia+press",
+          "url": "https://www.google.com/search?q=%22Black+Adam%22+2022+Warner+Bros+Pictures+distributed+worldwide+produced+Dwayne+Johnson+Hiram+Garcia+press",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Black Adam\" 2022 Warner Bros Pictures distributed worldwide produced Dwayne Johnson Hiram Garcia press"
+        },
+        {
+          "key": "12imdb",
+          "request_url": "https://www.imdb.com/title/tt6443346/fullcredits/",
+          "url": "https://www.imdb.com/title/tt6443346/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "12wb",
+          "request_url": "https://www.warnerbros.com/movies/black-adam",
+          "url": "https://www.warnerbros.com/movies/black-adam",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "12box",
+          "request_url": "https://www.boxofficemojo.com/title/tt6443346/",
+          "url": "https://www.boxofficemojo.com/title/tt6443346/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "12bbfc",
+          "request_url": "https://www.bbfc.co.uk/release/black-adam-q29sbgvjdglvbjpwwc0xmda1mzm0",
+          "url": "https://www.bbfc.co.uk/release/black-adam-q29sbgvjdglvbjpwwc0xmda1mzm0",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "12bing",
+          "request_url": "https://www.bing.com/search?q=%22Black+Adam%22+%22distributed+worldwide%22+%22Hiram+Garcia%22+Warner+Bros",
+          "url": "https://www.bing.com/search?q=%22Black+Adam%22+%22distributed+worldwide%22+%22Hiram+Garcia%22+Warner+Bros",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Black Adam\" \"distributed worldwide\" \"Hiram Garcia\" Warner Bros"
+        },
+        {
+          "key": "12ddg",
+          "request_url": "https://www.google.com/search?q=%22Black+Adam%22+%22distributed+worldwide%22+%22Hiram+Garcia%22+Warner+Bros&gbv=1",
+          "url": "https://www.google.com/search?q=%22Black+Adam%22+%22distributed+worldwide%22+%22Hiram+Garcia%22+Warner+Bros&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Black Adam\" \"distributed worldwide\" \"Hiram Garcia\" Warner Bros"
+        },
+        {
+          "key": "12deadline",
+          "request_url": "https://deadline.com/2022/10/black-adam-review-dwayne-johnson-dc-movie-1235148461/",
+          "url": "https://deadline.com/2022/10/black-adam-review-dwayne-johnson-dc-movie-1235148461/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "12wbd",
+          "request_url": "https://www.wbd.com/news",
+          "error": "HTTP Error 404: Not Found",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "12broad",
+          "request_url": "https://www.bing.com/search?q=Black+Adam+2022+press+release+Warner+Bros+Hiram+Garcia&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Black+Adam+2022+press+release+Warner+Bros+Hiram+Garcia&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Black Adam 2022 press release Warner Bros Hiram Garcia"
+        },
+        {
+          "key": "12numbers",
+          "request_url": "https://www.the-numbers.com/movie/Black-Adam-(2022)",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "12rt",
+          "request_url": "https://www.rottentomatoes.com/m/black_adam",
+          "url": "https://www.rottentomatoes.com/m/black_adam",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "bec57572db7c-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Warner Bros. Pictures"
+          ],
+          "candidate_labels": [
+            [
+              "Universal Pictures"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 2022 film credits Warner Bros. Pictures as distributor.",
+          "source_url": "https://www.rottentomatoes.com/m/black_adam",
+          "quote": "Black Adam\nView more photos\nMovie Info\nSynopsis\nNearly 5,000 years after he was bestowed with the almighty powers of the ancient gods--and imprisoned just as quickly--Black Adam (Dwayne Johnson) is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.\nDirector\nJaume Collet-Serra\nProducer\nBeau Flynn,\nHiram Garcia,\nDwayne Johnson,\nDany Garcia\nScreenwriter\nAdam Sztykiel,\nRory Haines,\nSohrab Noshirvani\nDistributor\nWarner Bros. Pictures",
+          "additional_reviewed_sources": [
+            "https://www.boxofficemojo.com/title/tt6443346/",
+            "https://www.bbfc.co.uk/release/black-adam-q29sbgvjdglvbjpwwc0xmda1mzm0"
+          ]
+        },
+        {
+          "query_id": "bec57572db7c-q2",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Universal Pictures"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Warner Bros. Pictures is already a known co-credit. The BBFC record separately names a Warner Bros. UK entity. Universal Pictures was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.rottentomatoes.com/m/black_adam",
+            "https://www.bbfc.co.uk/release/black-adam-q29sbgvjdglvbjpwwc0xmda1mzm0"
+          ],
+          "linker_leads": [
+            {
+              "query_id": "bec57572db7c-q2",
+              "object_label": "Warner Bros Entertainment UK Ltd.",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/black-adam-q29sbgvjdglvbjpwwc0xmda1mzm0",
+              "quote": "Black Adam2D124m 44s | 2022\nmoderate violence, threat, horror, injury detail\nClassified Date:\n29/09/2022\nVersion:\n2D\nUse:\nCinema\nDistributor:\nWarner Bros Entertainment UK Ltd.",
+              "detail": "UK cinema distributor as named by the BBFC. The packet’s known co-credit Warner Bros. Pictures uses a different corporate label."
+            }
+          ]
+        },
+        {
+          "query_id": "bec57572db7c-q3",
+          "kind": "wrong_object",
+          "predicate": "producer",
+          "observed_labels": [
+            "Dwayne Johnson"
+          ],
+          "candidate_labels": [
+            [
+              "Jack L. Warner"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 2022 film credits Dwayne Johnson as producer as well as lead actor.",
+          "source_url": "https://www.rottentomatoes.com/m/black_adam",
+          "quote": "Black Adam\nView more photos\nMovie Info\nSynopsis\nNearly 5,000 years after he was bestowed with the almighty powers of the ancient gods--and imprisoned just as quickly--Black Adam (Dwayne Johnson) is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.\nDirector\nJaume Collet-Serra\nProducer\nBeau Flynn,\nHiram Garcia,\nDwayne Johnson,\nDany Garcia"
+        },
+        {
+          "query_id": "bec57572db7c-q4",
+          "kind": "missing",
+          "predicate": "producer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Jack L. Warner"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Jack L. Warner was unverified. The 2022 producer listing includes Hiram Garcia, who has no supplied ID for this investigation.",
+          "linker_leads": [
+            {
+              "query_id": "bec57572db7c-q4",
+              "object_label": "Hiram Garcia",
+              "role": "producer",
+              "source_url": "https://www.rottentomatoes.com/m/black_adam",
+              "quote": "Black Adam\nView more photos\nMovie Info\nSynopsis\nNearly 5,000 years after he was bestowed with the almighty powers of the ancient gods--and imprisoned just as quickly--Black Adam (Dwayne Johnson) is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.\nDirector\nJaume Collet-Serra\nProducer\nBeau Flynn,\nHiram Garcia,\nDwayne Johnson,\nDany Garcia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 13,
+      "investigation_id": "c2a08801082a",
+      "film": "\"Pimpernel\" Smith",
+      "film_year": 1941,
+      "retrievals": [
+        {
+          "key": "13wiki",
+          "request_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+          "url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "13google",
+          "request_url": "https://www.google.com/search?q=%22Pimpernel%22+Smith+1941+distributor+General+Film+Distributors+Mary+Morris+British+National+BFI",
+          "url": "https://www.google.com/search?q=%22Pimpernel%22+Smith+1941+distributor+General+Film+Distributors+Mary+Morris+British+National+BFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Pimpernel\" Smith 1941 distributor General Film Distributors Mary Morris British National BFI"
+        },
+        {
+          "key": "13imdb",
+          "request_url": "https://www.imdb.com/title/tt0034027/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0034027/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "13bfiquery",
+          "request_url": "https://collections-search.bfi.org.uk/web/search/simple?searchText=Pimpernel%20Smith",
+          "url": "https://collections-search.bfi.org.uk/web/search/simple?searchText=Pimpernel%20Smith",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "Pimpernel Smith"
+        },
+        {
+          "key": "13rt",
+          "request_url": "https://www.rottentomatoes.com/m/pimpernel_smith",
+          "url": "https://www.rottentomatoes.com/m/pimpernel_smith",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "13screen",
+          "request_url": "https://www.screenonline.org.uk/media/mfb/997420/index.html",
+          "url": "https://www.bfi.org.uk/this-website-has-been-archived",
+          "status": 200,
+          "result": "redirect to general page"
+        },
+        {
+          "key": "13filmink",
+          "request_url": "https://www.filmink.com.au/forgotten-british-film-moguls-lady-yule/",
+          "url": "https://www.filmink.com.au/forgotten-british-film-moguls-lady-yule/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "13ny",
+          "request_url": "https://www.nytimes.com/movie/review?res=9D01E4D6133BE33BBC4B52DFB4668389659EDE",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "13bing",
+          "request_url": "https://www.bing.com/search?q=%22Pimpernel+Smith%22+%22General+Film+Distributors%22+1941+%22Mister+V%22",
+          "url": "https://www.bing.com/search?q=%22Pimpernel+Smith%22+%22General+Film+Distributors%22+1941+%22Mister+V%22",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Pimpernel Smith\" \"General Film Distributors\" 1941 \"Mister V\""
+        },
+        {
+          "key": "13ddg",
+          "request_url": "https://www.google.com/search?q=%22Pimpernel+Smith%22+%22General+Film+Distributors%22+1941+%22Mister+V%22&gbv=1",
+          "url": "https://www.google.com/search?q=%22Pimpernel+Smith%22+%22General+Film+Distributors%22+1941+%22Mister+V%22&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Pimpernel Smith\" \"General Film Distributors\" 1941 \"Mister V\""
+        },
+        {
+          "key": "13criterion",
+          "request_url": "https://www.criterion.com/films/28299-pimpernel-smith",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "13sfi",
+          "request_url": "https://www.svenskfilmdatabas.se/en/item/?type=film&itemid=11422",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "13broad",
+          "request_url": "https://www.bing.com/search?q=Pimpernel+Smith+1941+distribution+Mister+V+film+credits+BFI&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Pimpernel+Smith+1941+distribution+Mister+V+film+credits+BFI&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "Pimpernel Smith 1941 distribution Mister V film credits BFI"
+        },
+        {
+          "key": "13bbfc",
+          "request_url": "https://www.bbfc.co.uk/search?q=Pimpernel%20Smith",
+          "url": "https://www.bbfc.co.uk/search?q=Pimpernel%20Smith",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "Pimpernel Smith"
+        },
+        {
+          "key": "13all",
+          "request_url": "https://www.allmovie.com/search/movies/pimpernel%20smith",
+          "url": "https://www.allmovie.com/search/movies/pimpernel%20smith",
+          "status": 200,
+          "result": "search page reviewed"
+        },
+        {
+          "key": "13letter",
+          "request_url": "https://letterboxd.com/film/pimpernel-smith/",
+          "url": "https://letterboxd.com/film/pimpernel-smith/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "13duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22Pimpernel+Smith%22+%22Anglo-American+Film+Corporation%22+General+Film",
+          "url": "https://html.duckduckgo.com/html/?q=%22Pimpernel+Smith%22+%22Anglo-American+Film+Corporation%22+General+Film",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"Pimpernel Smith\" \"Anglo-American Film Corporation\" General Film"
+        },
+        {
+          "key": "13loc",
+          "request_url": "https://www.loc.gov/collections/?q=Pimpernel+Smith&fo=json",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed",
+          "search_query": "Pimpernel Smith"
+        },
+        {
+          "key": "13tmdb",
+          "request_url": "https://www.themoviedb.org/search?query=Pimpernel%20Smith",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "13all0",
+          "request_url": "https://www.allmovie.com/movie/mister-v-am47288",
+          "url": "https://www.allmovie.com/movie/mister-v-am47288",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "13all1",
+          "request_url": "https://www.allmovie.com/movie/mister-v-am47288",
+          "url": "https://www.allmovie.com/movie/mister-v-am47288",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "13bbfc0",
+          "request_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+          "url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "c2a08801082a-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Mutz Greenbaum"
+          ],
+          "candidate_labels": [
+            [
+              "General Film Distributors"
+            ]
+          ],
+          "status": "supported",
+          "selection": "same_object_different_role",
+          "reason": "Greenbaum is credited for cinematography. BBFC names a separate UK cinema distributor.",
+          "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+          "quote": "\"Pimpernel\" Smith\nOriginal theatrical poster\nDirected by Leslie Howard\nWritten by A. G. Macdonell\nScreenplay by Anatole de Grunwald\nIan Dalrymple (uncredited)\nStory by A. G. Macdonell\nWolfgang Wilhelm\nBased on\n\"'Pimpernel' Smith\" (story)\nby\nA. G. Macdonell\nThe Scarlet Pimpernel (novel)\nBaroness Emmuska Orczy\nProduced by Leslie Howard\nHarold Huth (associate)\nStarring Leslie Howard\nFrancis L. Sullivan\nMary Morris\nCinematography Mutz Greenbaum",
+          "linker_leads": [
+            {
+              "query_id": "c2a08801082a-q1",
+              "object_label": "Anglo American Film Corp Ltd",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+              "quote": "Pimpernel Smith2D117m 46s | 1941\nClassified Date:\n17/06/1941\nVersion:\n2D\nUse:\nCinema\nDistributor:\nAnglo American Film Corp Ltd",
+              "detail": "1941 UK cinema distribution. General Film Distributors was unverified."
+            }
+          ]
+        },
+        {
+          "query_id": "c2a08801082a-q2",
+          "kind": "wrong_object",
+          "predicate": "starring",
+          "observed_labels": [
+            "Mary Morris"
+          ],
+          "candidate_labels": [
+            [
+              "Wendy Hiller"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The BBFC 1941 film record lists Mary Morris in the cast, corroborated by the named role on Rotten Tomatoes.",
+          "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+          "quote": "Pimpernel Smith\nDirector(s)Leslie Howard\nProduction year1941\nRelease date17/06/1941\nApprox. running minutes118m\nCastLeslie Howard, Mary Morris, Francis L. Sullivan, Hugh McDermott, Raymond Huntley, David Tomlinson",
+          "additional_reviewed_sources": [
+            "https://www.rottentomatoes.com/m/pimpernel_smith"
+          ]
+        },
+        {
+          "query_id": "c2a08801082a-q3",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "General Film Distributors"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The BBFC identifies Anglo American Film Corp Ltd for the 1941 UK cinema version. General Film Distributors was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "c2a08801082a-q3",
+              "object_label": "Anglo American Film Corp Ltd",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+              "quote": "Pimpernel Smith2D117m 46s | 1941\nClassified Date:\n17/06/1941\nVersion:\n2D\nUse:\nCinema\nDistributor:\nAnglo American Film Corp Ltd",
+              "detail": "1941 UK cinema distribution."
+            }
+          ]
+        },
+        {
+          "query_id": "c2a08801082a-q4",
+          "kind": "missing",
+          "predicate": "production",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Metro-Goldwyn-Mayer"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The reviewed sources associate the film with British National Films, already a known co-credit. A Metro-Goldwyn-Mayer production credit was unverified.",
+          "additional_reviewed_sources": [
+            "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+            "https://www.filmink.com.au/forgotten-british-film-moguls-lady-yule/"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 14,
+      "investigation_id": "c88da5dc91f6",
+      "film": "Jatrai Jatra",
+      "film_year": 2019,
+      "retrievals": [
+        {
+          "key": "14wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+          "url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "14google",
+          "request_url": "https://www.google.com/search?q=%22Jatrai+Jatra%22+2019+writer+music+Shailesh+Shrestha+Kali+Prasad+Baskota+distributor",
+          "url": "https://www.google.com/search?q=%22Jatrai+Jatra%22+2019+writer+music+Shailesh+Shrestha+Kali+Prasad+Baskota+distributor",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Jatrai Jatra\" 2019 writer music Shailesh Shrestha Kali Prasad Baskota distributor"
+        },
+        {
+          "key": "14ytquery",
+          "request_url": "https://www.youtube.com/results?search_query=jatrai+jatra+official+movie+credits",
+          "url": "https://www.youtube.com/results?search_query=jatrai+jatra+official+movie+credits",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "jatrai jatra official movie credits"
+        },
+        {
+          "key": "14republica",
+          "request_url": "https://myrepublica.nagariknetwork.com/news/jatrai-jatra-set-to-be-released-in-march/",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "14filmy",
+          "request_url": "https://www.filmykhabar.com/news/16563/",
+          "error": "HTTP Error 406: Not Acceptable",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "14cinematimes",
+          "request_url": "https://en.thecinematimes.com/jatrai-jatra-the-complete-story-of-incomplete-jatra/",
+          "url": "https://en.thecinematimes.com/2018/04/15522/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "14setopati",
+          "request_url": "https://www.setopati.com/art/art-activity/319316/",
+          "url": "https://www.setopati.com/art/art-activity/319316",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "14annapurna",
+          "request_url": "https://theannapurnaexpress.com/news/movie-review-jatrai-jatra-an-unnecessary-sequel-3479",
+          "url": "https://theannapurnaexpress.com/news/movie-review-jatrai-jatra-an-unnecessary-sequel-3479/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "14bing",
+          "request_url": "https://www.bing.com/search?q=%22Jatrai+Jatra%22+%22Shailesh+Shrestha%22+%22Kali+Prasad%22+%22Station+5%22",
+          "url": "https://www.bing.com/search?q=%22Jatrai+Jatra%22+%22Shailesh+Shrestha%22+%22Kali+Prasad%22+%22Station+5%22",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Jatrai Jatra\" \"Shailesh Shrestha\" \"Kali Prasad\" \"Station 5\""
+        },
+        {
+          "key": "14ddg",
+          "request_url": "https://www.google.com/search?q=%22Jatrai+Jatra%22+%22Shailesh+Shrestha%22+%22Kali+Prasad%22+%22Station+5%22&gbv=1",
+          "url": "https://www.google.com/search?q=%22Jatrai+Jatra%22+%22Shailesh+Shrestha%22+%22Kali+Prasad%22+%22Station+5%22&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Jatrai Jatra\" \"Shailesh Shrestha\" \"Kali Prasad\" \"Station 5\""
+        },
+        {
+          "key": "14broad",
+          "request_url": "https://www.bing.com/search?q=Jatrai+Jatra+2019+Shailesh+Shrestha+official+trailer&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Jatrai+Jatra+2019+Shailesh+Shrestha+official+trailer&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Jatrai Jatra 2019 Shailesh Shrestha official trailer"
+        },
+        {
+          "key": "14movie",
+          "request_url": "https://www.youtube.com/watch?v=g1JneMhJQ18",
+          "url": "https://www.youtube.com/watch?v=g1JneMhJQ18",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "14trailer",
+          "request_url": "https://www.youtube.com/watch?v=gCtAREckk1E",
+          "url": "https://www.youtube.com/watch?v=gCtAREckk1E",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "14song",
+          "request_url": "https://www.youtube.com/watch?v=XtI6VO4Lf2U",
+          "url": "https://www.youtube.com/watch?v=XtI6VO4Lf2U",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "c88da5dc91f6-q1",
+          "kind": "missing",
+          "predicate": "writer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "H. M. Walker"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The official OSR credits and the Annapurna Express name Pradip Bhattarai as writer/director. Wikipedia gives a conflicting writer credit. H. M. Walker was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "c88da5dc91f6-q1",
+              "object_label": "Pradip Bhattarai",
+              "role": "writer",
+              "source_url": "https://theannapurnaexpress.com/news/movie-review-jatrai-jatra-an-unnecessary-sequel-3479/",
+              "quote": "Written and directed by Pradip Bhattarai, Jatrai Jatra banks on the acting skills of its three lead characters and makes them run through confusing situations and conflicting moments to recreate the chaotic coherence presented by Jatra.",
+              "detail": "The official OSR Digital credits corroborate the writer/director role."
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://www.youtube.com/watch?v=g1JneMhJQ18",
+            "https://en.wikipedia.org/wiki/Jatrai_Jatra"
+          ]
+        },
+        {
+          "query_id": "c88da5dc91f6-q2",
+          "kind": "wrong_object",
+          "predicate": "composer",
+          "observed_labels": [
+            "Shailesh Shrestha"
+          ],
+          "candidate_labels": [
+            [
+              "Max Steiner"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The official trailer credits Shrestha specifically for background score.",
+          "source_url": "https://www.youtube.com/watch?v=gCtAREckk1E",
+          "quote": "► Movie: Jatrai Jatra\n► Cast: Bipin Karki, Dayahang Rai, Rabindra Singh Baniya, Rabindra Jha, Barsha Raut, Raja Ram Poudel, Prakash Ghimire, Sohit Manandhar, Kalu Rana, Ansu Maharjan, Krishna Bhakta Maharjan,Kabindra Tripathi, Prem Pandey, Sajan Thapa Magar, Priyanka Jha, Sharma ji, Laxy Shrestha, Arbin Khadka\n► Cinematography: Shiva Ram Shrestha\n► Sound Design: Amit Shrestha \n► Music : Kali Prasad Baskota, Krishna Bhardwaj\n► Background Score: Rohit Shakya, Shailesh Shrestha"
+        },
+        {
+          "query_id": "c88da5dc91f6-q3",
+          "kind": "wrong_object",
+          "predicate": "composer",
+          "observed_labels": [
+            "Kali Prasad Baskota"
+          ],
+          "candidate_labels": [
+            [
+              "Max Steiner"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The official song credits Baskota for the song’s music and vocals. The trailer credits him in its film music field.",
+          "source_url": "https://www.youtube.com/watch?v=XtI6VO4Lf2U",
+          "quote": "Movie: Jatrai Jatra\nSong: Jivan Jatra Ho\nLyrics: Arjun Bhattarai\nVocal/ Music: Kali Prasad Baskota",
+          "additional_reviewed_sources": [
+            "https://www.youtube.com/watch?v=gCtAREckk1E"
+          ]
+        },
+        {
+          "query_id": "c88da5dc91f6-q4",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Warner Bros. Pictures"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The official trailer lists regional distributors Station 5 and FD. Warner Bros. Pictures was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "c88da5dc91f6-q4",
+              "object_label": "Station 5",
+              "role": "distribution",
+              "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+              "quote": "Jatrai Jatra\nDirected by Pradip Bhattarai\nWritten by Rhythm Paudel\nProduced by Uday Shree Suman\nSinge Lama\nSudin Bikram Thapa\n(Executive Producer)\nStarring\nBipin Karki\nRabindra Jha\nRabindra Singh Baniya\nDayahang Rai\nBarsha Raut\nCinematography Srijan Pandu\nEdited by Kishun Shrestha\nMusic by Songs:\nKali Prasad Baskota\nKrishna Bhardwaj\nScore:\nRohit Shakya\nShailesh Shrestha\nProduction\ncompany\nShatkon Arts\nDistributed by Station 5 (Kathmandu)\nFD (Nepal)",
+              "detail": "The official OSR trailer gives the scope as Kathmandu."
+            },
+            {
+              "query_id": "c88da5dc91f6-q4",
+              "object_label": "FD",
+              "role": "distribution",
+              "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+              "quote": "Jatrai Jatra\nDirected by Pradip Bhattarai\nWritten by Rhythm Paudel\nProduced by Uday Shree Suman\nSinge Lama\nSudin Bikram Thapa\n(Executive Producer)\nStarring\nBipin Karki\nRabindra Jha\nRabindra Singh Baniya\nDayahang Rai\nBarsha Raut\nCinematography Srijan Pandu\nEdited by Kishun Shrestha\nMusic by Songs:\nKali Prasad Baskota\nKrishna Bhardwaj\nScore:\nRohit Shakya\nShailesh Shrestha\nProduction\ncompany\nShatkon Arts\nDistributed by Station 5 (Kathmandu)\nFD (Nepal)",
+              "detail": "The official OSR trailer says out of valley. The initials are kept as credited."
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://www.youtube.com/watch?v=gCtAREckk1E",
+            "https://www.youtube.com/watch?v=g1JneMhJQ18"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 15,
+      "investigation_id": "cd1557b037ea",
+      "film": "Carbon Nation",
+      "film_year": 2010,
+      "retrievals": [
+        {
+          "key": "15wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+          "url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "15google",
+          "request_url": "https://www.google.com/search?q=%22Carbon+Nation%22+2010+documentary+writer+distribution+John+Rowe+Arthur+Rosenfeld+film+credits",
+          "url": "https://www.google.com/search?q=%22Carbon+Nation%22+2010+documentary+writer+distribution+John+Rowe+Arthur+Rosenfeld+film+credits",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Carbon Nation\" 2010 documentary writer distribution John Rowe Arthur Rosenfeld film credits"
+        },
+        {
+          "key": "15imdb",
+          "request_url": "https://www.imdb.com/title/tt1482991/fullcredits/",
+          "url": "https://www.imdb.com/title/tt1482991/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "15official",
+          "request_url": "https://www.carbonnationmovie.com/",
+          "url": "https://www.carbonnationmovie.com/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "15rt",
+          "request_url": "https://www.rottentomatoes.com/m/carbon_nation",
+          "url": "https://www.rottentomatoes.com/m/carbon_nation",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "15la",
+          "request_url": "https://www.latimes.com/entertainment/la-xpm-2011-feb-11-la-et-carbon-nation-20110211-story.html",
+          "error": "HTTP Error 404: Not Found",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "15bing",
+          "request_url": "https://www.bing.com/search?q=%22Carbon+Nation%22+2011+distributor+%22John+Rowe%22+%22Arthur+Rosenfeld%22+writer",
+          "url": "https://www.bing.com/search?q=%22Carbon+Nation%22+2011+distributor+%22John+Rowe%22+%22Arthur+Rosenfeld%22+writer",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Carbon Nation\" 2011 distributor \"John Rowe\" \"Arthur Rosenfeld\" writer"
+        },
+        {
+          "key": "15people",
+          "request_url": "https://www.carbonnationmovie.com/about/characters",
+          "url": "https://www.carbonnationmovie.com/about/characters",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "15makers",
+          "request_url": "https://www.carbonnationmovie.com/about/filmmakers",
+          "url": "https://www.carbonnationmovie.com/about/filmmakers",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "15production",
+          "request_url": "https://www.carbonnationmovie.com/about/production/notes",
+          "url": "https://www.carbonnationmovie.com/about/production/notes",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "15broad",
+          "request_url": "https://www.bing.com/search?q=Carbon+Nation+film+Clay+Way+Media+distribution&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Carbon+Nation+film+Clay+Way+Media+distribution&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Carbon Nation film Clay Way Media distribution"
+        },
+        {
+          "key": "15ebert",
+          "request_url": "https://www.rogerebert.com/reviews/carbon-nation-2011",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "cd1557b037ea-q1",
+          "kind": "missing",
+          "predicate": "writer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "H. M. Walker"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The official production notes name four writers. H. M. Walker was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "cd1557b037ea-q1",
+              "object_label": "Peter Byck",
+              "role": "writer",
+              "source_url": "https://www.rottentomatoes.com/m/carbon_nation",
+              "quote": "A scene from the film \"Carbon Nation.\"\nView more photos\nMovie Info\nSynopsis\nFilmmaker Peter Byck presents possible solutions to the problems of global climate change that also may make good economic sense.\nDirector\nPeter Byck\nProducer\nPeter Byck,\nArtemis Joukowsky,\nCraig Sieben,\nChrisna Van Zyl,\nKaren Weigert\nScreenwriter\nPeter Byck,\nEric Driscoll,\nMatt Weinhold,\nKaren Weigert",
+              "detail": "Corroborated by the official production notes."
+            },
+            {
+              "query_id": "cd1557b037ea-q1",
+              "object_label": "Eric Driscoll",
+              "role": "writer",
+              "source_url": "https://www.rottentomatoes.com/m/carbon_nation",
+              "quote": "A scene from the film \"Carbon Nation.\"\nView more photos\nMovie Info\nSynopsis\nFilmmaker Peter Byck presents possible solutions to the problems of global climate change that also may make good economic sense.\nDirector\nPeter Byck\nProducer\nPeter Byck,\nArtemis Joukowsky,\nCraig Sieben,\nChrisna Van Zyl,\nKaren Weigert\nScreenwriter\nPeter Byck,\nEric Driscoll,\nMatt Weinhold,\nKaren Weigert",
+              "detail": "Corroborated by the official production notes."
+            },
+            {
+              "query_id": "cd1557b037ea-q1",
+              "object_label": "Matt Weinhold",
+              "role": "writer",
+              "source_url": "https://www.rottentomatoes.com/m/carbon_nation",
+              "quote": "A scene from the film \"Carbon Nation.\"\nView more photos\nMovie Info\nSynopsis\nFilmmaker Peter Byck presents possible solutions to the problems of global climate change that also may make good economic sense.\nDirector\nPeter Byck\nProducer\nPeter Byck,\nArtemis Joukowsky,\nCraig Sieben,\nChrisna Van Zyl,\nKaren Weigert\nScreenwriter\nPeter Byck,\nEric Driscoll,\nMatt Weinhold,\nKaren Weigert",
+              "detail": "Corroborated by the official production notes."
+            },
+            {
+              "query_id": "cd1557b037ea-q1",
+              "object_label": "Karen Weigert",
+              "role": "writer",
+              "source_url": "https://www.rottentomatoes.com/m/carbon_nation",
+              "quote": "A scene from the film \"Carbon Nation.\"\nView more photos\nMovie Info\nSynopsis\nFilmmaker Peter Byck presents possible solutions to the problems of global climate change that also may make good economic sense.\nDirector\nPeter Byck\nProducer\nPeter Byck,\nArtemis Joukowsky,\nCraig Sieben,\nChrisna Van Zyl,\nKaren Weigert\nScreenwriter\nPeter Byck,\nEric Driscoll,\nMatt Weinhold,\nKaren Weigert",
+              "detail": "Corroborated by the official production notes."
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://www.carbonnationmovie.com/about/production/notes"
+          ]
+        },
+        {
+          "query_id": "cd1557b037ea-q2",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Warner Bros. Pictures"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Rotten Tomatoes credits Clay Way Media as distributor. The official production notes call clayway media a presenter and list booking contacts separately. Warner Bros. Pictures was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "cd1557b037ea-q2",
+              "object_label": "Clay Way Media",
+              "role": "distribution",
+              "source_url": "https://www.rottentomatoes.com/m/carbon_nation",
+              "quote": "A scene from the film \"Carbon Nation.\"\nView more photos\nMovie Info\nSynopsis\nFilmmaker Peter Byck presents possible solutions to the problems of global climate change that also may make good economic sense.\nDirector\nPeter Byck\nProducer\nPeter Byck,\nArtemis Joukowsky,\nCraig Sieben,\nChrisna Van Zyl,\nKaren Weigert\nScreenwriter\nPeter Byck,\nEric Driscoll,\nMatt Weinhold,\nKaren Weigert\nDistributor\nClay Way Media"
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://www.carbonnationmovie.com/about/production/notes"
+          ]
+        },
+        {
+          "query_id": "cd1557b037ea-q3",
+          "kind": "wrong_predicate",
+          "predicate": "starring",
+          "observed_labels": [
+            "John Rowe (CEO) Exelon"
+          ],
+          "candidate_labels": [
+            [
+              "John Rowe (CEO) Exelon"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "Rowe is listed among the documentary participants under Starring. The official film site identifies him as the Exelon CEO and names Peter Byck as director.",
+          "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+          "quote": "Carbon Nation\nDirected by Peter Byck\nProduced by Peter Byck\nArtemis Joukowsky\nCraig Sieben\nChrisna Van Zyl\nKaren Weigert\nStarring R. James Woolsey\nRichard Branson\nDenis Hayes\nVan Jones\nLester R. Brown\nRalph Cavanagh\nBob Fox\nThomas Friedman\nEban Goodstein\nGary Hirshberg\nSadhu Aufochs Johnston\nAmory B. Lovins\nJoel Makower\nEdward Mazria\nArthur H. Rosenfeld\nJohn Rowe (CEO) Exelon",
+          "additional_reviewed_sources": [
+            "https://www.carbonnationmovie.com/about/characters",
+            "https://www.carbonnationmovie.com/about/production/notes"
+          ]
+        },
+        {
+          "query_id": "cd1557b037ea-q4",
+          "kind": "wrong_predicate",
+          "predicate": "starring",
+          "observed_labels": [
+            "Arthur H. Rosenfeld"
+          ],
+          "candidate_labels": [
+            [
+              "Arthur H. Rosenfeld"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "Rosenfeld is listed among the documentary participants under Starring. The official film site identifies him as the energy commissioner and names Peter Byck as director.",
+          "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+          "quote": "Carbon Nation\nDirected by Peter Byck\nProduced by Peter Byck\nArtemis Joukowsky\nCraig Sieben\nChrisna Van Zyl\nKaren Weigert\nStarring R. James Woolsey\nRichard Branson\nDenis Hayes\nVan Jones\nLester R. Brown\nRalph Cavanagh\nBob Fox\nThomas Friedman\nEban Goodstein\nGary Hirshberg\nSadhu Aufochs Johnston\nAmory B. Lovins\nJoel Makower\nEdward Mazria\nArthur H. Rosenfeld\nJohn Rowe (CEO) Exelon",
+          "additional_reviewed_sources": [
+            "https://www.carbonnationmovie.com/about/characters",
+            "https://www.carbonnationmovie.com/about/production/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 16,
+      "investigation_id": "d7cffe4b82de",
+      "film": "The Penalty (1941 film)",
+      "film_year": 1941,
+      "retrievals": [
+        {
+          "key": "16wiki",
+          "request_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+          "url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "16google",
+          "request_url": "https://www.google.com/search?q=%22The+Penalty%22+1941+Harold+Rosson+William+Axt+David+Snell+Loew+distributor+AFI",
+          "url": "https://www.google.com/search?q=%22The+Penalty%22+1941+Harold+Rosson+William+Axt+David+Snell+Loew+distributor+AFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"The Penalty\" 1941 Harold Rosson William Axt David Snell Loew distributor AFI"
+        },
+        {
+          "key": "16tcm",
+          "request_url": "https://www.tcm.com/tcmdb/title/2263/the-penalty",
+          "url": "https://www.tcm.com/",
+          "status": 200,
+          "result": "redirect to general page"
+        },
+        {
+          "key": "16imdb",
+          "request_url": "https://www.imdb.com/title/tt0034011/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0034011/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "16bing",
+          "request_url": "https://www.bing.com/search?q=%22The+Penalty%22+1941+%22Harold+Rosson%22+%22David+Snell%22+%22William+Axt%22+film",
+          "url": "https://www.bing.com/search?q=%22The+Penalty%22+1941+%22Harold+Rosson%22+%22David+Snell%22+%22William+Axt%22+film",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"The Penalty\" 1941 \"Harold Rosson\" \"David Snell\" \"William Axt\" film"
+        },
+        {
+          "key": "16tv",
+          "request_url": "https://www.tvguide.com/movies/the-penalty/2000120509/",
+          "error": "HTTP Error 404: Not Found",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "16broad",
+          "request_url": "https://www.bing.com/search?q=The+Penalty+1941+Harold+Rosson+David+Snell+AFI+catalog&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=The+Penalty+1941+Harold+Rosson+David+Snell+AFI+catalog&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "The Penalty 1941 Harold Rosson David Snell AFI catalog"
+        },
+        {
+          "key": "16tvactual",
+          "request_url": "https://movies.tvguide.com/the-penalty/109005",
+          "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "16letter",
+          "request_url": "https://letterboxd.com/film/the-penalty-1941/",
+          "url": "https://letterboxd.com/film/the-penalty-1941/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "16duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22The+Penalty%22+1941+Rosson+Snell",
+          "url": "https://html.duckduckgo.com/html/?q=%22The+Penalty%22+1941+Rosson+Snell",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"The Penalty\" 1941 Rosson Snell"
+        },
+        {
+          "key": "16tvrt",
+          "request_url": "https://www.rottentomatoes.com/m/the_penalty_1941",
+          "error": "HTTP Error 404: Not Found",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "16warner",
+          "request_url": "https://www.warnerbros.com/movies/the-penalty",
+          "error": "HTTP Error 404: Not Found",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "16bbfcq",
+          "request_url": "https://www.bbfc.co.uk/search?q=The%20Penalty",
+          "url": "https://www.bbfc.co.uk/search?q=The%20Penalty",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "The Penalty"
+        },
+        {
+          "key": "16bbfcrelease0",
+          "request_url": "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0xmdaxmdy0",
+          "url": "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0xmdaxmdy0",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "16bbfcrelease1",
+          "request_url": "https://www.bbfc.co.uk/release/the-penalty-king-q29sbgvjdglvbjpwwc00mtm2mjq",
+          "url": "https://www.bbfc.co.uk/release/the-penalty-king-q29sbgvjdglvbjpwwc00mtm2mjq",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "16bbfcrelease2",
+          "request_url": "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0ynzy0otq",
+          "url": "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0ynzy0otq",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "16bbfcrelease3",
+          "request_url": "https://www.bbfc.co.uk/release/the-penalty-of-fame-q29sbgvjdglvbjpwwc0yntk5mdy",
+          "url": "https://www.bbfc.co.uk/release/the-penalty-of-fame-q29sbgvjdglvbjpwwc0yntk5mdy",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "d7cffe4b82de-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Harold Rosson"
+          ],
+          "candidate_labels": [
+            [
+              "Loews Cineplex Entertainment"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The BBFC’s 1941 cinema record credits Metro-Goldwyn-Mayer, already a known co-credit. Loews Cineplex Entertainment was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0ynzy0otq"
+          ]
+        },
+        {
+          "query_id": "d7cffe4b82de-q2",
+          "kind": "wrong_predicate",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Harold Rosson"
+          ],
+          "candidate_labels": [
+            [
+              "Harold Rosson"
+            ]
+          ],
+          "status": "supported",
+          "selection": "candidate",
+          "reason": "The 1941 Bucquet film credits Rosson for cinematography.",
+          "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+          "quote": "The Penalty\nTheatrical release poster\nDirected by Harold S. Bucquet\nScreenplay by Harry Ruskin\nJohn C. Higgins\nBased on\nRoosty\nby Martin Berkeley\nProduced by Jack Chertok\nStarring Edward Arnold\nLionel Barrymore\nMarsha Hunt\nRobert Sterling\nGene Reynolds\nEmma Dunn\nCinematography Harold Rosson"
+        },
+        {
+          "query_id": "d7cffe4b82de-q3",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Loews Cineplex Entertainment"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The BBFC’s 1941 cinema record credits Metro-Goldwyn-Mayer, already a known co-credit. Loews Cineplex Entertainment was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.bbfc.co.uk/release/the-penalty-q29sbgvjdglvbjpwwc0ynzy0otq"
+          ]
+        },
+        {
+          "query_id": "d7cffe4b82de-q4",
+          "kind": "missing",
+          "predicate": "composer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "William Axt"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The film’s music credit names David Snell, already a known co-credit. William Axt was unverified.",
+          "additional_reviewed_sources": [
+            "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 17,
+      "investigation_id": "da860cc04fc5",
+      "film": "The Golden Lady",
+      "film_year": 1979,
+      "retrievals": [
+        {
+          "key": "17wiki",
+          "request_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+          "url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "17google",
+          "request_url": "https://www.google.com/search?q=%22The+Golden+Lady%22+1979+Joshua+Sinclair+distributor+Embassy+BFI",
+          "url": "https://www.google.com/search?q=%22The+Golden+Lady%22+1979+Joshua+Sinclair+distributor+Embassy+BFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"The Golden Lady\" 1979 Joshua Sinclair distributor Embassy BFI"
+        },
+        {
+          "key": "17imdb",
+          "request_url": "https://www.imdb.com/title/tt0079224/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0079224/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "17bfi",
+          "request_url": "https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150054492",
+          "url": "https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150054492",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "17monthly",
+          "request_url": "https://www.proquest.com/docview/1305832669",
+          "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "17bing",
+          "request_url": "https://www.bing.com/search?q=%22The+Golden+Lady%22+1979+%22Joshua+Sinclair%22+%22Keith+Cavele%22+%22Embassy%22+distributor",
+          "url": "https://www.bing.com/search?q=%22The+Golden+Lady%22+1979+%22Joshua+Sinclair%22+%22Keith+Cavele%22+%22Embassy%22+distributor",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"The Golden Lady\" 1979 \"Joshua Sinclair\" \"Keith Cavele\" \"Embassy\" distributor"
+        },
+        {
+          "key": "17ddg",
+          "request_url": "https://www.google.com/search?q=%22The+Golden+Lady%22+1979+%22Joshua+Sinclair%22+%22Keith+Cavele%22+%22Embassy%22+distributor&gbv=1",
+          "url": "https://www.google.com/search?q=%22The+Golden+Lady%22+1979+%22Joshua+Sinclair%22+%22Keith+Cavele%22+%22Embassy%22+distributor&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"The Golden Lady\" 1979 \"Joshua Sinclair\" \"Keith Cavele\" \"Embassy\" distributor"
+        },
+        {
+          "key": "17blog",
+          "request_url": "https://originalvidjunkie.blogspot.com/2012/05/spy-who-flubbed-me-golden-lady-1979.html",
+          "url": "https://www.videojunkie.org/2012/05/spy-who-flubbed-me-golden-lady-1979.html",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "17broad",
+          "request_url": "https://www.bing.com/search?q=The+Golden+Lady+1979+film+credits+distributors+Target&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=The+Golden+Lady+1979+film+credits+distributors+Target&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "The Golden Lady 1979 film credits distributors Target"
+        },
+        {
+          "key": "17bficredits",
+          "request_url": "https://collections-search.bfi.org.uk/web/helper/change-display?view=detailFilmWorksPrintCastCredits&database=ChoiceFilmWorks&displayMode=Detail&returnurl=~/Details/ChoiceFilmWorks/150054492",
+          "error": "The read operation timed out",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "17letter",
+          "request_url": "https://letterboxd.com/film/the-golden-lady/",
+          "url": "https://letterboxd.com/film/the-golden-lady/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "17duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22The+Golden+Lady%22+1979+distributor+Target",
+          "url": "https://html.duckduckgo.com/html/?q=%22The+Golden+Lady%22+1979+distributor+Target",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"The Golden Lady\" 1979 distributor Target"
+        },
+        {
+          "key": "17bbfc",
+          "request_url": "https://www.bbfc.co.uk/search?q=The%20Golden%20Lady",
+          "url": "https://www.bbfc.co.uk/search?q=The%20Golden%20Lady",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "The Golden Lady"
+        },
+        {
+          "key": "17bbfcrelease0",
+          "request_url": "https://www.bbfc.co.uk/release/the-golden-lady-q29sbgvjdglvbjpwwc0yotg3mzi",
+          "url": "https://www.bbfc.co.uk/release/the-golden-lady-q29sbgvjdglvbjpwwc0yotg3mzi",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "da860cc04fc5-q1",
+          "kind": "wrong_object",
+          "predicate": "writer",
+          "observed_labels": [
+            "Joshua Sinclair"
+          ],
+          "candidate_labels": [
+            [
+              "H. M. Walker"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 1979 film credits Joshua Sinclair as writer.",
+          "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+          "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-golden-lady/",
+            "https://www.videojunkie.org/2012/05/spy-who-flubbed-me-golden-lady-1979.html"
+          ]
+        },
+        {
+          "query_id": "da860cc04fc5-q2",
+          "kind": "wrong_object",
+          "predicate": "producer",
+          "observed_labels": [
+            "Joshua Sinclair"
+          ],
+          "candidate_labels": [
+            [
+              "Hal B. Wallis"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 1979 film lists Joshua Sinclair among its producers.",
+          "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+          "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-golden-lady/",
+            "https://www.videojunkie.org/2012/05/spy-who-flubbed-me-golden-lady-1979.html"
+          ]
+        },
+        {
+          "query_id": "da860cc04fc5-q3",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Embassy Pictures"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The BBFC credits Target International Films Ltd for the 1979 UK cinema version. Embassy Pictures was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "da860cc04fc5-q3",
+              "object_label": "Target International Films Ltd",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/the-golden-lady-q29sbgvjdglvbjpwwc0yotg3mzi",
+              "quote": "The Golden Lady2D93m 50s | 1979\nClassified Date:\n18/01/1979\nVersion:\n2D\nUse:\nCinema\nDistributor:\nTarget International Films Ltd",
+              "detail": "UK cinema distribution."
+            }
+          ]
+        },
+        {
+          "query_id": "da860cc04fc5-q4",
+          "kind": "missing",
+          "predicate": "producer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Hal B. Wallis"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Hal B. Wallis was unverified. The producer listing includes two additional names alongside known co-credit Joshua Sinclair.",
+          "linker_leads": [
+            {
+              "query_id": "da860cc04fc5-q4",
+              "object_label": "Keith Cavele",
+              "role": "producer",
+              "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+              "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+              "detail": "Corroborated by the Letterboxd crew listing."
+            },
+            {
+              "query_id": "da860cc04fc5-q4",
+              "object_label": "Paul Cowan",
+              "role": "producer",
+              "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+              "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+              "detail": "Corroborated by the Letterboxd crew listing."
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-golden-lady/"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 18,
+      "investigation_id": "ed0134c5b7ed",
+      "film": "Riders of the Whistling Skull",
+      "film_year": 1937,
+      "retrievals": [
+        {
+          "key": "18wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+          "url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "18google",
+          "request_url": "https://www.google.com/search?q=%22Riders+of+the+Whistling+Skull%22+1937+Norman+Hall+Oliver+Drake+McConville+distributor+AFI",
+          "url": "https://www.google.com/search?q=%22Riders+of+the+Whistling+Skull%22+1937+Norman+Hall+Oliver+Drake+McConville+distributor+AFI",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Riders of the Whistling Skull\" 1937 Norman Hall Oliver Drake McConville distributor AFI"
+        },
+        {
+          "key": "18afi",
+          "request_url": "https://catalog.afi.com/Catalog/moviedetails/1172",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "18imdb",
+          "request_url": "https://www.imdb.com/title/tt0029486/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0029486/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "18bing",
+          "request_url": "https://www.bing.com/search?q=%22Riders+of+the+Whistling+Skull%22+%22Norman+S.+Hall%22+%22Oliver+Drake%22",
+          "url": "https://www.bing.com/search?q=%22Riders+of+the+Whistling+Skull%22+%22Norman+S.+Hall%22+%22Oliver+Drake%22",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "\"Riders of the Whistling Skull\" \"Norman S. Hall\" \"Oliver Drake\""
+        },
+        {
+          "key": "18ddg",
+          "request_url": "https://www.google.com/search?q=%22Riders+of+the+Whistling+Skull%22+%22Norman+S.+Hall%22+%22Oliver+Drake%22&gbv=1",
+          "url": "https://www.google.com/search?q=%22Riders+of+the+Whistling+Skull%22+%22Norman+S.+Hall%22+%22Oliver+Drake%22&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Riders of the Whistling Skull\" \"Norman S. Hall\" \"Oliver Drake\""
+        },
+        {
+          "key": "18west",
+          "request_url": "https://www.b-westerns.com/trio3m7.htm",
+          "error": "HTTP Error 406: Not Acceptable",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "18broad",
+          "request_url": "https://www.bing.com/search?q=Riders+of+the+Whistling+Skull+screenplay+Norman+Hall+1937+AFI&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Riders+of+the+Whistling+Skull+screenplay+Norman+Hall+1937+AFI&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Riders of the Whistling Skull screenplay Norman Hall 1937 AFI"
+        },
+        {
+          "key": "18afialt",
+          "request_url": "https://catalog.afi.com/Film/1172",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed"
+        },
+        {
+          "key": "18letter",
+          "request_url": "https://letterboxd.com/film/riders-of-the-whistling-skull/",
+          "url": "https://letterboxd.com/film/the-riders-of-the-whistling-skull/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "18duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22Riders+of+the+Whistling+Skull%22+Norman+Hall+1937",
+          "url": "https://html.duckduckgo.com/html/?q=%22Riders+of+the+Whistling+Skull%22+Norman+Hall+1937",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"Riders of the Whistling Skull\" Norman Hall 1937"
+        },
+        {
+          "key": "18loc",
+          "request_url": "https://www.loc.gov/film-and-videos/?q=Riders+of+the+Whistling+Skull&fo=json",
+          "error": "HTTP Error 403: Forbidden",
+          "result": "retrieval failed",
+          "search_query": "Riders of the Whistling Skull"
+        },
+        {
+          "key": "18bbfcq",
+          "request_url": "https://www.bbfc.co.uk/search?q=Riders%20of%20the%20Whistling%20Skull",
+          "url": "https://www.bbfc.co.uk/search?q=Riders%20of%20the%20Whistling%20Skull",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "Riders of the Whistling Skull"
+        },
+        {
+          "key": "18bbfcrelease0",
+          "request_url": "https://www.bbfc.co.uk/release/riders-of-the-whistling-skull-q29sbgvjdglvbjpwwc0yndg0mza",
+          "url": "https://www.bbfc.co.uk/release/riders-of-the-whistling-skull-q29sbgvjdglvbjpwwc0yndg0mza",
+          "status": 200,
+          "result": "page opened"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "ed0134c5b7ed-q1",
+          "kind": "missing",
+          "predicate": "writer",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Norman S. Hall"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Norman S. Hall was unverified in the reviewed sources. John Rathmell is listed as a writer by Letterboxd and Wikipedia.",
+          "linker_leads": [
+            {
+              "query_id": "ed0134c5b7ed-q1",
+              "object_label": "John Rathmell",
+              "role": "writer",
+              "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+              "quote": "Riders of the Whistling Skull\nDirected by Mack V. Wright\nLouis Germonprez (assistant)\nWritten by Oliver Drake\nBernard McConville\nJohn Rathmell\nWilliam Colt MacDonald (novel)"
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-riders-of-the-whistling-skull/"
+          ]
+        },
+        {
+          "query_id": "ed0134c5b7ed-q2",
+          "kind": "wrong_object",
+          "predicate": "writer",
+          "observed_labels": [
+            "Oliver Drake (filmmaker)"
+          ],
+          "candidate_labels": [
+            [
+              "Norman S. Hall"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 1937 film credits Oliver Drake as writer. Letterboxd lists him under Writers and Story.",
+          "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+          "quote": "Riders of the Whistling Skull\nDirected by Mack V. Wright\nLouis Germonprez (assistant)\nWritten by Oliver Drake\nBernard McConville\nJohn Rathmell\nWilliam Colt MacDonald (novel)",
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-riders-of-the-whistling-skull/"
+          ]
+        },
+        {
+          "query_id": "ed0134c5b7ed-q3",
+          "kind": "wrong_object",
+          "predicate": "writer",
+          "observed_labels": [
+            "Bernard McConville"
+          ],
+          "candidate_labels": [
+            [
+              "Norman S. Hall"
+            ]
+          ],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "The 1937 film lists Bernard McConville among its writers. Letterboxd specifies Story.",
+          "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+          "quote": "Riders of the Whistling Skull\nDirected by Mack V. Wright\nLouis Germonprez (assistant)\nWritten by Oliver Drake\nBernard McConville\nJohn Rathmell\nWilliam Colt MacDonald (novel)",
+          "additional_reviewed_sources": [
+            "https://letterboxd.com/film/the-riders-of-the-whistling-skull/"
+          ]
+        },
+        {
+          "query_id": "ed0134c5b7ed-q4",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "New Line Cinema"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The original US release is attributed to existing co-credit Republic Pictures. The BBFC identifies British Lion Film Corp Ltd for the UK cinema version. New Line Cinema was unverified.",
+          "linker_leads": [
+            {
+              "query_id": "ed0134c5b7ed-q4",
+              "object_label": "British Lion Film Corp Ltd",
+              "role": "distribution",
+              "source_url": "https://www.bbfc.co.uk/release/riders-of-the-whistling-skull-q29sbgvjdglvbjpwwc0yndg0mza",
+              "quote": "Riders Of The Whistling Skull2D57m 5s | 1937\nClassified Date:\n24/05/1937\nVersion:\n2D\nUse:\nCinema\nDistributor:\nBritish Lion Film Corp Ltd",
+              "detail": "UK cinema distribution."
+            }
+          ],
+          "additional_reviewed_sources": [
+            "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull"
+          ]
+        }
+      ]
+    },
+    {
+      "packet_index": 19,
+      "investigation_id": "feb3a3557e10",
+      "film": "Mush and Milk",
+      "film_year": 1933,
+      "retrievals": [
+        {
+          "key": "19wiki",
+          "request_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+          "url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+          "status": 200,
+          "result": "page opened",
+          "source_type": "Wikipedia"
+        },
+        {
+          "key": "19google",
+          "request_url": "https://www.google.com/search?q=%22Mush+and+Milk%22+1933+Carl+Harbaugh+distribution+MGM+Pathe",
+          "url": "https://www.google.com/search?q=%22Mush+and+Milk%22+1933+Carl+Harbaugh+distribution+MGM+Pathe",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Mush and Milk\" 1933 Carl Harbaugh distribution MGM Pathe"
+        },
+        {
+          "key": "19imdb",
+          "request_url": "https://www.imdb.com/title/tt0024361/fullcredits/",
+          "url": "https://www.imdb.com/title/tt0024361/fullcredits/",
+          "status": 202,
+          "result": "challenge"
+        },
+        {
+          "key": "19tcm",
+          "request_url": "https://www.tcm.com/tcmdb/title/823335/mush-and-milk",
+          "url": "https://www.tcm.com/",
+          "status": 200,
+          "result": "redirect to general page"
+        },
+        {
+          "key": "19lord",
+          "request_url": "https://www.lordheath.com/menu1_1589.html",
+          "url": "https://www.lordheath.com/menu1_1589.html",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "19lucky",
+          "request_url": "https://www.theluckycorner.com/rmt/123.html",
+          "url": "https://www.theluckycorner.com/rmt/123.html",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "19bing",
+          "request_url": "https://www.bing.com/search?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22+%22Metro-Goldwyn-Mayer%22+writing+credit",
+          "url": "https://www.bing.com/search?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22+%22Metro-Goldwyn-Mayer%22+writing+credit",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "\"Mush and Milk\" \"Carl Harbaugh\" \"Metro-Goldwyn-Mayer\" writing credit"
+        },
+        {
+          "key": "19ddg",
+          "request_url": "https://www.google.com/search?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22+%22Metro-Goldwyn-Mayer%22+writing+credit&gbv=1",
+          "url": "https://www.google.com/search?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22+%22Metro-Goldwyn-Mayer%22+writing+credit&gbv=1",
+          "status": 200,
+          "result": "search interstitial",
+          "search_query": "\"Mush and Milk\" \"Carl Harbaugh\" \"Metro-Goldwyn-Mayer\" writing credit"
+        },
+        {
+          "key": "19lord2",
+          "request_url": "https://www.lordheath.com/menu1_1899.html",
+          "url": "https://www.lordheath.com/menu1_1899.html",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "19broad",
+          "request_url": "https://www.bing.com/search?q=Mush+and+Milk+1933+Carl+Harbaugh+credits&setlang=en-US&cc=US",
+          "url": "https://www.bing.com/search?q=Mush+and+Milk+1933+Carl+Harbaugh+credits&setlang=en-US&cc=US",
+          "status": 200,
+          "result": "no search results",
+          "search_query": "Mush and Milk 1933 Carl Harbaugh credits"
+        },
+        {
+          "key": "19letter",
+          "request_url": "https://letterboxd.com/film/mush-and-milk/",
+          "url": "https://letterboxd.com/film/mush-and-milk/",
+          "status": 200,
+          "result": "page opened"
+        },
+        {
+          "key": "19duck",
+          "request_url": "https://html.duckduckgo.com/html/?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22",
+          "url": "https://html.duckduckgo.com/html/?q=%22Mush+and+Milk%22+%22Carl+Harbaugh%22",
+          "status": 202,
+          "result": "challenge",
+          "search_query": "\"Mush and Milk\" \"Carl Harbaugh\""
+        },
+        {
+          "key": "19archive",
+          "request_url": "https://archive.org/advancedsearch.php?q=title%3A%22Mush+and+Milk%22+AND+mediatype%3Amovies&output=json",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%22Mush+and+Milk%22+AND+mediatype%3Amovies&output=json",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "title:\"Mush and Milk\" AND mediatype:movies"
+        },
+        {
+          "key": "19bbfcq",
+          "request_url": "https://www.bbfc.co.uk/search?q=Mush%20and%20Milk",
+          "url": "https://www.bbfc.co.uk/search?q=Mush%20and%20Milk",
+          "status": 200,
+          "result": "search page reviewed",
+          "search_query": "Mush and Milk"
+        }
+      ],
+      "queries": [
+        {
+          "query_id": "feb3a3557e10-q1",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Carl Harbaugh"
+          ],
+          "candidate_labels": [
+            [
+              "Pathé Exchange"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The original release is credited to known co-credit Metro-Goldwyn-Mayer. Pathé Exchange was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.theluckycorner.com/rmt/123.html"
+          ]
+        },
+        {
+          "query_id": "feb3a3557e10-q2",
+          "kind": "wrong_predicate",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Carl Harbaugh"
+          ],
+          "candidate_labels": [
+            [
+              "Carl Harbaugh"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "Wikipedia lists Harbaugh as a writer. The specialist filmography calls his participation possible and uncredited. A verified writing credit was unavailable.",
+          "uncertain_evidence": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+              "quote": "Mush and Milk\nDirected by Robert F. McGowan\nWritten by Carl Harbaugh"
+            },
+            {
+              "source_url": "https://www.theluckycorner.com/rmt/123.html",
+              "quote": "writing - Robert F. McGowan probably headed story development, while Carl Harbaugh, Frank Terry, James Parrott, Charlie Hall, Robert A. McGowan and Gordon Douglas may have been among the gag writers."
+            }
+          ]
+        },
+        {
+          "query_id": "feb3a3557e10-q3",
+          "kind": "wrong_object",
+          "predicate": "distribution",
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "candidate_labels": [],
+          "status": "supported",
+          "selection": "observed",
+          "reason": "Metro-Goldwyn-Mayer is identified as the original theatrical distributor. The specialist filmography transcribes the release credit from the opening title card.",
+          "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+          "quote": "Mush and Milk is a comedy short subject; part of the Our Gang (Little Rascals) series. It was produced and directed by Robert F. McGowan for Hal Roach, and was originally released to theaters by Metro-Goldwyn-Mayer on May 27, 1933.",
+          "additional_reviewed_sources": [
+            "https://www.theluckycorner.com/rmt/123.html",
+            "https://www.lordheath.com/menu1_1589.html"
+          ]
+        },
+        {
+          "query_id": "feb3a3557e10-q4",
+          "kind": "missing",
+          "predicate": "distribution",
+          "observed_labels": null,
+          "candidate_labels": [
+            [
+              "Pathé Exchange"
+            ]
+          ],
+          "status": "abstained",
+          "reason": "The original release is credited to known co-credit Metro-Goldwyn-Mayer. A separate Pathé Exchange release was unverified.",
+          "additional_reviewed_sources": [
+            "https://www.theluckycorner.com/rmt/123.html"
+          ]
+        }
+      ]
+    }
+  ]
+}

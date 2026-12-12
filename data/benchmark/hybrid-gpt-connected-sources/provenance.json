@@ -1,0 +1,93 @@
+{
+ "researcher": "GPT-6.2 Sol (T3 subscription), manual agent research phases via orchestrator; not the headless direct automated engine. 37 raw claims over 80 packet queries.",
+ "reviewer": "independent Claude research-reviewer agents (re-fetched every cited URL, per-claim audit).",
+ "rule": "evidence.jsonl = raw records whose exact (query_id, triple, source_url, quote) the reviewer audit accepted, plus reviewer-resolved records; each cites a verified passage and a frozen-packet query with the same subject. verified.json = union of reviewer passages; semantic_approvals empty (no old_fact approved).",
+ "packet_sha256": "7bcfbaaed761cf4f0e0467d44a059359d28a7b0717efe4f9591ad69c2d77ff77",
+ "evidence_records": 44,
+ "duplicates_removed": 0,
+ "queries_with_evidence": 38,
+ "verified_passages": 36,
+ "sides": {
+  "a": {
+   "raw_records": 20,
+   "approved_raw": 17,
+   "resolved_records": 7,
+   "approved_records": 24,
+   "rejected_raw": [
+    {
+     "query_id": "1b755d977b71-q3",
+     "candidate": [
+      "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+      "http://kg.org/ontology/starring",
+      "http://kg.org/resource/0dcc54610c67b1224fbae8db461ef0d1"
+     ],
+     "source_url": "https://eiga.com/movie/53154/",
+     "reason": "passage_not_verified: the eiga.com quote does not occur on the re-fetched page (its rating/check-in block has changed), and the quote names the actor only as 照英, not the graph label Shōei. The credit itself is correct and is re-sourced in resolved-a (replacement)."
+    },
+    {
+     "query_id": "6868fb9b0573-q2",
+     "candidate": [
+      "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+      "http://kg.org/ontology/distribution",
+      "http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c"
+     ],
+     "source_url": "https://variety.com/1999/film/news/auds-bone-up-1117757810/",
+     "reason": "region_scoped_distributor: USA Films is the US domestic distributor only. The re-fetched en.wikipedia infobox says \"Distributed by USA Films (United States) Universal Pictures International (International)\" and Box Office Mojo says \"Domestic Distributor: USA Films\". The Variety quote is a US weekend box-office line (\"top limited release: USA Films' ...\") with no explicit distribution wording. The unqualified graph triple is not entailed, so this confirmation is rejected. Nothing is deleted by this."
+    },
+    {
+     "query_id": "6b252606fdc5-q2",
+     "candidate": [
+      "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+      "http://kg.org/ontology/distribution",
+      "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+     ],
+     "source_url": "https://it.wikipedia.org/wiki/L%27uomo_che_visse_nel_futuro",
+     "reason": "region_scoped_distributor: the it.wikipedia quote says \"Distribuzione in italiano: Metro-Goldwyn-Mayer\", which is Italian-language distribution only. The original-release distributor in the re-fetched en.wikipedia infobox is \"Distributed by Loew's, Inc.\". No re-fetched source gives an unqualified MGM distribution credit, so this does not entail the unqualified triple."
+    }
+   ]
+  },
+  "b": {
+   "raw_records": 17,
+   "approved_raw": 15,
+   "resolved_records": 5,
+   "approved_records": 20,
+   "rejected_raw": [
+    {
+     "query_id": "c2a08801082a-q1",
+     "candidate": [
+      "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+      "http://kg.org/ontology/cinematographer",
+      "http://kg.org/resource/1df538e0604191d75f5d08eaecfa0ea4"
+     ],
+     "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+     "reason": "candidate_outside_query: wrong_object queries keep the observed predicate (distribution); the record asserts cinematographer. The quote is verbatim and Greenbaum's cinematography credit is true, but it does not answer this query. The quote also contains '(uncredited)', which the adapter's negation cue would trip."
+    },
+    {
+     "query_id": "c2a08801082a-q2",
+     "candidate": [
+      "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+      "http://kg.org/ontology/starring",
+      "http://kg.org/resource/085b4667b181e5748c4ff10bd160c879"
+     ],
+     "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+     "reason": "passage_not_verbatim: the quote fuses page fields ('Production year1941', 'Release date17/06/1941', 'Approx. running minutes118m') so its tokens do not occur on the refetched BBFC page. The credit is real; replaced by a corrected verbatim quote in resolved-b."
+    }
+   ]
+  }
+ },
+ "sha256": {
+  "build_evidence.py": "9196c5c4bac898f590af44a2c7c969cb1a22427372bd152a4495b574763e29af",
+  "evidence.jsonl": "1d56396b5dae6de8e52dc275f9ea32033cf80eaafb989fe6992fa888e8dac99e",
+  "notes-a.json": "810123367daa63e9d0520798884146f1db8c1d34871300894b458c05256ca2a1",
+  "notes-b.json": "32cca528bf8cc458ea14fede8aa0ff29c0a4fc37db6a3ee10d5964be02056445",
+  "raw-a.jsonl": "e313bbfd21e6530179bb5c3aefbe8016eaefa40b70255673b3c2320a4984293d",
+  "raw-b.jsonl": "d24ad876c1d4c8e198465d050bb594aa464567c99a147584ba53592e629274c0",
+  "resolved-a.jsonl": "233a837e9853d9aa0269d085b30a4b1de8b64ec8f6b51c0dbcb0cccac3ffc13f",
+  "resolved-b.jsonl": "430ab5e45fe38298b72afb95adb479cafa5e6d328911e297337cfb80c30cc1b9",
+  "verified-a.json": "adb601452e0b8f0afa32bbc2eb4a432dd271780341a020ceb73b8ac697cf90fb",
+  "verified-audit-a.json": "367352f57ee5ee136ff10798ba539f23b3937c9a9b8938229f9a25d14282409b",
+  "verified-audit-b.json": "547393f9efa206f99fd1507650d532e1817228393f290c80314dc327642defb9",
+  "verified-b.json": "7fecc46513f1774c6742bdcf13d5c51d0f0a398fb195c4fe0a79593797e4d9de",
+  "verified.json": "80d533be03e94a576f55586919fcc57deabf30c4fb0188798991ac9b95ad5a31"
+ }
+}

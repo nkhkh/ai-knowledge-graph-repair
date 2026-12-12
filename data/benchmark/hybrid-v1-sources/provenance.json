@@ -1,0 +1,89 @@
+{
+ "rule": "evidence.jsonl = raw/resolved records whose exact (query_id, candidate, source_url, quote) the verifier audit approved; verified.json = union of verifier passages, semantic_approvals empty (no old_fact approved; no source alters an existing fact).",
+ "evidence_records": 50,
+ "queries_with_evidence": 47,
+ "verified_passages": 46,
+ "sides": {
+  "a": {
+   "raw_records": 24,
+   "resolved_records": 5,
+   "approved_records": 27,
+   "rejected_raw": [
+    {
+     "query_id": "6b252606fdc5-q3",
+     "candidate": [
+      "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+      "http://kg.org/ontology/distribution",
+      "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+     ],
+     "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+     "reason": "Text says 'Distributed by Loew's, Inc.' (link /wiki/Loew's,_Inc.). Candidate label 'Loews Cineplex Entertainment' is not in the quote; Loew's, Inc. (MGM parent) vs Loews Cineplex (theatre chain) is not the same legal entity, the only equation is a Wikipedia redirect (same shared source, not independent). KG also has a separate 'Loew's Inc.' node, so identity is ambiguous."
+    },
+    {
+     "query_id": "7452ce082ddb-q3",
+     "candidate": [
+      "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+      "http://kg.org/ontology/production",
+      "http://kg.org/resource/1a68886d25fb6cce0719f4ce0fac8056"
+     ],
+     "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+     "reason": "Text says 'Spyglass Entertainment' (link /wiki/Spyglass_Entertainment). Spyglass Media Group is a different, later company; the local dataset itself has two distinct Company nodes ('Spyglass Entertainment' 909581610ab0ec472550df06adf56be6 and 'Spyglass Media Group' 1a68886d25fb6cce0719f4ce0fac8056). Successor mapping is an assumption, not identity."
+    }
+   ],
+   "researcher_queries": 40,
+   "researcher_status": {
+    "abstained": 18,
+    "supported": 22
+   },
+   "semantic_approvals": 0
+  },
+  "b": {
+   "raw_records": 17,
+   "resolved_records": 8,
+   "approved_records": 23,
+   "rejected_raw": [
+    {
+     "query_id": "cd1557b037ea-q3",
+     "candidate": [
+      "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+      "http://kg.org/ontology/starring",
+      "http://kg.org/resource/09b8ed5a03f160b9ff4e412f74ca73c6"
+     ],
+     "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+     "reason": "Quote is an interviewee-list line ('chairman and CEO, Exelon Corporation'); it states no starring/cast role. Ontology starring = 'actor in the subject production' and says to use 'recorded participant' for non-fiction productions, so documentary interviewee != starring. Infobox 'Starring' list exists on page but was not the cited quote."
+    },
+    {
+     "query_id": "cd1557b037ea-q4",
+     "candidate": [
+      "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+      "http://kg.org/ontology/starring",
+      "http://kg.org/resource/114bb451958b45f054bac5bc6f476f31"
+     ],
+     "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+     "reason": "Same as q3: interviewee-list line, no starring role stated; ontology starring excludes non-fiction participants."
+    }
+   ],
+   "researcher_queries": 40,
+   "researcher_status": {
+    "abstained": 23,
+    "supported": 17
+   },
+   "semantic_approvals": 0
+  }
+ },
+ "sha256": {
+  "build_evidence.py": "db0f7386f1287564514cd899adb361afd863f56396a472a6323539955ccc8cbe",
+  "evidence.jsonl": "61595d29aab93e3d5e900cee7459853c8ca02441dbaaef41b7fb0f9799ebfb97",
+  "notes-a.json": "19f8a2738900a0b64606c1529f94fe7bfd5c5ded0f3ec7dab0b4e1e58501a384",
+  "notes-b.json": "1d2d9bf141ee2e749fd8474ffb51d0054c82f4a5e30f2241edb38e6030db9782",
+  "raw-a.jsonl": "fab9ad3086cbcbf9733e9389031c90079dfba009f82d7879612600d382d2ba03",
+  "raw-b.jsonl": "6baf5f105482eb2c59682923a93363bcacbf87274e08f35af56fc45043358167",
+  "resolved-a.jsonl": "85bcb7aaba9d2be280e5ab55e8e06aa81e7dda7245d430e87cec8dd95d372ccd",
+  "resolved-b.jsonl": "95b22b7612603c4f58c332ee63083cc40ad4dcb65180043e53799577872f14e5",
+  "verified-a.json": "fdc81404b3c1ff95d1e9561ea4d14dccb17bd055f4546e1217acb4f6a7a87c41",
+  "verified-audit-a.json": "1abffa1533a7e465d444651747e1f5cdae275a17006abd443a5aadf58310fe9f",
+  "verified-audit-b.json": "05072ae1fb661e8b90a2b3fdf93226ae9b95369c1415a7f1317adb108dd6ef75",
+  "verified-b.json": "75c5f1a0cd71678847b4b1792ce4bd61e056704050206c9223a7c27e19b94f2e",
+  "verified.json": "9895f419e50403e2e3dcfd56b4ef9f11a443466b7e597dbc317e0bed89180473"
+ }
+}

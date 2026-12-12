@@ -1,0 +1,1018 @@
+{
+  "unroutable": [],
+  "investigations": [
+    {
+      "investigation_id": "1263a2c009f4",
+      "accepted": [
+        {
+          "query_id": "1263a2c009f4-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/distribution> <http://kg.org/resource/25ce5f52dccf92add98f995c958d0393> .",
+          "candidate": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/distribution> <http://kg.org/resource/25ce5f52dccf92add98f995c958d0393> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "0610fa29a97a584bf0afd86feb3511a7e854b75e922c27007effb4677b53c31c",
+              "quote_excerpt": "Catch My Soul Film poster Directed by Patrick McGoohan Screenplay by Jack Good Based on Catch My Soul (1968 musical) by Jack Good Othello (1603 play) by William",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "1263a2c009f4-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/composer> <http://kg.org/resource/f6655658f1c39e96e0497582c4baa0ed> .",
+          "candidate": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/composer> <http://kg.org/resource/f6655658f1c39e96e0497582c4baa0ed> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Catch_My_Soul",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "91bde373fcd4540440222e8aad14a939d010a8d42970e8158fc127b5b63a63c2",
+              "quote_excerpt": "Catch My Soul Film poster Directed by Patrick McGoohan Screenplay by Jack Good Based on Catch My Soul (1968 musical) by Jack Good Othello (1603 play) by William",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "1263a2c009f4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/034368a7682997baa00e3adbd14487eb> <http://kg.org/ontology/director> <http://kg.org/resource/d9c16032aad12d656b756fdef9062115> ."
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "af1df1fb72d4",
+      "accepted": [
+        {
+          "query_id": "af1df1fb72d4-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb> <http://kg.org/ontology/distribution> <http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea> .",
+          "candidate": "<http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb> <http://kg.org/ontology/producer> <http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "867a4c6323fadabb17a690cbe96039ec89055f2ec69c9c3eae2de8e90ec8d54e",
+              "quote_excerpt": "Produced by Albert Lewin Starring Lawrence Tibbett",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "af1df1fb72d4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "bec57572db7c",
+      "accepted": [
+        {
+          "query_id": "bec57572db7c-q1",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/distribution> <http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16> .",
+          "candidate": "<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/distribution> <http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "369a62f42a82a1f295193caaf3ae2a5068414b4edd2f0c5239a600aa789df11b",
+              "quote_excerpt": "Distributed by Warner Bros. Pictures Release dates October 3, 2022",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "bec57572db7c-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/producer> <http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75> .",
+          "candidate": "<http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db> <http://kg.org/ontology/producer> <http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Black_Adam_(film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "a3beb617a38ce971d546cb851baf5b1d73c1eb819248f0f2ac3904a3bf992238",
+              "quote_excerpt": "Produced by Beau Flynn Hiram Garcia Dwayne Johnson Dany Garcia Starring Dwayne Johnson",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "bec57572db7c-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "05cc61702fde",
+      "accepted": [
+        {
+          "query_id": "05cc61702fde-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/distribution> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "candidate": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/starring> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Strange_Justice_(1932_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "c8f7e5e7ec7d4b4264456a6b5d9d4fa4354286364ab3a47e1e8303589c134618",
+              "quote_excerpt": "Strange Justice is a 1932 American pre-Code drama film directed by Victor Schertzinger, written by William A. Drake, and starring Marian Marsh, Reginald Denny, ",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "05cc61702fde-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "05cc61702fde-q3",
+          "reason": "quote_lacks_role"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "ed0134c5b7ed",
+      "accepted": [
+        {
+          "query_id": "ed0134c5b7ed-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/writer> <http://kg.org/resource/29ee2a31e0dc4201af3cf9a989cfa3e4> .",
+          "candidate": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/writer> <http://kg.org/resource/29ee2a31e0dc4201af3cf9a989cfa3e4> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "7436548e8cbc5193ba3db9b55b4313dab86cf50203916a47e7ed38fa951509f0",
+              "quote_excerpt": "Written by Oliver Drake Bernard McConville John Rathmell William Colt MacDonald (novel)",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "ed0134c5b7ed-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/writer> <http://kg.org/resource/30b40635ea2d8858731400c5c1feec42> .",
+          "candidate": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/writer> <http://kg.org/resource/30b40635ea2d8858731400c5c1feec42> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "7436548e8cbc5193ba3db9b55b4313dab86cf50203916a47e7ed38fa951509f0",
+              "quote_excerpt": "Written by Oliver Drake Bernard McConville John Rathmell William Colt MacDonald (novel)",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "ed0134c5b7ed-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/efdc07951347266cdb8e9f457e228acf> <http://kg.org/ontology/distribution> <http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074> ."
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1c75d47fac43",
+      "accepted": [
+        {
+          "query_id": "1c75d47fac43-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> .",
+          "candidate": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/production> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "d6764eb58f5fda5cc650b4343597d40854c19dc0589a100025886063843a6f69",
+              "quote_excerpt": "Maisie Was a Lady is a 1941 American comedy drama film directed by Edwin L. Marin and starring Ann Sothern, Lew Ayres and Maureen O'Sullivan. [1] Produced and d",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        },
+        {
+          "query_id": "1c75d47fac43-q4",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> .",
+          "candidate": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "4a480b2c312417608cb495f6ec51b3b92d77620937d535b1949c9ae3c16eacc6",
+              "quote_excerpt": "Maisie Was a Lady Theatrical Film Poster Directed by Edwin L. Marin Screenplay by Betty Reinhardt Mary C. McCall, Jr. Story by Betty Reinhardt Myles Connolly Ba",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "1c75d47fac43-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1c75d47fac43-q3",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6868fb9b0573",
+      "accepted": [
+        {
+          "query_id": "6868fb9b0573-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/distribution> <http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c> .",
+          "candidate": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/distribution> <http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "eabac8a1af79276b62ef5d25879c8100854317258360344aa39f2e0fa14a5ea1",
+              "quote_excerpt": "Being John Malkovich Theatrical release poster Directed by Spike Jonze Written by Charlie Kaufman Produced by Michael Stipe Sandy Stern Steve Golin Vincent Land",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "6868fb9b0573-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/director> <http://kg.org/resource/f0de19afe91956dd05b1d1bd4a9807b0> .",
+          "candidate": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/director> <http://kg.org/resource/f0de19afe91956dd05b1d1bd4a9807b0> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "dc3190708ebc44c0b101468654d1e1dd39f24081a4f066d3c5ea0c92738c0e26",
+              "quote_excerpt": "Being John Malkovich is a 1999 American surrealist fantasy comedy drama film [3] [4] directed by Spike Jonze",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "6868fb9b0573-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "3784daf473bd",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "3784daf473bd-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "3784daf473bd-q1",
+          "reason": "candidate_violates_ontology"
+        },
+        {
+          "record": 1,
+          "query_id": "3784daf473bd-q2",
+          "reason": "candidate_violates_ontology"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "9782b6fb83df",
+      "accepted": [
+        {
+          "query_id": "9782b6fb83df-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> .",
+          "candidate": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/writer> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "76b28f6dac5cac3c363f35911e72b6bc8edd3fd77b854740345eb1058e661bdf",
+              "quote_excerpt": "Screenplay by Fred Myton Story by Brett Halliday Produced by Sigmund Neufeld",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        },
+        {
+          "query_id": "9782b6fb83df-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/producer> <http://kg.org/resource/94eebf0b80d2f3bfa5c8926a3456c109> .",
+          "candidate": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/producer> <http://kg.org/resource/94eebf0b80d2f3bfa5c8926a3456c109> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "7c29faa363428b623a0b683aa30003e24e8444d84d93bba08a52f8aa29304482",
+              "quote_excerpt": "Story by Brett Halliday Produced by Sigmund Neufeld Starring Hugh Beaumont",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "9782b6fb83df-q1",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/85e4bdd29d247092bbaed02ab7f62a79> ."
+        },
+        {
+          "query_id": "9782b6fb83df-q1",
+          "reason": "replacement_candidate_already_observed",
+          "kept": "<http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825> <http://kg.org/ontology/distribution> <http://kg.org/resource/151e26cea26e47b662df938d5d6f273e> ."
+        },
+        {
+          "query_id": "9782b6fb83df-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 3,
+          "query_id": "9782b6fb83df-q4",
+          "reason": "quote_lacks_role"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "4448b650a703",
+      "accepted": [
+        {
+          "query_id": "4448b650a703-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74> <http://kg.org/ontology/producer> <http://kg.org/resource/686b04d093ac9cbeed5856782cd4c0f3> .",
+          "candidate": "<http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74> <http://kg.org/ontology/producer> <http://kg.org/resource/686b04d093ac9cbeed5856782cd4c0f3> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Beastmaster_2:_Through_the_Portal_of_Time",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "4944d4bc4857131da02e3238a5068e6f7913eb6b8570f668ef416f11c158c4b6",
+              "quote_excerpt": "Beastmaster 2: Through the Portal of Time Theatrical release poster Directed by Sylvio Tabet Screenplay by Jim Wynorski R. J. Robertson Sylvio Tabet Ken Hauser ",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "4448b650a703-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "4448b650a703-q1",
+          "reason": "candidate_violates_ontology"
+        },
+        {
+          "record": 1,
+          "query_id": "4448b650a703-q1",
+          "reason": "candidate_violates_ontology"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "da860cc04fc5",
+      "accepted": [
+        {
+          "query_id": "da860cc04fc5-q1",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/24c39d234a02722eb33c49f7101718d9> <http://kg.org/ontology/writer> <http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb> .",
+          "candidate": "<http://kg.org/resource/24c39d234a02722eb33c49f7101718d9> <http://kg.org/ontology/writer> <http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "99efa4dfa63b42381756c3ab49f1b28bbb00ca02c5d8ce23645fff8018feb242",
+              "quote_excerpt": "Directed by Jos\u00e9 Ram\u00f3n Larraz Written by Joshua Sinclair Produced by Keith Cavele Paul Cowan Joshua Sinclair",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "da860cc04fc5-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/24c39d234a02722eb33c49f7101718d9> <http://kg.org/ontology/producer> <http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb> .",
+          "candidate": "<http://kg.org/resource/24c39d234a02722eb33c49f7101718d9> <http://kg.org/ontology/producer> <http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "99efa4dfa63b42381756c3ab49f1b28bbb00ca02c5d8ce23645fff8018feb242",
+              "quote_excerpt": "Directed by Jos\u00e9 Ram\u00f3n Larraz Written by Joshua Sinclair Produced by Keith Cavele Paul Cowan Joshua Sinclair",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "da860cc04fc5-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6b252606fdc5",
+      "accepted": [
+        {
+          "query_id": "6b252606fdc5-q4",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/composer> <http://kg.org/resource/99d3e615279b79ff312d6b297192d7e8> .",
+          "candidate": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/composer> <http://kg.org/resource/99d3e615279b79ff312d6b297192d7e8> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Time_Machine_(1960_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "36fd23489c8078a8b728b80e6fe1e2d87c2704fc54b9cc6f78678a1787ea04a3",
+              "quote_excerpt": "The Time Machine Theatrical release half-sheet display poster by Reynold Brown Directed by George Pal Screenplay by David Duncan Based on The Time Machine 1895 ",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "6b252606fdc5-q1",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/producer> <http://kg.org/resource/1551deef6e5b3609dcac1b712cfb4c1d> ."
+        },
+        {
+          "query_id": "6b252606fdc5-q1",
+          "reason": "replacement_candidate_already_observed",
+          "kept": "<http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee> <http://kg.org/ontology/producer> <http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355> ."
+        },
+        {
+          "query_id": "6b252606fdc5-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q3",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "6b252606fdc5-q2",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c88da5dc91f6",
+      "accepted": [
+        {
+          "query_id": "c88da5dc91f6-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/65a7646cba835d2b65f0107af0156965> <http://kg.org/ontology/composer> <http://kg.org/resource/80a710d714d91b4ac6097d25e8e0dc00> .",
+          "candidate": "<http://kg.org/resource/65a7646cba835d2b65f0107af0156965> <http://kg.org/ontology/composer> <http://kg.org/resource/80a710d714d91b4ac6097d25e8e0dc00> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "1ff9af6375c9c4842b7c7fbab34dcade9f4c66715d1a53477e0a66037c586642",
+              "quote_excerpt": "Music by Songs: Kali Prasad Baskota Krishna Bhardwaj Score: Rohit Shakya Shailesh Shrestha",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "c88da5dc91f6-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/65a7646cba835d2b65f0107af0156965> <http://kg.org/ontology/composer> <http://kg.org/resource/ae020405055ca0d8830c6fb4b7e9000d> .",
+          "candidate": "<http://kg.org/resource/65a7646cba835d2b65f0107af0156965> <http://kg.org/ontology/composer> <http://kg.org/resource/ae020405055ca0d8830c6fb4b7e9000d> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Jatrai_Jatra",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "1ff9af6375c9c4842b7c7fbab34dcade9f4c66715d1a53477e0a66037c586642",
+              "quote_excerpt": "Music by Songs: Kali Prasad Baskota Krishna Bhardwaj Score: Rohit Shakya Shailesh Shrestha",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "c88da5dc91f6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1b755d977b71",
+      "accepted": [
+        {
+          "query_id": "1b755d977b71-q1",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7> <http://kg.org/ontology/writer> <http://kg.org/resource/7affe2d9c35bd28ce256d3d509b64c55> .",
+          "candidate": "<http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7> <http://kg.org/ontology/writer> <http://kg.org/resource/7affe2d9c35bd28ce256d3d509b64c55> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "70ed04afc5fdd792d3589eb2ecad143751e70433f0cf17f0fabb0466f8b3ee2a",
+              "quote_excerpt": "Be a Man! Samurai School Film poster Directed by Tak Sakaguchi Screenplay by Tak Sakaguchi",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        },
+        {
+          "query_id": "1b755d977b71-q3",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7> <http://kg.org/ontology/starring> <http://kg.org/resource/0dcc54610c67b1224fbae8db461ef0d1> .",
+          "candidate": "<http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7> <http://kg.org/ontology/starring> <http://kg.org/resource/0dcc54610c67b1224fbae8db461ef0d1> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Be_a_Man!_Samurai_School",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "8736fd9062f56f28861d7682dc1350594db29aba001af336607c6c393351c5b4",
+              "quote_excerpt": "Be a Man! Samurai School Film poster Directed by Tak Sakaguchi Screenplay by Tak Sakaguchi Based on Sakigake!! Otokojuku by Akira Miyashita Produced by Keiko Ku",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "1b755d977b71-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "7452ce082ddb",
+      "accepted": [
+        {
+          "query_id": "7452ce082ddb-q4",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/28cd79641898a19104f42972b3bc2bec> <http://kg.org/ontology/production> <http://kg.org/resource/cb7ca1cf106f5f95505a5e03717b3942> .",
+          "candidate": "<http://kg.org/resource/28cd79641898a19104f42972b3bc2bec> <http://kg.org/ontology/production> <http://kg.org/resource/cb7ca1cf106f5f95505a5e03717b3942> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "5878e6fa6c1d5997303954de932f8d8441bf2f8cdef906d9a30b3f6a66414c38",
+              "quote_excerpt": "The Happening Theatrical release poster Directed by M. Night Shyamalan Written by M. Night Shyamalan Produced by M. Night Shyamalan Sam Mercer Barry Mendel Star",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "7452ce082ddb-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q3",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 1,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 3,
+          "query_id": "7452ce082ddb-q1",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "48faa82f3ba6",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q2",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/composer> <http://kg.org/resource/687f5e69e93e0876e0ad43f568140f81> ."
+        },
+        {
+          "query_id": "48faa82f3ba6-q2",
+          "reason": "replacement_candidate_already_observed",
+          "kept": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/composer> <http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78> ."
+        },
+        {
+          "query_id": "48faa82f3ba6-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7> <http://kg.org/ontology/cinematographer> <http://kg.org/resource/9fd4ce93423d04e14a13d6b5b2ad1ab5> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 1,
+          "query_id": "48faa82f3ba6-q3",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "cd1557b037ea",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "cd1557b037ea-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "d7cffe4b82de",
+      "accepted": [
+        {
+          "query_id": "d7cffe4b82de-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/distribution> <http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d> .",
+          "candidate": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/cinematographer> <http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "2bd8996aa4ce5ce906b2e218974757f564a2903bd68a39e6f24e722b6817361d",
+              "quote_excerpt": "Cinematography Harold Rosson Edited by Ralph E. Winters",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "d7cffe4b82de-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q4",
+          "reason": "candidate_already_observed",
+          "candidate": "<http://kg.org/resource/27293d33e6927fbb34bec2435829e431> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> ."
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "d7cffe4b82de-q1",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 2,
+          "query_id": "d7cffe4b82de-q3",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "feb3a3557e10",
+      "accepted": [
+        {
+          "query_id": "feb3a3557e10-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/419583818793bbd1444b63a675949caf> <http://kg.org/ontology/distribution> <http://kg.org/resource/6324248aaa2484cf83de62d54adde40c> .",
+          "candidate": "<http://kg.org/resource/419583818793bbd1444b63a675949caf> <http://kg.org/ontology/writer> <http://kg.org/resource/6324248aaa2484cf83de62d54adde40c> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "fa4711974b0ae2ab2730cc788717a4a45b4ae4058783b4d6392c5530766dffb1",
+              "quote_excerpt": "Written by Carl Harbaugh Hal Roach H. M. Walker Hal Yates",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "feb3a3557e10-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 1,
+          "query_id": "feb3a3557e10-q3",
+          "reason": "ambiguous_label"
+        },
+        {
+          "record": 2,
+          "query_id": "feb3a3557e10-q1",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c2a08801082a",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "c2a08801082a-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "c2a08801082a-q2",
+          "reason": "quote_lacks_subject"
+        },
+        {
+          "record": 1,
+          "query_id": "c2a08801082a-q4",
+          "reason": "quote_lacks_entity"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    }
+  ]
+}

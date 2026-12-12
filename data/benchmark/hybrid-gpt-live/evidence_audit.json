@@ -1,0 +1,565 @@
+{
+  "unroutable": [],
+  "investigations": [
+    {
+      "investigation_id": "1263a2c009f4",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "1263a2c009f4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1263a2c009f4-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "af1df1fb72d4",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "af1df1fb72d4-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "af1df1fb72d4-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "bec57572db7c",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "bec57572db7c-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "bec57572db7c-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "05cc61702fde",
+      "accepted": [
+        {
+          "query_id": "05cc61702fde-q2",
+          "action": "replace",
+          "observed": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/distribution> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "candidate": "<http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f> <http://kg.org/ontology/starring> <http://kg.org/resource/c78f89f06a7230857abdcd2055517696> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Strange_Justice_%281932_film%29",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "89587887c85ae27be1214850c9c156e005a1ed716ddfed4a4ee54dfb3193bb27",
+              "quote_excerpt": "Strange Justice  ||\n--- | ---\nDirected by  | Victor Schertzinger\nScreenplay by  | William A. Drake\nStory by  | William A. Drake\nProduced by  | J.\u00a0G. Bachmann\nSt",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": "ontology_rule"
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "05cc61702fde-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "05cc61702fde-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "ed0134c5b7ed",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "ed0134c5b7ed-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "ed0134c5b7ed-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1c75d47fac43",
+      "accepted": [
+        {
+          "query_id": "1c75d47fac43-q4",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> .",
+          "candidate": "<http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d> <http://kg.org/ontology/composer> <http://kg.org/resource/a9fcb48bb805c333a063683a7df40615> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/Maisie_Was_a_Lady",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "f48eec66efedc1c8ff4937550ae20a2232a84fb52fd07c6275fe01ffc5c2857f",
+              "quote_excerpt": "Maisie Was a Lady  ||\n--- | ---\nTheatrical Film Poster  ||\nDirected by  | Edwin L. Marin\nScreenplay by  | Betty Reinhardt\nMary C. McCall, Jr.\nStory by  | Betty ",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "1c75d47fac43-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1c75d47fac43-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1c75d47fac43-q3",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6868fb9b0573",
+      "accepted": [
+        {
+          "query_id": "6868fb9b0573-q2",
+          "action": "confirm",
+          "observed": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/distribution> <http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c> .",
+          "candidate": "<http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773> <http://kg.org/ontology/distribution> <http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c> .",
+          "sources": [
+            {
+              "source_url": "https://en.wikipedia.org/wiki/List_of_Universal_Pictures_films_%281990%E2%80%931999%29",
+              "host": "en.wikipedia.org",
+              "shared_provenance_with_dbpedia": true,
+              "quote_sha256": "65520e395e7f32bd2fb0ecb6685b940e26874a93593a99ccb6623c53d7dd2eab",
+              "quote_excerpt": "October 29, 1999  | Being John Malkovich  | distribution outside the U.S. only; produced by Propaganda Films and Single Cell Pictures; rights licensed to Sandre",
+              "ignored_fields": [],
+              "passage_verified": true
+            }
+          ],
+          "old_fact_source": null,
+          "basis": null
+        }
+      ],
+      "abstained": [
+        {
+          "query_id": "6868fb9b0573-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6868fb9b0573-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "3784daf473bd",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "3784daf473bd-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "3784daf473bd-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "9782b6fb83df",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "9782b6fb83df-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "9782b6fb83df-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "9782b6fb83df-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "9782b6fb83df-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "4448b650a703",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "4448b650a703-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "4448b650a703-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "da860cc04fc5",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "da860cc04fc5-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "da860cc04fc5-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "6b252606fdc5",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "6b252606fdc5-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "6b252606fdc5-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c88da5dc91f6",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "c88da5dc91f6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c88da5dc91f6-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "1b755d977b71",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "1b755d977b71-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "1b755d977b71-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "7452ce082ddb",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "7452ce082ddb-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "7452ce082ddb-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "48faa82f3ba6",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "48faa82f3ba6-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "48faa82f3ba6-q1",
+          "reason": "ambiguous_label"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "cd1557b037ea",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "cd1557b037ea-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "cd1557b037ea-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "d7cffe4b82de",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "d7cffe4b82de-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "d7cffe4b82de-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [
+        {
+          "record": 0,
+          "query_id": "d7cffe4b82de-q2",
+          "reason": "quote_lacks_role"
+        }
+      ],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "feb3a3557e10",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "feb3a3557e10-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "feb3a3557e10-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    },
+    {
+      "investigation_id": "c2a08801082a",
+      "accepted": [],
+      "abstained": [
+        {
+          "query_id": "c2a08801082a-q1",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q2",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q3",
+          "reason": "no_valid_evidence"
+        },
+        {
+          "query_id": "c2a08801082a-q4",
+          "reason": "no_valid_evidence"
+        }
+      ],
+      "rejected": [],
+      "passage_verification": "required",
+      "semantic_verification": "required"
+    }
+  ]
+}

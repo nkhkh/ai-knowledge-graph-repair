@@ -1,0 +1,15 @@
+dataset,case,split,seed,match
+film_100,control,control,0,True
+film_100,seed-04,test,4,True
+film_100,seed-05,test,5,True
+film_100,seed-06,test,6,True
+film_100,seed-07,test,7,True
+film_100,seed-08,test,8,True
+film_100,seed-09,test,9,True
+film_1k,control,control,0,True
+film_1k,seed-04,test,4,True
+film_1k,seed-05,test,5,True
+film_1k,seed-06,test,6,True
+film_1k,seed-07,test,7,True
+film_1k,seed-08,test,8,True
+film_1k,seed-09,test,9,True

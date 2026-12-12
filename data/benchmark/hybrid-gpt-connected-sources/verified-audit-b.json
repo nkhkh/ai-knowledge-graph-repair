@@ -1,0 +1,375 @@
+{
+ "scope": "packet indices 10-19 (GPT batch b): raw /tmp/kg-hybrid-gpt-raw-b.jsonl, notes /tmp/kg-hybrid-gpt-notes-b.json; raw left untouched",
+ "method": "Refetched each cited HTTPS URL on 2026-12-12. Checked quotes with the hybrid_evidence.tokens/page_text containment rule (YouTube: the decoded shortDescription). Then reviewed film identity/year, entity, and exact role by hand. Out-of-shortlist links used only exact rdfs:label + rdf:type lines extracted from data/raw/*/data_agg.nt (no credit triples read).",
+ "counts": {
+  "raw_records": 17,
+  "accepted": 15,
+  "rejected": 2,
+  "resolved_new": 5,
+  "verified_passages": 16,
+  "semantic_approvals": 0,
+  "old_fact_approvals": 0
+ },
+ "accepted": [
+  {
+   "query_id": "9782b6fb83df-q2",
+   "triple": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/151e26cea26e47b662df938d5d6f273e"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "Blonde for a Day\nTheatrical release poster\nDirected by Sam Newfield\nScreenplay by Fred Myton\nStory by Brett Halliday",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Infobox for the 1946 PRC film (lead: 'is a 1946 American action film') credits 'Story by Brett Halliday'. A story credit is a writer credit. Halliday is not credited as distributor (that is Producers Releasing Corporation)."
+  },
+  {
+   "query_id": "9782b6fb83df-q3",
+   "triple": [
+    "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/94eebf0b80d2f3bfa5c8926a3456c109"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Blonde_for_a_Day",
+   "quote": "Blonde for a Day\nTheatrical release poster\nDirected by Sam Newfield\nScreenplay by Fred Myton\nStory by Brett Halliday\nProduced by Sigmund Neufeld",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The same infobox credits 'Produced by Sigmund Neufeld'. This confirms the observed producer triple. Sol M. Wurtzel does not appear."
+  },
+  {
+   "query_id": "af1df1fb72d4-q2",
+   "triple": [
+    "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Infobox for the 1931 MGM film credits 'Produced by Albert Lewin'. This supports moving Lewin from distribution to producer."
+  },
+  {
+   "query_id": "bec57572db7c-q1",
+   "triple": [
+    "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+   ],
+   "source_url": "https://www.rottentomatoes.com/m/black_adam",
+   "quote": "Black Adam\nView more photos\nMovie Info\nSynopsis\nNearly 5,000 years after he was bestowed with the almighty powers of the ancient gods--and imprisoned just as quickly--Black Adam (Dwayne Johnson) is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.\nDirector\nJaume Collet-Serra\nProducer\nBeau Flynn,\nHiram Garcia,\nDwayne Johnson,\nDany Garcia\nScreenwriter\nAdam Sztykiel,\nRory Haines,\nSohrab Noshirvani\nDistributor\nWarner Bros. Pictures",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Rotten Tomatoes movie-info for the 2022 Black Adam (Dwayne Johnson, Jaume Collet-Serra) lists 'Distributor Warner Bros. Pictures'. This is unqualified and confirms the observed triple. Universal does not appear."
+  },
+  {
+   "query_id": "bec57572db7c-q3",
+   "triple": [
+    "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75"
+   ],
+   "source_url": "https://www.rottentomatoes.com/m/black_adam",
+   "quote": "Black Adam\nView more photos\nMovie Info\nSynopsis\nNearly 5,000 years after he was bestowed with the almighty powers of the ancient gods--and imprisoned just as quickly--Black Adam (Dwayne Johnson) is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.\nDirector\nJaume Collet-Serra\nProducer\nBeau Flynn,\nHiram Garcia,\nDwayne Johnson,\nDany Garcia",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The same Rotten Tomatoes block lists Dwayne Johnson under 'Producer'. This confirms the observed triple. Jack L. Warner does not appear."
+  },
+  {
+   "query_id": "c88da5dc91f6-q2",
+   "triple": [
+    "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/80a710d714d91b4ac6097d25e8e0dc00"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=gCtAREckk1E",
+   "quote": "► Movie: Jatrai Jatra\n► Cast: Bipin Karki, Dayahang Rai, Rabindra Singh Baniya, Rabindra Jha, Barsha Raut, Raja Ram Poudel, Prakash Ghimire, Sohit Manandhar, Kalu Rana, Ansu Maharjan, Krishna Bhakta Maharjan,Kabindra Tripathi, Prem Pandey, Sajan Thapa Magar, Priyanka Jha, Sharma ji, Laxy Shrestha, Arbin Khadka\n► Cinematography: Shiva Ram Shrestha\n► Sound Design: Amit Shrestha \n► Music : Kali Prasad Baskota, Krishna Bhardwaj\n► Background Score: Rohit Shakya, Shailesh Shrestha",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The official OSR Digital trailer description (published 2019-04-26) for Jatrai Jatra credits 'Background Score: Rohit Shakya, Shailesh Shrestha'. A score composer is a composer credit. Wikipedia's infobox agrees: 'Score: Rohit Shakya, Shailesh Shrestha'."
+  },
+  {
+   "query_id": "c88da5dc91f6-q3",
+   "triple": [
+    "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+    "http://kg.org/ontology/composer",
+    "http://kg.org/resource/ae020405055ca0d8830c6fb4b7e9000d"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=XtI6VO4Lf2U",
+   "quote": "Movie: Jatrai Jatra\nSong: Jivan Jatra Ho\nLyrics: Arjun Bhattarai\nVocal/ Music: Kali Prasad Baskota",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The official OSR Digital song upload (2019-04-19) from Jatrai Jatra credits 'Vocal/ Music: Kali Prasad Baskota'. The same channel's trailer gives film-level 'Music : Kali Prasad Baskota, Krishna Bhardwaj'. This confirms the observed composer triple."
+  },
+  {
+   "query_id": "cd1557b037ea-q3",
+   "triple": [
+    "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/09b8ed5a03f160b9ff4e412f74ca73c6"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "Carbon Nation\nDirected by Peter Byck\nProduced by Peter Byck\nArtemis Joukowsky\nCraig Sieben\nChrisna Van Zyl\nKaren Weigert\nStarring R. James Woolsey\nRichard Branson\nDenis Hayes\nVan Jones\nLester R. Brown\nRalph Cavanagh\nBob Fox\nThomas Friedman\nEban Goodstein\nGary Hirshberg\nSadhu Aufochs Johnston\nAmory B. Lovins\nJoel Makower\nEdward Mazria\nArthur H. Rosenfeld\nJohn Rowe (CEO) Exelon",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The Wikipedia infobox for the documentary Carbon Nation lists 'John Rowe (CEO) Exelon' under Starring. This confirms the observed starring triple. No source credits him as director (Peter Byck directed)."
+  },
+  {
+   "query_id": "cd1557b037ea-q4",
+   "triple": [
+    "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/114bb451958b45f054bac5bc6f476f31"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Carbon_Nation",
+   "quote": "Carbon Nation\nDirected by Peter Byck\nProduced by Peter Byck\nArtemis Joukowsky\nCraig Sieben\nChrisna Van Zyl\nKaren Weigert\nStarring R. James Woolsey\nRichard Branson\nDenis Hayes\nVan Jones\nLester R. Brown\nRalph Cavanagh\nBob Fox\nThomas Friedman\nEban Goodstein\nGary Hirshberg\nSadhu Aufochs Johnston\nAmory B. Lovins\nJoel Makower\nEdward Mazria\nArthur H. Rosenfeld\nJohn Rowe (CEO) Exelon",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The same infobox lists Arthur H. Rosenfeld under Starring. This confirms the observed triple. He is not the director."
+  },
+  {
+   "query_id": "d7cffe4b82de-q2",
+   "triple": [
+    "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+    "http://kg.org/ontology/cinematographer",
+    "http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Penalty_(1941_film)",
+   "quote": "The Penalty\nTheatrical release poster\nDirected by Harold S. Bucquet\nScreenplay by Harry Ruskin\nJohn C. Higgins\nBased on\nRoosty\nby Martin Berkeley\nProduced by Jack Chertok\nStarring Edward Arnold\nLionel Barrymore\nMarsha Hunt\nRobert Sterling\nGene Reynolds\nEmma Dunn\nCinematography Harold Rosson",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Infobox for the 1941 Bucquet film (slug '(1941_film)') credits 'Cinematography Harold Rosson'. This supports moving Rosson from distribution to cinematographer. The distributor is MGM."
+  },
+  {
+   "query_id": "da860cc04fc5-q1",
+   "triple": [
+    "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Infobox for the 1979 Larraz thriller credits 'Written by Joshua Sinclair'. This confirms the observed writer triple."
+  },
+  {
+   "query_id": "da860cc04fc5-q2",
+   "triple": [
+    "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+    "http://kg.org/ontology/producer",
+    "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Golden_Lady",
+   "quote": "The Golden Lady\nmovie poster\nDirected by José Ramón Larraz\nWritten by Joshua Sinclair\nProduced by Keith Cavele\nPaul Cowan\nJoshua Sinclair\nStarring",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The same infobox lists Joshua Sinclair under 'Produced by'. This confirms the observed producer triple."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q2",
+   "triple": [
+    "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/29ee2a31e0dc4201af3cf9a989cfa3e4"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "Riders of the Whistling Skull\nDirected by Mack V. Wright\nLouis Germonprez (assistant)\nWritten by Oliver Drake\nBernard McConville\nJohn Rathmell\nWilliam Colt MacDonald (novel)",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Infobox for the 1937 Republic Three Mesquiteers film lists Oliver Drake under 'Written by'. This confirms the observed writer triple."
+  },
+  {
+   "query_id": "ed0134c5b7ed-q3",
+   "triple": [
+    "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/30b40635ea2d8858731400c5c1feec42"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Riders_of_the_Whistling_Skull",
+   "quote": "Riders of the Whistling Skull\nDirected by Mack V. Wright\nLouis Germonprez (assistant)\nWritten by Oliver Drake\nBernard McConville\nJohn Rathmell\nWilliam Colt MacDonald (novel)",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "The same infobox lists Bernard McConville under 'Written by'. This confirms the observed writer triple."
+  },
+  {
+   "query_id": "feb3a3557e10-q3",
+   "triple": [
+    "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+   "quote": "Mush and Milk is a comedy short subject; part of the Our Gang (Little Rascals) series. It was produced and directed by Robert F. McGowan for Hal Roach, and was originally released to theaters by Metro-Goldwyn-Mayer on May 27, 1933.",
+   "labels": null,
+   "refetched": "2026-12-12, curl with a desktop browser User-Agent, HTTP 200",
+   "quote_verbatim_on_page": true,
+   "reason": "Lead of the 1933 Our Gang short: 'originally released to theaters by Metro-Goldwyn-Mayer'. This is semantically explicit and confirms the observed triple. The adapter's role cue ('distribut'/'released by') will not match 'released to theaters by', so resolved-b adds the verbatim infobox line 'Distributed by Metro-Goldwyn-Mayer'."
+  }
+ ],
+ "rejected": [
+  {
+   "query_id": "c2a08801082a-q1",
+   "triple": [
+    "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+    "http://kg.org/ontology/cinematographer",
+    "http://kg.org/resource/1df538e0604191d75f5d08eaecfa0ea4"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/%22Pimpernel%22_Smith",
+   "quote": "\"Pimpernel\" Smith\nOriginal theatrical poster\nDirected by Leslie Howard\nWritten by A. G. Macdonell\nScreenplay by Anatole de Grunwald\nIan Dalrymple (uncredited)\nStory by A. G. Macdonell\nWolfgang Wilhelm\nBased on\n\"'Pimpernel' Smith\" (story)\nby\nA. G. Macdonell\nThe Scarlet Pimpernel (novel)\nBaroness Emmuska Orczy\nProduced by Leslie Howard\nHarold Huth (associate)\nStarring Leslie Howard\nFrancis L. Sullivan\nMary Morris\nCinematography Mutz Greenbaum",
+   "labels": {
+    "object": "Mutz Greenbaum"
+   },
+   "reason": "candidate_outside_query: wrong_object queries keep the observed predicate (distribution); the record asserts cinematographer. The quote is verbatim and Greenbaum's cinematography credit is true, but it does not answer this query. The quote also contains '(uncredited)', which the adapter's negation cue would trip."
+  },
+  {
+   "query_id": "c2a08801082a-q2",
+   "triple": [
+    "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/085b4667b181e5748c4ff10bd160c879"
+   ],
+   "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+   "quote": "Pimpernel Smith\nDirector(s)Leslie Howard\nProduction year1941\nRelease date17/06/1941\nApprox. running minutes118m\nCastLeslie Howard, Mary Morris, Francis L. Sullivan, Hugh McDermott, Raymond Huntley, David Tomlinson",
+   "labels": null,
+   "reason": "passage_not_verbatim: the quote fuses page fields ('Production year1941', 'Release date17/06/1941', 'Approx. running minutes118m') so its tokens do not occur on the refetched BBFC page. The credit is real; replaced by a corrected verbatim quote in resolved-b."
+  }
+ ],
+ "resolutions": [
+  {
+   "query_id": "af1df1fb72d4-q1",
+   "candidate": [
+    "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/5310f25c53a29d24ea02847d6e45fd1f"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin\nStarring Lawrence Tibbett\nLupe Vélez\nErnest Torrence\nKaren Morley\nJimmy Durante\nCinematography Harold Rosson\nEdited by Margaret Booth\nMusic by Herbert Stothart\nProduction\ncompany\nMetro-Goldwyn-Mayer\nDistributed by Loew's Inc.",
+   "labels": {
+    "object": "Loew's Inc."
+   },
+   "reason": "Out-of-shortlist link. The 1931 film's infobox reads 'Distributed by Loew's Inc.', which is unqualified (no region). 'Loew's Inc.' is an exact, unique rdfs:label in the graph (one holder, rdf:type Company). The quote is the 441-char infobox block from the title line down, the same text GPT recorded as a linker lead. Does not assert identity with known co-credit Loews Cineplex Entertainment. BBFC 'Metro-Goldwyn-Mayer' (synchronised UK cinema version) rejected as region-scoped."
+  },
+  {
+   "query_id": "af1df1fb72d4-q3",
+   "candidate": [
+    "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/5310f25c53a29d24ea02847d6e45fd1f"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/The_Cuban_Love_Song",
+   "quote": "The Cuban Love Song\nTheatrical release poster\nDirected by W.S. Van Dyke\nScreenplay by C. Gardner Sullivan\nBess Meredyth\nJohn Lynch\nJohn Colton\nGilbert Emery\nRobert E. Hopkins\nPaul Hervey Fox\nProduced by Albert Lewin\nStarring Lawrence Tibbett\nLupe Vélez\nErnest Torrence\nKaren Morley\nJimmy Durante\nCinematography Harold Rosson\nEdited by Margaret Booth\nMusic by Herbert Stothart\nProduction\ncompany\nMetro-Goldwyn-Mayer\nDistributed by Loew's Inc.",
+   "labels": {
+    "object": "Loew's Inc."
+   },
+   "reason": "Same evidence and link as af1df1fb72d4-q1 (the missing-distribution query for the same film). Same triple, so a downstream add should be deduplicated."
+  },
+  {
+   "query_id": "c88da5dc91f6-q1",
+   "candidate": [
+    "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+    "http://kg.org/ontology/writer",
+    "http://kg.org/resource/d1c6f6c061a82eeec1bf8f35b0e9fec6"
+   ],
+   "source_url": "https://theannapurnaexpress.com/news/movie-review-jatrai-jatra-an-unnecessary-sequel-3479/",
+   "quote": "Written and directed by Pradip Bhattarai, Jatrai Jatra banks on the acting skills of its three lead characters and makes them run through confusing situations and conflicting moments to recreate the chaotic coherence presented by Jatra.",
+   "labels": {
+    "object": "Pradip Bhattarai"
+   },
+   "reason": "Out-of-shortlist link. The Annapurna Express review says 'Written and directed by Pradip Bhattarai'. Two official OSR Digital descriptions independently say 'Writer/Director: Pradip Bhattarai'. 'Pradip Bhattarai' is an exact, unique rdfs:label (one holder, rdf:type Person). Note: the Wikipedia infobox gives 'Written by Rhythm Paudel', a conflict, but an extra writer credit does not negate this one. H. M. Walker is unsupported."
+  },
+  {
+   "query_id": "c2a08801082a-q2",
+   "candidate": [
+    "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+    "http://kg.org/ontology/starring",
+    "http://kg.org/resource/085b4667b181e5748c4ff10bd160c879"
+   ],
+   "source_url": "https://www.bbfc.co.uk/release/pimpernel-smith-q29sbgvjdglvbjpwwc0ynzc4nzi",
+   "quote": "Pimpernel Smith\nDirector(s)\nLeslie Howard\nProduction year\n1941\nRelease date\n17/06/1941\nApprox. running minutes\n118m\nCast\nLeslie Howard, Mary Morris, Francis L. Sullivan, Hugh McDermott, Raymond Huntley, David Tomlinson",
+   "reason": "Corrected verbatim BBFC film-details block (1941, dir. Leslie Howard). 'Cast' includes Mary Morris, confirming the observed starring triple. Cast is not region-dependent, so the UK scope does not matter. Corroborated by Wikipedia's 'Starring Leslie Howard / Francis L. Sullivan / Mary Morris'. Wendy Hiller does not appear."
+  },
+  {
+   "query_id": "feb3a3557e10-q3",
+   "candidate": [
+    "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+    "http://kg.org/ontology/distribution",
+    "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Mush_and_Milk",
+   "quote": "Mush and Milk\nDirected by Robert F. McGowan\nWritten by Carl Harbaugh\nHal Roach\nH. M. Walker\nHal Yates\nProduced by F. Richard Jones\nHal Roach\nCinematography Hap Depew\nEdited by Louis McManus\nMusic by Leroy Shield\nMarvin Hatley\nDistributed by Metro-Goldwyn-Mayer\nRelease date\nMay\n27,\n1933",
+   "reason": "Verbatim infobox line 'Distributed by Metro-Goldwyn-Mayer' (1933 short), unqualified. Replaces only the role cue that GPT's lead quote lacks. Pathé Exchange does not appear in any reviewed source."
+  }
+ ],
+ "abstentions_and_unresolved_leads": [
+  {
+   "queries": "9782b6fb83df-q1/q4",
+   "reason": "Abstention upheld. The refetched infobox and lead name Producers Releasing Corporation (already a known co-credit). Cannon Film Distributors does not appear."
+  },
+  {
+   "queries": "af1df1fb72d4-q4",
+   "reason": "Abstention upheld. Only Albert Lewin is credited as producer. J. Walter Ruben does not appear."
+  },
+  {
+   "queries": "bec57572db7c-q2/q4",
+   "reason": "Abstention upheld. Universal and Jack L. Warner are unsupported. Hiram Garcia (RT producer) and 'Warner Bros Entertainment UK Ltd.' (BBFC, UK-scoped) have no exact graph label, so they are unresolved."
+  },
+  {
+   "queries": "c2a08801082a-q1/q3",
+   "reason": "Not resolved. The BBFC 'Anglo American Film Corp Ltd' is a UK cinema-scoped distributor with no exact graph label. General Film Distributors is unsupported."
+  },
+  {
+   "queries": "c2a08801082a-q4",
+   "reason": "Abstention upheld. MGM is unsupported as production."
+  },
+  {
+   "queries": "c88da5dc91f6-q4",
+   "reason": "Not resolved. 'Station 5 (Kathmandu)' and 'FD (out of valley)' are region-scoped and have no graph labels. Warner Bros. is unsupported."
+  },
+  {
+   "queries": "cd1557b037ea-q1/q2",
+   "reason": "Not resolved. Peter Byck, Eric Driscoll, Matt Weinhold, Karen Weigert and Clay Way Media have no exact graph labels. H. M. Walker and Warner Bros. are unsupported."
+  },
+  {
+   "queries": "d7cffe4b82de-q1/q3/q4",
+   "reason": "Abstention upheld. The refetched infobox says 'Distributed by Metro-Goldwyn-Mayer' and 'Music by David Snell', both known co-credits. Loews Cineplex and William Axt are unsupported."
+  },
+  {
+   "queries": "da860cc04fc5-q3/q4",
+   "reason": "Not resolved. The Wikipedia infobox reads 'Distributed by Target' and BBFC reads 'Target International Films Ltd' (UK-scoped); neither has a graph label. Keith Cavele and Paul Cowan have no graph labels. Embassy and Hal B. Wallis are unsupported."
+  },
+  {
+   "queries": "ed0134c5b7ed-q1/q4",
+   "reason": "Not resolved. John Rathmell has no graph label. 'British Lion Film Corp Ltd' is BBFC UK-scoped and its exact string does not match graph labels 'British Lion Films' / 'British Lion Film Corporation', so it is not linked. The infobox distributor is Republic Pictures (known co-credit). Norman S. Hall and New Line are unsupported."
+  },
+  {
+   "queries": "feb3a3557e10-q1/q2/q4",
+   "reason": "Abstention upheld. Pathé is unsupported. Harbaugh's writer credit is explicit on Wikipedia but hedged by the specialist filmography; per GPT's abstention, no new approval is added."
+  },
+  {
+   "queries": "9782b6fb83df (Fred Myton)",
+   "reason": "Not resolved. 'Screenplay by Fred Myton' is explicit and has a unique graph label (Person), but no query in this investigation takes a writer triple with that object (q2 is wrong_predicate bound to Brett Halliday)."
+  }
+ ],
+ "source_host_limits": [
+  "Hosts refetched: en.wikipedia.org (9 pages), www.rottentomatoes.com, www.bbfc.co.uk, www.youtube.com (2 OSR Digital uploads, description from page metadata), theannapurnaexpress.com. All returned HTTP 200.",
+  "Wikipedia is flagged as shared provenance with the graph (DBpedia lineage): 11 of 15 accepted raw records and 3 of 5 resolved records rely on it. Of the 15 accepted raw records, only bec57572db7c-q1/q3 (Rotten Tomatoes) and c88da5dc91f6-q2/q3 (official OSR Digital) are non-Wikipedia. Among the resolved records, c88da5dc91f6-q1 (Annapurna Express + OSR) and c2a08801082a-q2 (BBFC) are non-Wikipedia.",
+  "AFI, IMDb, TCM and Letterboxd pages were not refetched (GPT reported 403/challenge/redirect for the first three). BBFC records are UK-release-scoped and were used only for region-independent facts (cast), never for unqualified distribution.",
+  "No search engine was used; only URLs named in GPT's records/notes plus the Jatrai Jatra Wikipedia page were fetched."
+ ]
+}

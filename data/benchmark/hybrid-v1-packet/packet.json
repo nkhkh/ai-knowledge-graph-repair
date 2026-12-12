@@ -1,0 +1,4322 @@
+{
+  "format": "kg-repair-evidence-packet/1",
+  "instructions": "Each investigation is one separate case about one film. Research only that film with public web sources,\nand never reuse findings from one investigation in another. For every query, decide whether a public\nsource supports one of the listed candidate triples (or the observed triple itself) and write one JSON\nobject per line (JSONL) with:\n  query_id    exactly as given in this packet\n  candidate   the [subject, predicate, object] IRIs you found support for (a listed candidate, the observed\n              triple, or another triple for the same film and allowed predicate)\n  source_url  https page you read (not dbpedia.org); Wikipedia/Wikidata are allowed but flagged\n  quote       12-600 characters copied verbatim, naming the film, the person or company, and the role\n  labels      optional {\"object\": \"<label>\"}, required when the object is not a listed candidate\n  old_fact    optional {\"relation\": \"contradiction\" | \"complete_listing\", \"source_url\", \"quote\"} showing\n              the observed triple is wrong\nWrite nothing for a query you cannot support; absence is fine. Do not invent quotes or URLs.\n",
+  "investigations": [
+    {
+      "investigation_id": "05cc61702fde",
+      "case_id": "522671045577",
+      "film": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+      "queries": [
+        {
+          "query_id": "05cc61702fde-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/c78f89f06a7230857abdcd2055517696"
+          ],
+          "observed_labels": [
+            "Irving Pichel"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "labels": [
+              "Strange Justice (1932 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074"
+              ],
+              "object_labels": [
+                "Republic Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "RKO Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "05cc61702fde-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/c78f89f06a7230857abdcd2055517696"
+          ],
+          "observed_labels": [
+            "Irving Pichel"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "labels": [
+              "Strange Justice (1932 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+                "http://kg.org/ontology/starring",
+                "http://kg.org/resource/c78f89f06a7230857abdcd2055517696"
+              ],
+              "object_labels": [
+                "Irving Pichel"
+              ],
+              "predicate_name": "starring"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "RKO Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "05cc61702fde-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/fc2d7acca1a8dc601d84e37565dfc31a"
+          ],
+          "observed_labels": [
+            "RKO Pictures"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "labels": [
+              "Strange Justice (1932 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074"
+              ],
+              "object_labels": [
+                "Republic Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Irving Pichel"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "05cc61702fde-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+            "labels": [
+              "Strange Justice (1932 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/d5e9098fb44143e4806af18bd55ad49f",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/5ce5bc113f6a32bea6e82efef6895074"
+              ],
+              "object_labels": [
+                "Republic Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Irving Pichel"
+            },
+            {
+              "role": "distribution",
+              "label": "RKO Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "1263a2c009f4",
+      "case_id": "6dcfddc97d76",
+      "film": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+      "queries": [
+        {
+          "query_id": "1263a2c009f4-q1",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "labels": [
+              "Catch My Soul"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/0cc10cd0889dcc1e1685b675c347c6d6"
+              ],
+              "object_labels": [
+                "Paramount Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Cinerama Releasing Corporation"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1263a2c009f4-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/25ce5f52dccf92add98f995c958d0393"
+          ],
+          "observed_labels": [
+            "Cinerama Releasing Corporation"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "labels": [
+              "Catch My Soul"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/0cc10cd0889dcc1e1685b675c347c6d6"
+              ],
+              "object_labels": [
+                "Paramount Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1263a2c009f4-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/f6655658f1c39e96e0497582c4baa0ed"
+          ],
+          "observed_labels": [
+            "Tony Joe White"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "labels": [
+              "Catch My Soul"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/b4372adc283dc1f6f99a30539eb744db"
+              ],
+              "object_labels": [
+                "David Newman (composer)"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1263a2c009f4-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+            "labels": [
+              "Catch My Soul"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/director",
+            "name": "director",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/034368a7682997baa00e3adbd14487eb",
+                "http://kg.org/ontology/director",
+                "http://kg.org/resource/a4435affaa875be8b0bc6ad20a75a133"
+              ],
+              "object_labels": [
+                "Simon Wincer"
+              ],
+              "predicate_name": "director"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "director",
+              "label": "Patrick McGoohan"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "1b755d977b71",
+      "case_id": "916164f80d22",
+      "film": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+      "queries": [
+        {
+          "query_id": "1b755d977b71-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "http://kg.org/ontology/writer",
+            "http://kg.org/resource/7affe2d9c35bd28ce256d3d509b64c55"
+          ],
+          "observed_labels": [
+            "Tak Sakaguchi"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "labels": [
+              "Be a Man! Samurai School"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/f7ce133fdbbb7647f8edf0d892927056"
+              ],
+              "object_labels": [
+                "H. M. Walker"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1b755d977b71-q2",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "labels": [
+              "Be a Man! Samurai School"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/f7ce133fdbbb7647f8edf0d892927056"
+              ],
+              "object_labels": [
+                "H. M. Walker"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "writer",
+              "label": "Tak Sakaguchi"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1b755d977b71-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "http://kg.org/ontology/starring",
+            "http://kg.org/resource/0dcc54610c67b1224fbae8db461ef0d1"
+          ],
+          "observed_labels": [
+            "Sh\u014dei"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "labels": [
+              "Be a Man! Samurai School"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/starring",
+            "name": "starring",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+                "http://kg.org/ontology/starring",
+                "http://kg.org/resource/e7242b162d10a99de767f0bdc41a0470"
+              ],
+              "object_labels": [
+                "Moe Howard"
+              ],
+              "predicate_name": "starring"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "starring",
+              "label": "Akaji Maro"
+            },
+            {
+              "role": "starring",
+              "label": "G\u014d Ayano"
+            },
+            {
+              "role": "starring",
+              "label": "Hideo Sakaki"
+            },
+            {
+              "role": "starring",
+              "label": "Hiroyuki Onoue"
+            },
+            {
+              "role": "starring",
+              "label": "Shintaro Yamada"
+            },
+            {
+              "role": "starring",
+              "label": "Shun Sugata"
+            },
+            {
+              "role": "starring",
+              "label": "Tak Sakaguchi"
+            },
+            {
+              "role": "starring",
+              "label": "Tetsushi Tanaka"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1b755d977b71-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+            "labels": [
+              "Be a Man! Samurai School"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/38e7cbe85264642c263ee6ccd3eeebe7",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+              ],
+              "object_labels": [
+                "Warner Bros. Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "1c75d47fac43",
+      "case_id": "494e5b56963c",
+      "film": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+      "queries": [
+        {
+          "query_id": "1c75d47fac43-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "labels": [
+              "Maisie Was a Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/174e4a72c41cb23f75ba019a44df7938"
+              ],
+              "object_labels": [
+                "Herbert Stothart"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "David Snell (composer)"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1c75d47fac43-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "labels": [
+              "Maisie Was a Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+                "http://kg.org/ontology/production",
+                "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+              ],
+              "object_labels": [
+                "Metro-Goldwyn-Mayer"
+              ],
+              "predicate_name": "production"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "David Snell (composer)"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1c75d47fac43-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "labels": [
+              "Maisie Was a Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/1a4eb74b7be8990a391d077b3a249a24"
+              ],
+              "object_labels": [
+                "Cannon Film Distributors"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Loews Cineplex Entertainment"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "1c75d47fac43-q4",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/a9fcb48bb805c333a063683a7df40615"
+          ],
+          "observed_labels": [
+            "David Snell (composer)"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+            "labels": [
+              "Maisie Was a Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/969c53209b985ff93e722ab0ac01fa7d",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/174e4a72c41cb23f75ba019a44df7938"
+              ],
+              "object_labels": [
+                "Herbert Stothart"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "3784daf473bd",
+      "case_id": "cb4c655507da",
+      "film": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+      "queries": [
+        {
+          "query_id": "3784daf473bd-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "http://kg.org/ontology/production",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "labels": [
+              "Love in Every Port"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/production",
+            "name": "production",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+                "http://kg.org/ontology/production",
+                "http://kg.org/resource/c08286ae5a3bf42f62288234ad83831f"
+              ],
+              "object_labels": [
+                "The Curiosity Company"
+              ],
+              "predicate_name": "production"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "3784daf473bd-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "labels": [
+              "Love in Every Port"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+              ],
+              "object_labels": [
+                "Loews Cineplex Entertainment"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "3784daf473bd-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "labels": [
+              "Love in Every Port"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+              ],
+              "object_labels": [
+                "Loews Cineplex Entertainment"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "3784daf473bd-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+            "labels": [
+              "Love in Every Port"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/starring",
+            "name": "starring",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/9a20695e5c1820383e79693cb7071ddd",
+                "http://kg.org/ontology/starring",
+                "http://kg.org/resource/a55b7933b99113dc07e4724f6cc985ff"
+              ],
+              "object_labels": [
+                "Raymond Burr"
+              ],
+              "predicate_name": "starring"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "starring",
+              "label": "Conchita Montenegro"
+            },
+            {
+              "role": "starring",
+              "label": "Jos\u00e9 Crespo (actor)"
+            },
+            {
+              "role": "starring",
+              "label": "Juan de Landa"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "4448b650a703",
+      "case_id": "47c579305ae1",
+      "film": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+      "queries": [
+        {
+          "query_id": "4448b650a703-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/8b20a7b109b96fa3b9f04c5174dc8581"
+          ],
+          "observed_labels": [
+            "New Line Cinema"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "labels": [
+              "Beastmaster 2: Through the Portal of Time"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+              ],
+              "object_labels": [
+                "Warner Bros. Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "4448b650a703-q2",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "labels": [
+              "Beastmaster 2: Through the Portal of Time"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+              ],
+              "object_labels": [
+                "Warner Bros. Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "New Line Cinema"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "4448b650a703-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/686b04d093ac9cbeed5856782cd4c0f3"
+          ],
+          "observed_labels": [
+            "Sylvio Tabet"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "labels": [
+              "Beastmaster 2: Through the Portal of Time"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/6f145f57dec84060d1dc14c376bc8743"
+              ],
+              "object_labels": [
+                "Nat Levine"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "4448b650a703-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+            "labels": [
+              "Beastmaster 2: Through the Portal of Time"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/ee4a2e6febb93fbd108ef7e396241d74",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/b7efba2162833641ef04768c0cd92841"
+              ],
+              "object_labels": [
+                "Norman S. Hall"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "writer",
+              "label": "Jim Wynorski"
+            },
+            {
+              "role": "writer",
+              "label": "Sylvio Tabet"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "48faa82f3ba6",
+      "case_id": "b60cfb8e802c",
+      "film": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+      "queries": [
+        {
+          "query_id": "48faa82f3ba6-q1",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+          ],
+          "observed_labels": [
+            "20th Century Fox"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "labels": [
+              "The Post (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+              ],
+              "object_labels": [
+                "20th Century Fox"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "John Williams"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "48faa82f3ba6-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+          ],
+          "observed_labels": [
+            "20th Century Fox"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "labels": [
+              "The Post (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "John Williams"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "48faa82f3ba6-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "http://kg.org/ontology/production",
+            "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+          ],
+          "observed_labels": [
+            "20th Century Fox"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "labels": [
+              "The Post (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/production",
+            "name": "production",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [],
+          "known_co_credits": [
+            {
+              "role": "production",
+              "label": "Amblin Entertainment"
+            },
+            {
+              "role": "production",
+              "label": "Amblin Partners"
+            },
+            {
+              "role": "production",
+              "label": "DreamWorks Pictures"
+            },
+            {
+              "role": "production",
+              "label": "Participant Media"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "48faa82f3ba6-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+            "labels": [
+              "The Post (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/cinematographer",
+            "name": "cinematographer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2ea78601bed9872cdb56dd5ae89a08d7",
+                "http://kg.org/ontology/cinematographer",
+                "http://kg.org/resource/255354622d129907b97aaa6475774890"
+              ],
+              "object_labels": [
+                "Dean Cundey"
+              ],
+              "predicate_name": "cinematographer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "cinematographer",
+              "label": "Janusz Kami\u0144ski"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "6868fb9b0573",
+      "case_id": "494e5b56963c",
+      "film": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+      "queries": [
+        {
+          "query_id": "6868fb9b0573-q1",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "labels": [
+              "Being John Malkovich"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/7ffee13eb46335e4e42703064ece35f1"
+              ],
+              "object_labels": [
+                "Samuel Goldwyn Films"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "USA Films"
+            },
+            {
+              "role": "distribution",
+              "label": "Universal Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6868fb9b0573-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/b4925c43ead2354815390bb545ad5c3c"
+          ],
+          "observed_labels": [
+            "USA Films"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "labels": [
+              "Being John Malkovich"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/7ffee13eb46335e4e42703064ece35f1"
+              ],
+              "object_labels": [
+                "Samuel Goldwyn Films"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Universal Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6868fb9b0573-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "http://kg.org/ontology/director",
+            "http://kg.org/resource/f0de19afe91956dd05b1d1bd4a9807b0"
+          ],
+          "observed_labels": [
+            "Spike Jonze"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "labels": [
+              "Being John Malkovich"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/director",
+            "name": "director",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+                "http://kg.org/ontology/director",
+                "http://kg.org/resource/982c84f1a6908abf6a32166365ad8cf6"
+              ],
+              "object_labels": [
+                "Ken Kwapis"
+              ],
+              "predicate_name": "director"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6868fb9b0573-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+            "labels": [
+              "Being John Malkovich"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/director",
+            "name": "director",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bab2705b3eed5859f7bb3ae1e40ed773",
+                "http://kg.org/ontology/director",
+                "http://kg.org/resource/982c84f1a6908abf6a32166365ad8cf6"
+              ],
+              "object_labels": [
+                "Ken Kwapis"
+              ],
+              "predicate_name": "director"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "director",
+              "label": "Spike Jonze"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "6b252606fdc5",
+      "case_id": "4dff91b51717",
+      "film": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+      "queries": [
+        {
+          "query_id": "6b252606fdc5-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "labels": [
+              "The Time Machine (1960 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/f7b64e0419f6c262ebee2ec35e269fcc"
+              ],
+              "object_labels": [
+                "Hal Roach"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "producer",
+              "label": "George Pal"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6b252606fdc5-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "labels": [
+              "The Time Machine (1960 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+              ],
+              "object_labels": [
+                "Metro-Goldwyn-Mayer"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "producer",
+              "label": "George Pal"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6b252606fdc5-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "labels": [
+              "The Time Machine (1960 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+              ],
+              "object_labels": [
+                "Loews Cineplex Entertainment"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "6b252606fdc5-q4",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/99d3e615279b79ff312d6b297192d7e8"
+          ],
+          "observed_labels": [
+            "Russell Garcia (composer)"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+            "labels": [
+              "The Time Machine (1960 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/4b0d520abe498c24f1d1c2152321d6ee",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/9cb86c260e2bb4f8d0c25b85980ce70b"
+              ],
+              "object_labels": [
+                "William Axt"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "7452ce082ddb",
+      "case_id": "916164f80d22",
+      "film": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+      "queries": [
+        {
+          "query_id": "7452ce082ddb-q1",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "http://kg.org/ontology/cinematographer",
+            "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+          ],
+          "observed_labels": [
+            "20th Century Fox"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "labels": [
+              "The Happening (2008 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/cinematographer",
+            "name": "cinematographer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+              ],
+              "object_labels": [
+                "20th Century Fox"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "7452ce082ddb-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "http://kg.org/ontology/cinematographer",
+            "http://kg.org/resource/feebb413f90de7706c4a5a4322a07d78"
+          ],
+          "observed_labels": [
+            "20th Century Fox"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "labels": [
+              "The Happening (2008 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/cinematographer",
+            "name": "cinematographer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "7452ce082ddb-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "http://kg.org/ontology/production",
+            "http://kg.org/resource/1a68886d25fb6cce0719f4ce0fac8056"
+          ],
+          "observed_labels": [
+            "Spyglass Media Group"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "labels": [
+              "The Happening (2008 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/production",
+            "name": "production",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+                "http://kg.org/ontology/production",
+                "http://kg.org/resource/7755097f185ab062a6195b6b73ca8d5a"
+              ],
+              "object_labels": [
+                "Fox 2000 Pictures"
+              ],
+              "predicate_name": "production"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "production",
+              "label": "Blinding Edge Pictures"
+            },
+            {
+              "role": "production",
+              "label": "Dune Entertainment"
+            },
+            {
+              "role": "production",
+              "label": "UTV Motion Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "7452ce082ddb-q4",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "http://kg.org/ontology/production",
+            "http://kg.org/resource/cb7ca1cf106f5f95505a5e03717b3942"
+          ],
+          "observed_labels": [
+            "Blinding Edge Pictures"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+            "labels": [
+              "The Happening (2008 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/production",
+            "name": "production",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/28cd79641898a19104f42972b3bc2bec",
+                "http://kg.org/ontology/production",
+                "http://kg.org/resource/7755097f185ab062a6195b6b73ca8d5a"
+              ],
+              "object_labels": [
+                "Fox 2000 Pictures"
+              ],
+              "predicate_name": "production"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "production",
+              "label": "Dune Entertainment"
+            },
+            {
+              "role": "production",
+              "label": "Spyglass Media Group"
+            },
+            {
+              "role": "production",
+              "label": "UTV Motion Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "9782b6fb83df",
+      "case_id": "bf8f44014c20",
+      "film": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+      "queries": [
+        {
+          "query_id": "9782b6fb83df-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/151e26cea26e47b662df938d5d6f273e"
+          ],
+          "observed_labels": [
+            "Brett Halliday"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "labels": [
+              "Blonde for a Day"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/1a4eb74b7be8990a391d077b3a249a24"
+              ],
+              "object_labels": [
+                "Cannon Film Distributors"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Producers Releasing Corporation"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "9782b6fb83df-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/151e26cea26e47b662df938d5d6f273e"
+          ],
+          "observed_labels": [
+            "Brett Halliday"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "labels": [
+              "Blonde for a Day"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/151e26cea26e47b662df938d5d6f273e"
+              ],
+              "object_labels": [
+                "Brett Halliday"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Producers Releasing Corporation"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "9782b6fb83df-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/94eebf0b80d2f3bfa5c8926a3456c109"
+          ],
+          "observed_labels": [
+            "Sigmund Neufeld"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "labels": [
+              "Blonde for a Day"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/df841762ee09ae749794a9ac7cc1d16a"
+              ],
+              "object_labels": [
+                "Sol M. Wurtzel"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "9782b6fb83df-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+            "labels": [
+              "Blonde for a Day"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/2783873dfbef74e5893a2606d6dd3825",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/1a4eb74b7be8990a391d077b3a249a24"
+              ],
+              "object_labels": [
+                "Cannon Film Distributors"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Brett Halliday"
+            },
+            {
+              "role": "distribution",
+              "label": "Producers Releasing Corporation"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "af1df1fb72d4",
+      "case_id": "c52cdfdf177c",
+      "film": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+      "queries": [
+        {
+          "query_id": "af1df1fb72d4-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea"
+          ],
+          "observed_labels": [
+            "Albert Lewin"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "labels": [
+              "The Cuban Love Song"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/4b62b1a837b3e9e769fd5b7d0d6999d0"
+              ],
+              "object_labels": [
+                "United Artists"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Loews Cineplex Entertainment"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "af1df1fb72d4-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea"
+          ],
+          "observed_labels": [
+            "Albert Lewin"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "labels": [
+              "The Cuban Love Song"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/354c1737a0a3b143a40bedd08efbbdea"
+              ],
+              "object_labels": [
+                "Albert Lewin"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Loews Cineplex Entertainment"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "af1df1fb72d4-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "labels": [
+              "The Cuban Love Song"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/4b62b1a837b3e9e769fd5b7d0d6999d0"
+              ],
+              "object_labels": [
+                "United Artists"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Albert Lewin"
+            },
+            {
+              "role": "distribution",
+              "label": "Loews Cineplex Entertainment"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "af1df1fb72d4-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+            "labels": [
+              "The Cuban Love Song"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/68811a7f0c6f2938ff496d2d1e60deeb",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/62297257996d23c2c25f2c290c4ccb77"
+              ],
+              "object_labels": [
+                "J. Walter Ruben"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "bec57572db7c",
+      "case_id": "c52cdfdf177c",
+      "film": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+      "queries": [
+        {
+          "query_id": "bec57572db7c-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+          ],
+          "observed_labels": [
+            "Warner Bros. Pictures"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "labels": [
+              "Black Adam (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/51166798ec13188f8d8ead09af35f761"
+              ],
+              "object_labels": [
+                "Universal Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "bec57572db7c-q2",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "labels": [
+              "Black Adam (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/51166798ec13188f8d8ead09af35f761"
+              ],
+              "object_labels": [
+                "Universal Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Warner Bros. Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "bec57572db7c-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/8e0886bf35f8e68b5686cbd5a3959c75"
+          ],
+          "observed_labels": [
+            "Dwayne Johnson"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "labels": [
+              "Black Adam (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/9bb4ea1badea8ed459c02f31462b53bb"
+              ],
+              "object_labels": [
+                "Jack L. Warner"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "producer",
+              "label": "Beau Flynn"
+            },
+            {
+              "role": "producer",
+              "label": "Dany Garcia"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "bec57572db7c-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+            "labels": [
+              "Black Adam (film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/5b8c573093b9e54c5bb11b1f8840f6db",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/9bb4ea1badea8ed459c02f31462b53bb"
+              ],
+              "object_labels": [
+                "Jack L. Warner"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "producer",
+              "label": "Beau Flynn"
+            },
+            {
+              "role": "producer",
+              "label": "Dany Garcia"
+            },
+            {
+              "role": "producer",
+              "label": "Dwayne Johnson"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "c2a08801082a",
+      "case_id": "c7ea36bf09cd",
+      "film": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+      "queries": [
+        {
+          "query_id": "c2a08801082a-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/1df538e0604191d75f5d08eaecfa0ea4"
+          ],
+          "observed_labels": [
+            "Mutz Greenbaum"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "labels": [
+              "\"Pimpernel\" Smith"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/1cd7f1c0a89b837ce32f9e2bdb44d59e"
+              ],
+              "object_labels": [
+                "General Film Distributors"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c2a08801082a-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "http://kg.org/ontology/starring",
+            "http://kg.org/resource/085b4667b181e5748c4ff10bd160c879"
+          ],
+          "observed_labels": [
+            "Mary Morris"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "labels": [
+              "\"Pimpernel\" Smith"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/starring",
+            "name": "starring",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+                "http://kg.org/ontology/starring",
+                "http://kg.org/resource/9793e09c702e9c16839e290a438de0f3"
+              ],
+              "object_labels": [
+                "Wendy Hiller"
+              ],
+              "predicate_name": "starring"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "starring",
+              "label": "Francis L. Sullivan"
+            },
+            {
+              "role": "starring",
+              "label": "Leslie Howard (actor)"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c2a08801082a-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "labels": [
+              "\"Pimpernel\" Smith"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/1cd7f1c0a89b837ce32f9e2bdb44d59e"
+              ],
+              "object_labels": [
+                "General Film Distributors"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Mutz Greenbaum"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c2a08801082a-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+            "labels": [
+              "\"Pimpernel\" Smith"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/production",
+            "name": "production",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/6ac13cc979a64118ab5f55ff131d9fb2",
+                "http://kg.org/ontology/production",
+                "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+              ],
+              "object_labels": [
+                "Metro-Goldwyn-Mayer"
+              ],
+              "predicate_name": "production"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "production",
+              "label": "British National Films Company"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "c88da5dc91f6",
+      "case_id": "4dff91b51717",
+      "film": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+      "queries": [
+        {
+          "query_id": "c88da5dc91f6-q1",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "labels": [
+              "Jatrai Jatra"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/f7ce133fdbbb7647f8edf0d892927056"
+              ],
+              "object_labels": [
+                "H. M. Walker"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c88da5dc91f6-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/80a710d714d91b4ac6097d25e8e0dc00"
+          ],
+          "observed_labels": [
+            "Shailesh Shrestha"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "labels": [
+              "Jatrai Jatra"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/f72cf8f0e935bfcee3f3e19819858262"
+              ],
+              "object_labels": [
+                "Max Steiner"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "Kali Prasad Baskota"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c88da5dc91f6-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "http://kg.org/ontology/composer",
+            "http://kg.org/resource/ae020405055ca0d8830c6fb4b7e9000d"
+          ],
+          "observed_labels": [
+            "Kali Prasad Baskota"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "labels": [
+              "Jatrai Jatra"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/f72cf8f0e935bfcee3f3e19819858262"
+              ],
+              "object_labels": [
+                "Max Steiner"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "Shailesh Shrestha"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "c88da5dc91f6-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+            "labels": [
+              "Jatrai Jatra"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/65a7646cba835d2b65f0107af0156965",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+              ],
+              "object_labels": [
+                "Warner Bros. Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "cd1557b037ea",
+      "case_id": "b60cfb8e802c",
+      "film": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+      "queries": [
+        {
+          "query_id": "cd1557b037ea-q1",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "labels": [
+              "Carbon Nation"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/f7ce133fdbbb7647f8edf0d892927056"
+              ],
+              "object_labels": [
+                "H. M. Walker"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "cd1557b037ea-q2",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "labels": [
+              "Carbon Nation"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/eefeca926d0b84eb7d4375aa10e66d16"
+              ],
+              "object_labels": [
+                "Warner Bros. Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "cd1557b037ea-q3",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "http://kg.org/ontology/starring",
+            "http://kg.org/resource/09b8ed5a03f160b9ff4e412f74ca73c6"
+          ],
+          "observed_labels": [
+            "John Rowe (CEO) Exelon"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "labels": [
+              "Carbon Nation"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/starring",
+            "name": "starring",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+                "http://kg.org/ontology/director",
+                "http://kg.org/resource/09b8ed5a03f160b9ff4e412f74ca73c6"
+              ],
+              "object_labels": [
+                "John Rowe (CEO) Exelon"
+              ],
+              "predicate_name": "director"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "starring",
+              "label": "Amory B. Lovins"
+            },
+            {
+              "role": "starring",
+              "label": "Arthur H. Rosenfeld"
+            },
+            {
+              "role": "starring",
+              "label": "Denis Hayes"
+            },
+            {
+              "role": "starring",
+              "label": "Eban Goodstein"
+            },
+            {
+              "role": "starring",
+              "label": "Edward Mazria"
+            },
+            {
+              "role": "starring",
+              "label": "Gary Hirshberg"
+            },
+            {
+              "role": "starring",
+              "label": "Joel Makower"
+            },
+            {
+              "role": "starring",
+              "label": "Lester R. Brown"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "cd1557b037ea-q4",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "http://kg.org/ontology/starring",
+            "http://kg.org/resource/114bb451958b45f054bac5bc6f476f31"
+          ],
+          "observed_labels": [
+            "Arthur H. Rosenfeld"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+            "labels": [
+              "Carbon Nation"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/starring",
+            "name": "starring",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/bc866561b979171928bed94397f80d1a",
+                "http://kg.org/ontology/director",
+                "http://kg.org/resource/114bb451958b45f054bac5bc6f476f31"
+              ],
+              "object_labels": [
+                "Arthur H. Rosenfeld"
+              ],
+              "predicate_name": "director"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "starring",
+              "label": "Amory B. Lovins"
+            },
+            {
+              "role": "starring",
+              "label": "Denis Hayes"
+            },
+            {
+              "role": "starring",
+              "label": "Eban Goodstein"
+            },
+            {
+              "role": "starring",
+              "label": "Edward Mazria"
+            },
+            {
+              "role": "starring",
+              "label": "Gary Hirshberg"
+            },
+            {
+              "role": "starring",
+              "label": "Joel Makower"
+            },
+            {
+              "role": "starring",
+              "label": "John Rowe (CEO) Exelon"
+            },
+            {
+              "role": "starring",
+              "label": "Lester R. Brown"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "d7cffe4b82de",
+      "case_id": "6b83270a0668",
+      "film": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+      "queries": [
+        {
+          "query_id": "d7cffe4b82de-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d"
+          ],
+          "observed_labels": [
+            "Harold Rosson"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "labels": [
+              "The Penalty (1941 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+              ],
+              "object_labels": [
+                "Loews Cineplex Entertainment"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "d7cffe4b82de-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d"
+          ],
+          "observed_labels": [
+            "Harold Rosson"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "labels": [
+              "The Penalty (1941 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+                "http://kg.org/ontology/cinematographer",
+                "http://kg.org/resource/6b4f2c18e797ea8fe3ce81647075795d"
+              ],
+              "object_labels": [
+                "Harold Rosson"
+              ],
+              "predicate_name": "cinematographer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "d7cffe4b82de-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "labels": [
+              "The Penalty (1941 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/936204042bd12a016d14ca3e4c0f6718"
+              ],
+              "object_labels": [
+                "Loews Cineplex Entertainment"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Harold Rosson"
+            },
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "d7cffe4b82de-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+            "labels": [
+              "The Penalty (1941 film)"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/composer",
+            "name": "composer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/27293d33e6927fbb34bec2435829e431",
+                "http://kg.org/ontology/composer",
+                "http://kg.org/resource/9cb86c260e2bb4f8d0c25b85980ce70b"
+              ],
+              "object_labels": [
+                "William Axt"
+              ],
+              "predicate_name": "composer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "composer",
+              "label": "David Snell (composer)"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "da860cc04fc5",
+      "case_id": "73192ae3b569",
+      "film": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+      "queries": [
+        {
+          "query_id": "da860cc04fc5-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "http://kg.org/ontology/writer",
+            "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+          ],
+          "observed_labels": [
+            "Joshua Sinclair"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "labels": [
+              "The Golden Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/f7ce133fdbbb7647f8edf0d892927056"
+              ],
+              "object_labels": [
+                "H. M. Walker"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "da860cc04fc5-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "http://kg.org/ontology/producer",
+            "http://kg.org/resource/1f8b5ffb37629dd79c8e69a4390682bb"
+          ],
+          "observed_labels": [
+            "Joshua Sinclair"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "labels": [
+              "The Golden Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/bf2410ba1ef91e56634452c44dcb4263"
+              ],
+              "object_labels": [
+                "Hal B. Wallis"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "da860cc04fc5-q3",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "labels": [
+              "The Golden Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/3b220d3bcdea3aa7a7247347274fb1be"
+              ],
+              "object_labels": [
+                "Embassy Pictures"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "da860cc04fc5-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+            "labels": [
+              "The Golden Lady"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/producer",
+            "name": "producer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/24c39d234a02722eb33c49f7101718d9",
+                "http://kg.org/ontology/producer",
+                "http://kg.org/resource/bf2410ba1ef91e56634452c44dcb4263"
+              ],
+              "object_labels": [
+                "Hal B. Wallis"
+              ],
+              "predicate_name": "producer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "producer",
+              "label": "Joshua Sinclair"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "ed0134c5b7ed",
+      "case_id": "522671045577",
+      "film": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+      "queries": [
+        {
+          "query_id": "ed0134c5b7ed-q1",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "labels": [
+              "Riders of the Whistling Skull"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/b7efba2162833641ef04768c0cd92841"
+              ],
+              "object_labels": [
+                "Norman S. Hall"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "writer",
+              "label": "Bernard McConville"
+            },
+            {
+              "role": "writer",
+              "label": "Oliver Drake (filmmaker)"
+            },
+            {
+              "role": "writer",
+              "label": "William Colt MacDonald"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "ed0134c5b7ed-q2",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "http://kg.org/ontology/writer",
+            "http://kg.org/resource/29ee2a31e0dc4201af3cf9a989cfa3e4"
+          ],
+          "observed_labels": [
+            "Oliver Drake (filmmaker)"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "labels": [
+              "Riders of the Whistling Skull"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/b7efba2162833641ef04768c0cd92841"
+              ],
+              "object_labels": [
+                "Norman S. Hall"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "writer",
+              "label": "Bernard McConville"
+            },
+            {
+              "role": "writer",
+              "label": "William Colt MacDonald"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "ed0134c5b7ed-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "http://kg.org/ontology/writer",
+            "http://kg.org/resource/30b40635ea2d8858731400c5c1feec42"
+          ],
+          "observed_labels": [
+            "Bernard McConville"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "labels": [
+              "Riders of the Whistling Skull"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/writer",
+            "name": "writer",
+            "range": "http://kg.org/ontology/Person"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/b7efba2162833641ef04768c0cd92841"
+              ],
+              "object_labels": [
+                "Norman S. Hall"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "writer",
+              "label": "Oliver Drake (filmmaker)"
+            },
+            {
+              "role": "writer",
+              "label": "William Colt MacDonald"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "ed0134c5b7ed-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+            "labels": [
+              "Riders of the Whistling Skull"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/efdc07951347266cdb8e9f457e228acf",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/8b20a7b109b96fa3b9f04c5174dc8581"
+              ],
+              "object_labels": [
+                "New Line Cinema"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Republic Pictures"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    },
+    {
+      "investigation_id": "feb3a3557e10",
+      "case_id": "fbf36805aa9d",
+      "film": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+      "queries": [
+        {
+          "query_id": "feb3a3557e10-q1",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/6324248aaa2484cf83de62d54adde40c"
+          ],
+          "observed_labels": [
+            "Carl Harbaugh"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "labels": [
+              "Mush and Milk"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/63386b67a0c164e63178917aca0390bf"
+              ],
+              "object_labels": [
+                "Path\u00e9 Exchange"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "feb3a3557e10-q2",
+          "kind": "wrong_predicate",
+          "observed": [
+            "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/6324248aaa2484cf83de62d54adde40c"
+          ],
+          "observed_labels": [
+            "Carl Harbaugh"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "labels": [
+              "Mush and Milk"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+                "http://kg.org/ontology/writer",
+                "http://kg.org/resource/6324248aaa2484cf83de62d54adde40c"
+              ],
+              "object_labels": [
+                "Carl Harbaugh"
+              ],
+              "predicate_name": "writer"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "feb3a3557e10-q3",
+          "kind": "wrong_object",
+          "observed": [
+            "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "http://kg.org/ontology/distribution",
+            "http://kg.org/resource/60bfa16dc7d558543c719276c5ac4355"
+          ],
+          "observed_labels": [
+            "Metro-Goldwyn-Mayer"
+          ],
+          "subject": {
+            "iri": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "labels": [
+              "Mush and Milk"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": true,
+          "candidates": [],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Carl Harbaugh"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        },
+        {
+          "query_id": "feb3a3557e10-q4",
+          "kind": "missing",
+          "observed": null,
+          "observed_labels": null,
+          "subject": {
+            "iri": "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+            "labels": [
+              "Mush and Milk"
+            ],
+            "dates": {}
+          },
+          "predicate": {
+            "iri": "http://kg.org/ontology/distribution",
+            "name": "distribution",
+            "range": "http://kg.org/ontology/Company"
+          },
+          "flagged_by_ontology": false,
+          "candidates": [
+            {
+              "id": "c1",
+              "triple": [
+                "http://kg.org/resource/419583818793bbd1444b63a675949caf",
+                "http://kg.org/ontology/distribution",
+                "http://kg.org/resource/63386b67a0c164e63178917aca0390bf"
+              ],
+              "object_labels": [
+                "Path\u00e9 Exchange"
+              ],
+              "predicate_name": "distribution"
+            }
+          ],
+          "known_co_credits": [
+            {
+              "role": "distribution",
+              "label": "Carl Harbaugh"
+            },
+            {
+              "role": "distribution",
+              "label": "Metro-Goldwyn-Mayer"
+            }
+          ],
+          "allowed_predicates": {
+            "http://kg.org/ontology/cinematographer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/composer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/director": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/distribution": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/producer": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/production": "http://kg.org/ontology/Company",
+            "http://kg.org/ontology/starring": "http://kg.org/ontology/Person",
+            "http://kg.org/ontology/writer": "http://kg.org/ontology/Person"
+          }
+        }
+      ]
+    }
+  ]
+}
