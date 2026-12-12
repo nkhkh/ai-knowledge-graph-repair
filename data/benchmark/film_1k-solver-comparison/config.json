@@ -1,0 +1,9 @@
+{
+  "archived_cases_matched": 10,
+  "cp_sat_workers": 1,
+  "cp_sat_time_limit_seconds": 30,
+  "seeds": [
+    0,
+    1
+  ]
+}

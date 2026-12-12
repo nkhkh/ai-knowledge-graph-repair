@@ -38,3 +38,4 @@ __pycache__/
 !/data/benchmark/scorers-solvers-*/predicate.csv
 !/data/benchmark/scorers-solvers-*/solvers.csv
 !/data/benchmark/scorers-solvers-*/solver_summary.csv
+!/data/benchmark/film_1k-solver-comparison/config.json
