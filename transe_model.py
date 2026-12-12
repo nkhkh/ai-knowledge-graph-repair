@@ -1,4 +1,5 @@
-"""PyKEEN TransE adapter: train on IRI-to-IRI triples, score candidate triples (higher = more plausible)."""
+"""PyKEEN embedding adapter (TransE, DistMult, ComplEx, TuckER): train on IRI-to-IRI triples, score candidates
+(higher = more plausible)."""
 
 from rdflib import URIRef
 
@@ -39,18 +40,29 @@ class TransEScorer:
         return scores
 
 
+MODELS = ("TransE", "DistMult", "ComplEx", "TuckER")
+
+
 def train_transe(graph, *, seed: int, epochs: int, embedding_dim: int = 64):
-    """Train TransE on the supplied triples only (rdflib Graph or iterable); non-IRI triples are ignored."""
+    return train_embedding(graph, model_name="TransE", seed=seed, epochs=epochs, embedding_dim=embedding_dim)
+
+
+def train_embedding(graph, *, model_name: str, seed: int, epochs: int, embedding_dim: int = 64):
+    """Train one PyKEEN model on the supplied triples only (rdflib Graph or iterable); non-IRI triples are ignored.
+
+    Training loop, optimizer, negatives, dimension and epochs are shared; TransE keeps its Bordes et al. loss and
+    norm, the other models use PyKEEN's default loss for that model (none of them is tuned on the movie graph).
+    """
     import numpy as np
     import torch
-    from pykeen.models import TransE
+    from pykeen import models
     from pykeen.training import SLCWATrainingLoop
     from pykeen.triples import TriplesFactory
     from pykeen.utils import set_random_seed
 
     labeled = sorted(set(_iri_triples(graph)))
     if not labeled:
-        raise ValueError("TransE needs at least one IRI-to-IRI triple")
+        raise ValueError(f"{model_name} needs at least one IRI-to-IRI triple")
     set_random_seed(seed)
     # Sorted labels give deterministic ids; PyKEEN sorts them too, explicit maps keep that a contract.
     entities = sorted({s for s, _, _ in labeled} | {o for _, _, o in labeled})
@@ -60,14 +72,12 @@ def train_transe(graph, *, seed: int, epochs: int, embedding_dim: int = 64):
         entity_to_id={label: i for i, label in enumerate(entities)},
         relation_to_id={label: i for i, label in enumerate(relations)},
     )
-    model = TransE(
-        triples_factory=factory,
-        embedding_dim=embedding_dim,
-        scoring_fct_norm=NORM,
-        loss="marginranking",
-        loss_kwargs={"margin": MARGIN},
-        random_seed=seed,
-    ).to("cpu")
+    if model_name not in MODELS:
+        raise ValueError(f"Unknown embedding model {model_name!r}; choose from {MODELS}.")
+    options = {"scoring_fct_norm": NORM, "loss": "marginranking", "loss_kwargs": {"margin": MARGIN}} \
+        if model_name == "TransE" else {}
+    model = getattr(models, model_name)(
+        triples_factory=factory, embedding_dim=embedding_dim, random_seed=seed, **options).to("cpu")
     SLCWATrainingLoop(
         model=model,
         triples_factory=factory,

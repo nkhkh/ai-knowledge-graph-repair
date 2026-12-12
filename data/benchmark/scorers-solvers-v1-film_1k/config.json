@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "scorers": [
+    "graph_baseline",
+    "transe",
+    "distmult",
+    "complex",
+    "anyburl",
+    "improved_graph"
+  ],
+  "epochs": 100,
+  "embedding_dim": 64,
+  "anyburl_seconds": 30,
+  "cpsat": {
+    "time_limit_seconds": 10.0,
+    "workers": 1
+  },
+  "folds": 5,
+  "min_precision": 0.5,
+  "candidate_cap": 250,
+  "datasets": {
+    "film_1k": {
+      "reference_triples": 54121,
+      "eligible_predicates": {
+        "cinematographer": "Person",
+        "composer": "Person",
+        "director": "Person",
+        "distribution": "Company",
+        "producer": "Person",
+        "production": "Company",
+        "starring": "Person",
+        "writer": "Person"
+      },
+      "recoverable_credit_share": 0.3926,
+      "films": {
+        "calibration": 357,
+        "test": 535
+      },
+      "distinct_edit_originals": {
+        "calibration": 218,
+        "test": 305
+      },
+      "originals_shared_between_splits": 0,
+      "films_shared_between_splits": 0,
+      "thresholds": {
+        "graph_baseline": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 7.0
+        },
+        "transe": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": null
+        },
+        "distmult": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 23.56804324287751
+        },
+        "complex": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": null
+        },
+        "anyburl": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": null
+        },
+        "improved_graph": {
+          "flagged_wrong_object": null,
+          "flagged_wrong_predicate": 4.671466770629506,
+          "missing": null,
+          "wrong_object": null,
+          "wrong_predicate": 6.837060831101159
+        }
+      },
+      "calibration_diagnostics": {
+        "graph_baseline": {
+          "missing": {
+            "proposals": 28544,
+            "correct": 10,
+            "best_prefix_precision": 0.0006,
+            "best_prefix_size": 11773
+          },
+          "object": {
+            "proposals": 45881,
+            "correct": 12,
+            "best_prefix_precision": 0.0004,
+            "best_prefix_size": 4672
+          },
+          "predicate": {
+            "proposals": 45881,
+            "correct": 38,
+            "best_prefix_precision": 0.1667,
+            "best_prefix_size": 6
+          },
+          "flagged_object": {
+            "proposals": 363,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 363,
+            "correct": 28,
+            "best_prefix_precision": 0.6429,
+            "best_prefix_size": 14
+          }
+        },
+        "transe": {
+          "missing": {
+            "proposals": 28544,
+            "correct": 7,
+            "best_prefix_precision": 0.0004,
+            "best_prefix_size": 15954
+          },
+          "object": {
+            "proposals": 45881,
+            "correct": 11,
+            "best_prefix_precision": 0.0012,
+            "best_prefix_size": 860
+          },
+          "predicate": {
+            "proposals": 45881,
+            "correct": 13,
+            "best_prefix_precision": 0.0008,
+            "best_prefix_size": 2621
+          },
+          "flagged_object": {
+            "proposals": 363,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 363,
+            "correct": 7,
+            "best_prefix_precision": 0.2,
+            "best_prefix_size": 5
+          }
+        },
+        "distmult": {
+          "missing": {
+            "proposals": 28544,
+            "correct": 19,
+            "best_prefix_precision": 0.0047,
+            "best_prefix_size": 425
+          },
+          "object": {
+            "proposals": 45881,
+            "correct": 14,
+            "best_prefix_precision": 0.0143,
+            "best_prefix_size": 70
+          },
+          "predicate": {
+            "proposals": 45881,
+            "correct": 19,
+            "best_prefix_precision": 0.0208,
+            "best_prefix_size": 48
+          },
+          "flagged_object": {
+            "proposals": 363,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 363,
+            "correct": 12,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        },
+        "complex": {
+          "missing": {
+            "proposals": 28544,
+            "correct": 4,
+            "best_prefix_precision": 0.0004,
+            "best_prefix_size": 7038
+          },
+          "object": {
+            "proposals": 45881,
+            "correct": 7,
+            "best_prefix_precision": 0.0075,
+            "best_prefix_size": 133
+          },
+          "predicate": {
+            "proposals": 45881,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_object": {
+            "proposals": 363,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 363,
+            "correct": 2,
+            "best_prefix_precision": 0.0068,
+            "best_prefix_size": 292
+          }
+        },
+        "anyburl": {
+          "missing": {
+            "proposals": 28544,
+            "correct": 21,
+            "best_prefix_precision": 0.0047,
+            "best_prefix_size": 639
+          },
+          "object": {
+            "proposals": 45881,
+            "correct": 19,
+            "best_prefix_precision": 0.008,
+            "best_prefix_size": 125
+          },
+          "predicate": {
+            "proposals": 45881,
+            "correct": 32,
+            "best_prefix_precision": 0.0219,
+            "best_prefix_size": 1005
+          },
+          "flagged_object": {
+            "proposals": 363,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 363,
+            "correct": 21,
+            "best_prefix_precision": 0.4524,
+            "best_prefix_size": 42
+          }
+        }
+      },
+      "per_kind": 20,
+      "calibration_seeds": 4,
+      "test_seeds": 6
+    }
+  }
+}

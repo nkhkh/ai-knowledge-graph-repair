@@ -33,3 +33,8 @@ __pycache__/
 !/data/benchmark/hybrid-oracle-v1/config.json
 !/data/benchmark/hybrid-oracle-v1/parity.csv
 !/data/benchmark/hybrid-oracle-v1/tie_audit.csv
+# Scorer and solver comparison: CSP vs CP-SAT pairing and run settings.
+!/data/benchmark/scorers-solvers-*/config.json
+!/data/benchmark/scorers-solvers-*/predicate.csv
+!/data/benchmark/scorers-solvers-*/solvers.csv
+!/data/benchmark/scorers-solvers-*/solver_summary.csv

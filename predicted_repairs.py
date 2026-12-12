@@ -10,12 +10,17 @@ from time import perf_counter
 from rdflib import Graph
 
 from compare_repairs import (
-    delete_only, greedy_repair, incompatible_values, repair_components, repair_conflicts, solve_components,
+    cpsat_component, delete_only, greedy_repair, incompatible_values, repair_components, repair_conflicts,
+    solve_components,
 )
 from prepare_pilot import triple_line
 
+try:
+    import ortools  # noqa: F401
+except ImportError:  # optional: pip install -r requirements-solvers.txt
+    ortools = None
 
-METHODS = ("deletion_only", "greedy", "csp")
+METHODS = ("deletion_only", "greedy", "csp") + (("cpsat",) if ortools else ())
 
 
 def signed_cost(cost):
@@ -82,7 +87,14 @@ def run_predicted_repairs(graph, ontology, replacements, additions, *, delete_co
     for method in METHODS:
         started = perf_counter()
         optimum_count = None
-        if method == "deletion_only":
+        proved = method in ("csp", "cpsat")
+        if method == "cpsat":
+            assignment = {}
+            for component in components:
+                selected, optimal = cpsat_component(component, incompatible)
+                assignment.update(selected)
+                proved = proved and optimal
+        elif method == "deletion_only":
             # Uses only conflicts already in the graph; additions stay absent.
             assignment = delete_only({triple: None for triple in domains if triple in observed}, observed_conflicts)
         elif method == "greedy":
@@ -94,7 +106,7 @@ def run_predicted_repairs(graph, ontology, replacements, additions, *, delete_co
             continue
         else:
             assignment, optimum_count = solve_components(components, incompatible, count_optima=count_optima)
-        elapsed = perf_counter() - started + (component_seconds if method == "csp" else 0)
+        elapsed = perf_counter() - started + (component_seconds if method in ("csp", "cpsat") else 0)
 
         selected = [value for value in assignment.values() if value is not None]
         if len(set(selected)) != len(selected) or fixed & set(selected):
@@ -121,6 +133,7 @@ def run_predicted_repairs(graph, ontology, replacements, additions, *, delete_co
             "cost": sum(edit["cost"] for edit in edits),
             "solver_seconds": elapsed,
             "optimal_assignments": optimum_count,
+            "proved_optimal": proved,
             "remaining_violations": 0,
             "edits": sorted(edits, key=lambda edit: (edit["original"] or "", edit["selected"] or "")),
         }

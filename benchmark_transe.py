@@ -413,6 +413,8 @@ def grade(case, edits, reference, damaged, repaired, details):
         "nonreference_remaining": len(repaired - reference_facts),
         "remaining_violations": details.get("remaining_violations"),
         "solver_seconds": round(details.get("solver_seconds", 0.0), 4),
+        "cost": details.get("cost"),
+        "proved_optimal": details.get("proved_optimal"),
     }
 
 
@@ -523,7 +525,9 @@ def write_csv(path, rows):
 
 
 def run_dataset(dataset, ontology, factories, repairs, *, calibration_seeds, test_seeds, per_kind, folds,
-                min_precision, log=lambda message: print(message, flush=True)):
+                min_precision, log=lambda message: print(message, flush=True), keep=None, scored=None):
+    """keep: a list that receives every case's scored proposals; scored: such a list to replay instead of
+    training (factories then only name the scorers to take from it)."""
     source = parse_nt(DATA_DIR / "raw" / dataset / "data_agg.nt")
     reference, _ = prepare_reference(source, ontology)
     predicates = eligible_predicates(reference, ontology)
@@ -536,10 +540,18 @@ def run_dataset(dataset, ontology, factories, repairs, *, calibration_seeds, tes
         plans.append((f"seed-{seed:02d}", part, seed, edits))
 
     results = []
-    for name, part, seed, edits in plans:
+    if scored is not None:
+        for saved, (name, part, seed, edits) in zip(scored, plans, strict=True):
+            if (saved["case"], saved["edits"]) != (name, edits):
+                raise ValueError(f"Saved scores do not match the {dataset} plan at {name}.")
+            pick = {key: {s: saved[key][s] for s in factories} for key in ("found", "queries", "timing")}
+            results.append({**saved, **pick, "damaged": damage(reference, edits)})
+    for name, part, seed, edits in plans if scored is None else ():
         started = perf_counter()
         results.append(run_case(name, part, seed, reference, ontology, predicates, edits, factories, folds))
         log(f"{dataset} {name} ({part}) scored in {perf_counter() - started:.1f}s")
+    if keep is not None:
+        keep.extend({k: v for k, v in r.items() if k != "damaged"} for r in results)
 
     thresholds, diagnostics = {}, {}
     for scorer in factories:

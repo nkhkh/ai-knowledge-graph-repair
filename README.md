@@ -11,6 +11,7 @@ An Applied AI project investigating whether joint constraint optimization restor
 5. [Read the TransE methodology and results](docs/transe-repair.md) for embedding-based link completion, calibration, leakage rules, and the `film_100` and `film_1k` benchmark. Run it with `benchmark_transe.py` ([reproduction command](docs/transe-repair.md#9-results)).
 6. [Read the hybrid repair guide](docs/hybrid-repair.md) for graph suggestions plus externally researched evidence through one CSP, the blind packet, and the replay. Run it with `benchmark_hybrid.py` ([reproduction command](docs/hybrid-repair.md#8-reproduce), [one-command GPT run](docs/hybrid-repair.md#10-gpt-researched-variants)).
 7. [See how CSP repairs graphs when given the correct facts or actions](docs/hybrid-repair.md#12-controlled-test-with-known-corrections).
+8. [Compare seven scorers and two solvers](docs/scorer-solver-comparison.md): TransE, DistMult, ComplEx, TuckER, AnyBURL and the counting scorers, each solved by our CSP and by OR-Tools CP-SAT. Run it with `benchmark_scorers.py`.
 
 The repository contains the dataset setup, an inspection command with examples and validation, and a reproducible three-edit pilot. The pilot also includes three repair methods and an evaluator.
 

@@ -1,3 +1,4 @@
+import pickle
 import unittest
 
 from rdflib import Graph, Namespace, URIRef
@@ -89,9 +90,20 @@ class OracleBenchmarkTest(unittest.TestCase):
             graphs.append(len(graph))
             return OracleScorer(graph, truth, seen)
 
+        kept = []
         runs, audit, config = bench.run_dataset(
             "film_100", ontology, {"oracle": factory}, run_predicted_repairs,
-            calibration_seeds=1, test_seeds=1, per_kind=3, folds=3, min_precision=0.5, log=lambda _: None)
+            calibration_seeds=1, test_seeds=1, per_kind=3, folds=3, min_precision=0.5, log=lambda _: None,
+            keep=kept)
+
+        # Replaying the saved scores (through a pickle round trip) trains nothing and reproduces every run.
+        replay_runs, replay_audit, replay_config = bench.run_dataset(
+            "film_100", ontology, {"oracle": None}, run_predicted_repairs,
+            calibration_seeds=1, test_seeds=1, per_kind=3, folds=3, min_precision=0.5, log=lambda _: None,
+            scored=pickle.loads(pickle.dumps(kept)))
+        timeless = lambda rows: [{k: v for k, v in r.items() if k != "solver_seconds"} for r in rows]
+        self.assertEqual(timeless(replay_runs), timeless(runs))
+        self.assertEqual((replay_audit, replay_config), (audit, config))
 
         self.assertEqual(len(graphs), 3 * 4)  # control + 2 seeds, each one full model and three folds
         self.assertEqual(config["originals_shared_between_splits"], 0)

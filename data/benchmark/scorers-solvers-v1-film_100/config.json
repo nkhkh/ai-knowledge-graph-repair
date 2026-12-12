@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "scorers": [
+    "graph_baseline",
+    "transe",
+    "distmult",
+    "complex",
+    "tucker",
+    "anyburl",
+    "improved_graph"
+  ],
+  "epochs": 100,
+  "embedding_dim": 64,
+  "anyburl_seconds": 30,
+  "cpsat": {
+    "time_limit_seconds": 10.0,
+    "workers": 1
+  },
+  "folds": 5,
+  "min_precision": 0.5,
+  "candidate_cap": 250,
+  "datasets": {
+    "film_100": {
+      "reference_triples": 6158,
+      "eligible_predicates": {
+        "composer": "Person",
+        "director": "Person",
+        "distribution": "Company",
+        "producer": "Person",
+        "production": "Company",
+        "starring": "Person",
+        "writer": "Person"
+      },
+      "recoverable_credit_share": 0.112,
+      "films": {
+        "calibration": 36,
+        "test": 53
+      },
+      "distinct_edit_originals": {
+        "calibration": 31,
+        "test": 43
+      },
+      "originals_shared_between_splits": 0,
+      "films_shared_between_splits": 0,
+      "thresholds": {
+        "graph_baseline": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 3.0
+        },
+        "transe": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 4.81142532034197
+        },
+        "distmult": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 26.054346213213364
+        },
+        "complex": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": null
+        },
+        "tucker": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 21.127548442127168
+        },
+        "anyburl": {
+          "missing": null,
+          "object": null,
+          "predicate": null,
+          "flagged_object": null,
+          "flagged_predicate": 5.962920426140186
+        },
+        "improved_graph": {
+          "flagged_wrong_object": null,
+          "flagged_wrong_predicate": 2.5988333326520503,
+          "missing": null,
+          "wrong_object": null,
+          "wrong_predicate": 3.9233867640784617
+        }
+      },
+      "calibration_diagnostics": {
+        "graph_baseline": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 2,
+            "best_prefix_precision": 0.0027,
+            "best_prefix_size": 740
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 2,
+            "best_prefix_precision": 0.0007,
+            "best_prefix_size": 2959
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 6,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 1,
+            "best_prefix_precision": 0.125,
+            "best_prefix_size": 8
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 9,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        },
+        "transe": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 2,
+            "best_prefix_precision": 0.0137,
+            "best_prefix_size": 73
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 4,
+            "best_prefix_precision": 0.0013,
+            "best_prefix_size": 3159
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 3,
+            "best_prefix_precision": 0.0074,
+            "best_prefix_size": 136
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 1,
+            "best_prefix_precision": 0.3333,
+            "best_prefix_size": 3
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 5,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        },
+        "distmult": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 2,
+            "best_prefix_precision": 0.0141,
+            "best_prefix_size": 71
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 4,
+            "best_prefix_precision": 0.0714,
+            "best_prefix_size": 14
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 1,
+            "best_prefix_precision": 0.0002,
+            "best_prefix_size": 4119
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 4,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        },
+        "complex": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 1,
+            "best_prefix_precision": 0.0667,
+            "best_prefix_size": 15
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 1,
+            "best_prefix_precision": 0.027,
+            "best_prefix_size": 37
+          }
+        },
+        "tucker": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 0,
+            "best_prefix_precision": 0.0,
+            "best_prefix_size": 0
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 6,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        },
+        "anyburl": {
+          "missing": {
+            "proposals": 2492,
+            "correct": 2,
+            "best_prefix_precision": 0.0026,
+            "best_prefix_size": 781
+          },
+          "object": {
+            "proposals": 4386,
+            "correct": 3,
+            "best_prefix_precision": 0.0017,
+            "best_prefix_size": 1147
+          },
+          "predicate": {
+            "proposals": 4386,
+            "correct": 4,
+            "best_prefix_precision": 0.0588,
+            "best_prefix_size": 34
+          },
+          "flagged_object": {
+            "proposals": 58,
+            "correct": 1,
+            "best_prefix_precision": 0.2,
+            "best_prefix_size": 5
+          },
+          "flagged_predicate": {
+            "proposals": 58,
+            "correct": 8,
+            "best_prefix_precision": 1.0,
+            "best_prefix_size": 1
+          }
+        }
+      },
+      "per_kind": 5,
+      "calibration_seeds": 4,
+      "test_seeds": 6
+    }
+  }
+}

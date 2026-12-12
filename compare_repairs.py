@@ -206,6 +206,35 @@ def search_component(available, incompatible, *, count_optima=True):
     return best, optimum_count if count_optima else None
 
 
+def cpsat_component(available, incompatible, *, time_limit=10.0):
+    """Solve one component with OR-Tools CP-SAT; same model as search_component. Returns (assignment, proved)."""
+    from ortools.sat.python import cp_model
+
+    model = cp_model.CpModel()
+    choose = {(triple, value): model.NewBoolVar("") for triple, choices in available.items() for value in choices}
+    holders = defaultdict(list)
+    for (triple, value), var in choose.items():
+        holders[value].append((triple, var))
+    for triple, choices in available.items():
+        model.AddExactlyOne(choose[triple, value] for value in choices)
+    for value, owners in holders.items():
+        if value is not None and len(owners) > 1:
+            model.AddAtMostOne(var for _, var in owners)  # an output triple is claimed once
+        for blocked in incompatible[value]:
+            for triple, var in owners:
+                for other, other_var in holders.get(blocked, ()):
+                    if other != triple:
+                        model.AddBoolOr([var.Not(), other_var.Not()])
+    model.Minimize(sum(available[triple][value] * var for (triple, value), var in choose.items()))
+    solver = cp_model.CpSolver()
+    solver.parameters.max_time_in_seconds = time_limit
+    solver.parameters.num_workers = 1  # single-threaded, like search_component
+    status = solver.Solve(model)
+    if status not in (cp_model.OPTIMAL, cp_model.FEASIBLE):
+        raise ValueError("The repair CSP has no feasible assignment.")
+    return {triple: value for (triple, value), var in choose.items() if solver.Value(var)}, status == cp_model.OPTIMAL
+
+
 def run_repairs(graph, ontology, evidence, *, expanded=False, conflict_aware_baseline=False):
     observed_conflicts, incompatible_credits = repair_conflicts(graph, ontology, expanded)
     domains = candidate_domains(graph, evidence, observed_conflicts, incompatible_credits)

@@ -1,0 +1,8 @@
+dataset,scorer,cases,same_cost,same_recovered,cpsat_proved_optimal,median_csp_seconds,median_cpsat_seconds,max_csp_seconds,max_cpsat_seconds
+film_1k,anyburl,11,11,11,11,0.0044,0.0115,0.0092,0.0142
+film_1k,complex,11,11,11,11,0.0045,0.0119,0.0093,0.0147
+film_1k,distmult,11,11,11,11,0.0047,0.0121,0.0089,0.0147
+film_1k,graph_baseline,11,11,11,11,0.0048,0.0157,0.0091,0.0225
+film_1k,improved_graph,7,7,7,7,0.0033,0.0119,0.0095,0.0153
+film_1k,transe,11,11,11,11,0.0045,0.0122,0.0094,0.0151
+film_1k,validate,11,11,11,11,0.0046,0.0134,0.0103,0.4556
