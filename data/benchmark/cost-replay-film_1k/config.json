@@ -1,0 +1,62 @@
+{
+  "scores": "data\\benchmark\\scorers-solvers-saved-film_1k",
+  "dataset": "film_1k",
+  "scale": 100,
+  "floors": [
+    0.5,
+    0.45,
+    0.4
+  ],
+  "combined": "anyburl+graph_baseline",
+  "calibration_positives": {
+    "graph_baseline": {
+      "missing": 10,
+      "object": 12,
+      "predicate": 38,
+      "flagged_object": 0,
+      "flagged_predicate": 28
+    },
+    "transe": {
+      "missing": 7,
+      "object": 11,
+      "predicate": 13,
+      "flagged_object": 0,
+      "flagged_predicate": 7
+    },
+    "distmult": {
+      "missing": 19,
+      "object": 14,
+      "predicate": 19,
+      "flagged_object": 0,
+      "flagged_predicate": 12
+    },
+    "complex": {
+      "missing": 4,
+      "object": 7,
+      "predicate": 0,
+      "flagged_object": 0,
+      "flagged_predicate": 2
+    },
+    "anyburl": {
+      "missing": 21,
+      "object": 17,
+      "predicate": 32,
+      "flagged_object": 0,
+      "flagged_predicate": 22
+    },
+    "anyburl+graph_baseline": {
+      "missing": 23,
+      "object": 20,
+      "predicate": 41,
+      "flagged_object": 0,
+      "flagged_predicate": 28
+    },
+    "improved_graph": {
+      "missing": 5,
+      "wrong_object": 2,
+      "wrong_predicate": 31,
+      "flagged_wrong_predicate": 27,
+      "flagged_wrong_object": 0
+    }
+  }
+}
